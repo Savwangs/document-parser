@@ -1,0 +1,602 @@
+[
+  {
+    "document_id": "invoice-001",
+    "file": "invoice-001.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-1",
+    "quality": "native",
+    "currency": "USD",
+    "split": "development",
+    "pages": 2
+  },
+  {
+    "document_id": "invoice-002",
+    "file": "invoice-002.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-1",
+    "quality": "native",
+    "currency": "GBP",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "invoice-003",
+    "file": "invoice-003.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-1",
+    "quality": "native",
+    "currency": "EUR",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "invoice-004",
+    "file": "invoice-004.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-1",
+    "quality": "clean_scan",
+    "currency": "JPY",
+    "split": "development",
+    "pages": 2
+  },
+  {
+    "document_id": "invoice-005",
+    "file": "invoice-005.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-1",
+    "quality": "degraded_scan",
+    "currency": "USD",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "invoice-006",
+    "file": "invoice-006.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-1",
+    "quality": "native",
+    "currency": "GBP",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "invoice-007",
+    "file": "invoice-007.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-2",
+    "quality": "native",
+    "currency": "EUR",
+    "split": "development",
+    "pages": 2
+  },
+  {
+    "document_id": "invoice-008",
+    "file": "invoice-008.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-2",
+    "quality": "native",
+    "currency": "JPY",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "invoice-009",
+    "file": "invoice-009.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-2",
+    "quality": "clean_scan",
+    "currency": "USD",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "invoice-010",
+    "file": "invoice-010.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-2",
+    "quality": "degraded_scan",
+    "currency": "GBP",
+    "split": "development",
+    "pages": 2
+  },
+  {
+    "document_id": "invoice-011",
+    "file": "invoice-011.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-2",
+    "quality": "native",
+    "currency": "EUR",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "invoice-012",
+    "file": "invoice-012.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-2",
+    "quality": "native",
+    "currency": "JPY",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "invoice-013",
+    "file": "invoice-013.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-3",
+    "quality": "native",
+    "currency": "USD",
+    "split": "development",
+    "pages": 2
+  },
+  {
+    "document_id": "invoice-014",
+    "file": "invoice-014.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-3",
+    "quality": "clean_scan",
+    "currency": "GBP",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "invoice-015",
+    "file": "invoice-015.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-3",
+    "quality": "degraded_scan",
+    "currency": "EUR",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "invoice-016",
+    "file": "invoice-016.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-3",
+    "quality": "native",
+    "currency": "JPY",
+    "split": "development",
+    "pages": 2
+  },
+  {
+    "document_id": "invoice-017",
+    "file": "invoice-017.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-3",
+    "quality": "native",
+    "currency": "USD",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "invoice-018",
+    "file": "invoice-018.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-3",
+    "quality": "native",
+    "currency": "GBP",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "invoice-019",
+    "file": "invoice-019.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-4",
+    "quality": "clean_scan",
+    "currency": "EUR",
+    "split": "development",
+    "pages": 2
+  },
+  {
+    "document_id": "invoice-020",
+    "file": "invoice-020.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-4",
+    "quality": "degraded_scan",
+    "currency": "JPY",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "invoice-021",
+    "file": "invoice-021.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-4",
+    "quality": "native",
+    "currency": "USD",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "invoice-022",
+    "file": "invoice-022.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-4",
+    "quality": "native",
+    "currency": "GBP",
+    "split": "development",
+    "pages": 2
+  },
+  {
+    "document_id": "invoice-023",
+    "file": "invoice-023.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-4",
+    "quality": "native",
+    "currency": "EUR",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "invoice-024",
+    "file": "invoice-024.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-4",
+    "quality": "clean_scan",
+    "currency": "JPY",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "invoice-025",
+    "file": "invoice-025.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-5",
+    "quality": "degraded_scan",
+    "currency": "USD",
+    "split": "held_out",
+    "pages": 2
+  },
+  {
+    "document_id": "invoice-026",
+    "file": "invoice-026.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-5",
+    "quality": "native",
+    "currency": "GBP",
+    "split": "held_out",
+    "pages": 1
+  },
+  {
+    "document_id": "invoice-027",
+    "file": "invoice-027.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-5",
+    "quality": "native",
+    "currency": "EUR",
+    "split": "held_out",
+    "pages": 1
+  },
+  {
+    "document_id": "invoice-028",
+    "file": "invoice-028.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-5",
+    "quality": "native",
+    "currency": "JPY",
+    "split": "held_out",
+    "pages": 2
+  },
+  {
+    "document_id": "invoice-029",
+    "file": "invoice-029.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-5",
+    "quality": "clean_scan",
+    "currency": "USD",
+    "split": "held_out",
+    "pages": 1
+  },
+  {
+    "document_id": "invoice-030",
+    "file": "invoice-030.pdf",
+    "document_type": "invoice",
+    "layout": "invoice-5",
+    "quality": "degraded_scan",
+    "currency": "GBP",
+    "split": "held_out",
+    "pages": 1
+  },
+  {
+    "document_id": "statement-001",
+    "file": "statement-001.pdf",
+    "document_type": "statement",
+    "layout": "statement-1",
+    "quality": "native",
+    "currency": "USD",
+    "split": "development",
+    "pages": 2
+  },
+  {
+    "document_id": "statement-002",
+    "file": "statement-002.pdf",
+    "document_type": "statement",
+    "layout": "statement-1",
+    "quality": "native",
+    "currency": "GBP",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "statement-003",
+    "file": "statement-003.pdf",
+    "document_type": "statement",
+    "layout": "statement-1",
+    "quality": "native",
+    "currency": "EUR",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "statement-004",
+    "file": "statement-004.pdf",
+    "document_type": "statement",
+    "layout": "statement-1",
+    "quality": "clean_scan",
+    "currency": "JPY",
+    "split": "development",
+    "pages": 2
+  },
+  {
+    "document_id": "statement-005",
+    "file": "statement-005.pdf",
+    "document_type": "statement",
+    "layout": "statement-1",
+    "quality": "degraded_scan",
+    "currency": "USD",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "statement-006",
+    "file": "statement-006.pdf",
+    "document_type": "statement",
+    "layout": "statement-2",
+    "quality": "native",
+    "currency": "GBP",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "statement-007",
+    "file": "statement-007.pdf",
+    "document_type": "statement",
+    "layout": "statement-2",
+    "quality": "native",
+    "currency": "EUR",
+    "split": "development",
+    "pages": 2
+  },
+  {
+    "document_id": "statement-008",
+    "file": "statement-008.pdf",
+    "document_type": "statement",
+    "layout": "statement-2",
+    "quality": "native",
+    "currency": "JPY",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "statement-009",
+    "file": "statement-009.pdf",
+    "document_type": "statement",
+    "layout": "statement-2",
+    "quality": "clean_scan",
+    "currency": "USD",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "statement-010",
+    "file": "statement-010.pdf",
+    "document_type": "statement",
+    "layout": "statement-2",
+    "quality": "degraded_scan",
+    "currency": "GBP",
+    "split": "development",
+    "pages": 2
+  },
+  {
+    "document_id": "statement-011",
+    "file": "statement-011.pdf",
+    "document_type": "statement",
+    "layout": "statement-3",
+    "quality": "native",
+    "currency": "EUR",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "statement-012",
+    "file": "statement-012.pdf",
+    "document_type": "statement",
+    "layout": "statement-3",
+    "quality": "native",
+    "currency": "JPY",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "statement-013",
+    "file": "statement-013.pdf",
+    "document_type": "statement",
+    "layout": "statement-3",
+    "quality": "native",
+    "currency": "USD",
+    "split": "development",
+    "pages": 2
+  },
+  {
+    "document_id": "statement-014",
+    "file": "statement-014.pdf",
+    "document_type": "statement",
+    "layout": "statement-3",
+    "quality": "clean_scan",
+    "currency": "GBP",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "statement-015",
+    "file": "statement-015.pdf",
+    "document_type": "statement",
+    "layout": "statement-3",
+    "quality": "degraded_scan",
+    "currency": "EUR",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "statement-016",
+    "file": "statement-016.pdf",
+    "document_type": "statement",
+    "layout": "statement-4",
+    "quality": "native",
+    "currency": "JPY",
+    "split": "held_out",
+    "pages": 2
+  },
+  {
+    "document_id": "statement-017",
+    "file": "statement-017.pdf",
+    "document_type": "statement",
+    "layout": "statement-4",
+    "quality": "native",
+    "currency": "USD",
+    "split": "held_out",
+    "pages": 1
+  },
+  {
+    "document_id": "statement-018",
+    "file": "statement-018.pdf",
+    "document_type": "statement",
+    "layout": "statement-4",
+    "quality": "native",
+    "currency": "GBP",
+    "split": "held_out",
+    "pages": 1
+  },
+  {
+    "document_id": "statement-019",
+    "file": "statement-019.pdf",
+    "document_type": "statement",
+    "layout": "statement-4",
+    "quality": "clean_scan",
+    "currency": "EUR",
+    "split": "held_out",
+    "pages": 2
+  },
+  {
+    "document_id": "statement-020",
+    "file": "statement-020.pdf",
+    "document_type": "statement",
+    "layout": "statement-4",
+    "quality": "degraded_scan",
+    "currency": "JPY",
+    "split": "held_out",
+    "pages": 1
+  },
+  {
+    "document_id": "contract-001",
+    "file": "contract-001.pdf",
+    "document_type": "contract",
+    "layout": "contract-1",
+    "quality": "native",
+    "currency": "USD",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "contract-002",
+    "file": "contract-002.pdf",
+    "document_type": "contract",
+    "layout": "contract-1",
+    "quality": "native",
+    "currency": "GBP",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "contract-003",
+    "file": "contract-003.pdf",
+    "document_type": "contract",
+    "layout": "contract-1",
+    "quality": "native",
+    "currency": "EUR",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "contract-004",
+    "file": "contract-004.pdf",
+    "document_type": "contract",
+    "layout": "contract-1",
+    "quality": "clean_scan",
+    "currency": "JPY",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "contract-005",
+    "file": "contract-005.pdf",
+    "document_type": "contract",
+    "layout": "contract-1",
+    "quality": "degraded_scan",
+    "currency": "USD",
+    "split": "development",
+    "pages": 1
+  },
+  {
+    "document_id": "contract-006",
+    "file": "contract-006.pdf",
+    "document_type": "contract",
+    "layout": "contract-2",
+    "quality": "native",
+    "currency": "GBP",
+    "split": "held_out",
+    "pages": 1
+  },
+  {
+    "document_id": "contract-007",
+    "file": "contract-007.pdf",
+    "document_type": "contract",
+    "layout": "contract-2",
+    "quality": "native",
+    "currency": "EUR",
+    "split": "held_out",
+    "pages": 1
+  },
+  {
+    "document_id": "contract-008",
+    "file": "contract-008.pdf",
+    "document_type": "contract",
+    "layout": "contract-2",
+    "quality": "native",
+    "currency": "JPY",
+    "split": "held_out",
+    "pages": 1
+  },
+  {
+    "document_id": "contract-009",
+    "file": "contract-009.pdf",
+    "document_type": "contract",
+    "layout": "contract-2",
+    "quality": "clean_scan",
+    "currency": "USD",
+    "split": "held_out",
+    "pages": 1
+  },
+  {
+    "document_id": "contract-010",
+    "file": "contract-010.pdf",
+    "document_type": "contract",
+    "layout": "contract-2",
+    "quality": "degraded_scan",
+    "currency": "GBP",
+    "split": "held_out",
+    "pages": 1
+  }
+]

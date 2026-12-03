@@ -1,0 +1,231 @@
+{
+  "document_type": "contract",
+  "fields": [
+    {
+      "id": "currency",
+      "field": "currency",
+      "value": "USD",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.3137254901960784,
+        0.1272979797979798,
+        0.348218954248366,
+        0.13897727272727273
+      ],
+      "row": null
+    },
+    {
+      "id": "contract_number",
+      "field": "contract_number",
+      "value": "SA-2026-001",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.3137254901960784,
+        0.15507575757575756,
+        0.41000000000000003,
+        0.1667550505050505
+      ],
+      "row": null
+    },
+    {
+      "id": "effective_date",
+      "field": "effective_date",
+      "value": "2026-11-01",
+      "data_type": "date",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.3137254901960784,
+        0.18285353535353535,
+        0.39728758169934636,
+        0.19453282828282828
+      ],
+      "row": null
+    },
+    {
+      "id": "provider",
+      "field": "provider",
+      "value": "Northbridge Services Ltd",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.3137254901960784,
+        0.2106313131313131,
+        0.4935294117647058,
+        0.22231060606060604
+      ],
+      "row": null
+    },
+    {
+      "id": "client",
+      "field": "client",
+      "value": "Harbor Research Ltd",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.3137254901960784,
+        0.2384090909090909,
+        0.46537581699346403,
+        0.25008838383838383
+      ],
+      "row": null
+    },
+    {
+      "id": "contract_value",
+      "field": "contract_value",
+      "value": "12000.00",
+      "data_type": "money",
+      "currency": "USD",
+      "page": 1,
+      "bbox": [
+        0.3137254901960784,
+        0.39749999999999996,
+        0.38640522875816996,
+        0.40917929292929295
+      ],
+      "row": null
+    },
+    {
+      "id": "row-001.description",
+      "field": "description",
+      "value": "Mobilization",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.06862745098039216,
+        0.527550505050505,
+        0.15488562091503266,
+        0.539229797979798
+      ],
+      "row": "row-001"
+    },
+    {
+      "id": "row-001.date",
+      "field": "date",
+      "value": "2027-01-01",
+      "data_type": "date",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.5555555555555556,
+        0.527550505050505,
+        0.6391176470588235,
+        0.539229797979798
+      ],
+      "row": "row-001"
+    },
+    {
+      "id": "row-001.amount",
+      "field": "amount",
+      "value": "3000.00",
+      "data_type": "money",
+      "currency": "USD",
+      "page": 1,
+      "bbox": [
+        0.8169934640522876,
+        0.527550505050505,
+        0.8805882352941176,
+        0.539229797979798
+      ],
+      "row": "row-001"
+    },
+    {
+      "id": "row-002.description",
+      "field": "description",
+      "value": "Draft delivery",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.06862745098039216,
+        0.5553282828282828,
+        0.16486928104575163,
+        0.5670075757575758
+      ],
+      "row": "row-002"
+    },
+    {
+      "id": "row-002.date",
+      "field": "date",
+      "value": "2027-02-01",
+      "data_type": "date",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.5555555555555556,
+        0.5553282828282828,
+        0.6391176470588235,
+        0.5670075757575758
+      ],
+      "row": "row-002"
+    },
+    {
+      "id": "row-002.amount",
+      "field": "amount",
+      "value": "3000.00",
+      "data_type": "money",
+      "currency": "USD",
+      "page": 1,
+      "bbox": [
+        0.8169934640522876,
+        0.5553282828282828,
+        0.8805882352941176,
+        0.5670075757575758
+      ],
+      "row": "row-002"
+    },
+    {
+      "id": "row-003.description",
+      "field": "description",
+      "value": "Final acceptance",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.06862745098039216,
+        0.5831060606060606,
+        0.192140522875817,
+        0.5947853535353536
+      ],
+      "row": "row-003"
+    },
+    {
+      "id": "row-003.date",
+      "field": "date",
+      "value": "2027-03-01",
+      "data_type": "date",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.5555555555555556,
+        0.5831060606060606,
+        0.6391176470588235,
+        0.5947853535353536
+      ],
+      "row": "row-003"
+    },
+    {
+      "id": "row-003.amount",
+      "field": "amount",
+      "value": "6000.00",
+      "data_type": "money",
+      "currency": "USD",
+      "page": 1,
+      "bbox": [
+        0.8169934640522876,
+        0.5831060606060606,
+        0.8805882352941176,
+        0.5947853535353536
+      ],
+      "row": "row-003"
+    }
+  ],
+  "relationships": "sum(payment amounts) = contract_value"
+}

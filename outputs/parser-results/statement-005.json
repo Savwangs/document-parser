@@ -1,0 +1,1803 @@
+{
+  "schema_version": "1.0",
+  "document_id": "statement-005",
+  "document_type": "unknown",
+  "source_file": "statement-005.pdf",
+  "source_sha256": "6a5f97ff55fda6bf05d858fef5fe6636d9184e27f4a48e6e93be1857d41dbadf",
+  "page_count": 1,
+  "status": "partial",
+  "fields": [
+    {
+      "id": "currency",
+      "field": "currency",
+      "value": "USD",
+      "data_type": "text",
+      "currency": null,
+      "raw_text": "USD",
+      "page": 1,
+      "bbox": [
+        0.315359477124183,
+        0.1268939393939394,
+        0.3472222222222222,
+        0.1369949494949495
+      ],
+      "extraction_method": "ocr",
+      "status": "extracted",
+      "evidence": [],
+      "ocr_confidence": 96.0
+    },
+    {
+      "id": "account_number",
+      "field": "account_number",
+      "value": "0000-4821-1004",
+      "data_type": "text",
+      "currency": null,
+      "raw_text": "0000-4821-1004",
+      "page": 1,
+      "bbox": [
+        0.3145424836601307,
+        0.15467171717171718,
+        0.43300653594771243,
+        0.16477272727272727
+      ],
+      "extraction_method": "ocr",
+      "status": "extracted",
+      "evidence": [],
+      "ocr_confidence": 92.0
+    },
+    {
+      "id": "account_holder",
+      "field": "account_holder",
+      "value": "Harbor Research Ltd",
+      "data_type": "text",
+      "currency": null,
+      "raw_text": "Harbor Research Ltd",
+      "page": 1,
+      "bbox": [
+        0.315359477124183,
+        0.18244949494949494,
+        0.46486928104575165,
+        0.19255050505050506
+      ],
+      "extraction_method": "ocr",
+      "status": "extracted",
+      "evidence": [],
+      "ocr_confidence": 96.0
+    },
+    {
+      "id": "period_start",
+      "field": "period_start",
+      "value": "2026-11-01",
+      "data_type": "date",
+      "currency": null,
+      "raw_text": "2026-11-01",
+      "page": 1,
+      "bbox": [
+        0.3145424836601307,
+        0.21022727272727273,
+        0.3946078431372549,
+        0.2196969696969697
+      ],
+      "extraction_method": "ocr",
+      "status": "extracted",
+      "evidence": [],
+      "ocr_confidence": 95.0
+    },
+    {
+      "id": "period_end",
+      "field": "period_end",
+      "value": "2026-11-30",
+      "data_type": "date",
+      "currency": null,
+      "raw_text": "2026-11-30",
+      "page": 1,
+      "bbox": [
+        0.3145424836601307,
+        0.2380050505050505,
+        0.39705882352941174,
+        0.2474747474747475
+      ],
+      "extraction_method": "ocr",
+      "status": "extracted",
+      "evidence": [],
+      "ocr_confidence": 96.0
+    },
+    {
+      "id": "opening_balance",
+      "field": "opening_balance",
+      "value": "15400.00",
+      "data_type": "money",
+      "currency": "USD",
+      "raw_text": "15,400.00",
+      "page": 1,
+      "bbox": [
+        0.315359477124183,
+        0.26830808080808083,
+        0.38562091503267976,
+        0.27904040404040403
+      ],
+      "extraction_method": "ocr",
+      "status": "extracted",
+      "evidence": [],
+      "ocr_confidence": 96.0
+    },
+    {
+      "id": "credits",
+      "field": "credits",
+      "value": "1500.00",
+      "data_type": "money",
+      "currency": "USD",
+      "raw_text": "1,500.00",
+      "page": 1,
+      "bbox": [
+        0.315359477124183,
+        0.5978535353535354,
+        0.37663398692810457,
+        0.6079545454545454
+      ],
+      "extraction_method": "ocr",
+      "status": "extracted",
+      "evidence": [],
+      "ocr_confidence": 96.0
+    },
+    {
+      "id": "debits",
+      "field": "debits",
+      "value": "425.00",
+      "data_type": "money",
+      "currency": "USD",
+      "raw_text": "425.00",
+      "page": 1,
+      "bbox": [
+        0.3145424836601307,
+        0.6268939393939394,
+        0.3627450980392157,
+        0.6363636363636364
+      ],
+      "extraction_method": "ocr",
+      "status": "extracted",
+      "evidence": [],
+      "ocr_confidence": 96.0
+    },
+    {
+      "id": "closing_balance",
+      "field": "closing_balance",
+      "value": "16475.00",
+      "data_type": "money",
+      "currency": "USD",
+      "raw_text": "16,475.00",
+      "page": 1,
+      "bbox": [
+        0.3161764705882353,
+        0.6559343434343434,
+        0.38562091503267976,
+        0.6672979797979798
+      ],
+      "extraction_method": "ocr",
+      "status": "extracted",
+      "evidence": [],
+      "ocr_confidence": 94.0
+    }
+  ],
+  "tables": [
+    {
+      "id": "primary",
+      "rows": [
+        {
+          "id": "row-001",
+          "cells": [
+            {
+              "id": "row-001.date",
+              "field": "date",
+              "value": "2026-11-01",
+              "data_type": "date",
+              "currency": null,
+              "raw_text": "2026-11-01",
+              "page": 1,
+              "bbox": [
+                0.06944444444444445,
+                0.3503787878787879,
+                0.14950980392156862,
+                0.36047979797979796
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 95.0
+            },
+            {
+              "id": "row-001.description",
+              "field": "description",
+              "value": "Client deposit",
+              "data_type": "text",
+              "currency": null,
+              "raw_text": "Client deposit",
+              "page": 1,
+              "bbox": [
+                0.23774509803921567,
+                0.3503787878787879,
+                0.3349673202614379,
+                0.36237373737373735
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 96.0
+            },
+            {
+              "id": "row-001.amount",
+              "field": "amount",
+              "value": "500.00",
+              "data_type": "money",
+              "currency": "USD",
+              "raw_text": "500.00",
+              "page": 1,
+              "bbox": [
+                0.6462418300653595,
+                0.3503787878787879,
+                0.6944444444444444,
+                0.36047979797979796
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 95.0
+            },
+            {
+              "id": "row-001.balance",
+              "field": "balance",
+              "value": "15900.00",
+              "data_type": "money",
+              "currency": "USD",
+              "raw_text": "15,900.00",
+              "page": 1,
+              "bbox": [
+                0.8186274509803921,
+                0.3503787878787879,
+                0.8888888888888888,
+                0.3611111111111111
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 96.0
+            }
+          ]
+        },
+        {
+          "id": "row-002",
+          "cells": [
+            {
+              "id": "row-002.date",
+              "field": "date",
+              "value": "2026-11-02",
+              "data_type": "date",
+              "currency": null,
+              "raw_text": "2026-11-02",
+              "page": 1,
+              "bbox": [
+                0.06944444444444445,
+                0.3787878787878788,
+                0.1511437908496732,
+                0.38825757575757575
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 96.0
+            },
+            {
+              "id": "row-002.description",
+              "field": "description",
+              "value": "Supplier transfer",
+              "data_type": "text",
+              "currency": null,
+              "raw_text": "Supplier transfer",
+              "page": 1,
+              "bbox": [
+                0.23774509803921567,
+                0.37815656565656564,
+                0.3562091503267974,
+                0.39015151515151514
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 96.0
+            },
+            {
+              "id": "row-002.amount",
+              "field": "amount",
+              "value": "-125.00",
+              "data_type": "money",
+              "currency": "USD",
+              "raw_text": "-125.00",
+              "page": 1,
+              "bbox": [
+                0.6462418300653595,
+                0.3787878787878788,
+                0.7001633986928104,
+                0.38825757575757575
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 89.0
+            },
+            {
+              "id": "row-002.balance",
+              "field": "balance",
+              "value": "15775.00",
+              "data_type": "money",
+              "currency": "USD",
+              "raw_text": "15,775.00",
+              "page": 1,
+              "bbox": [
+                0.8186274509803921,
+                0.3787878787878788,
+                0.8888888888888888,
+                0.38952020202020204
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 96.0
+            }
+          ]
+        },
+        {
+          "id": "row-003",
+          "cells": [
+            {
+              "id": "row-003.date",
+              "field": "date",
+              "value": "2026-11-03",
+              "data_type": "date",
+              "currency": null,
+              "raw_text": "2026-11-03",
+              "page": 1,
+              "bbox": [
+                0.06944444444444445,
+                0.4059343434343434,
+                0.1511437908496732,
+                0.41603535353535354
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 96.0
+            },
+            {
+              "id": "row-003.description",
+              "field": "description",
+              "value": "Service charge",
+              "data_type": "text",
+              "currency": null,
+              "raw_text": "Service charge",
+              "page": 1,
+              "bbox": [
+                0.23774509803921567,
+                0.4059343434343434,
+                0.34558823529411764,
+                0.41792929292929293
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 96.0
+            },
+            {
+              "id": "row-003.amount",
+              "field": "amount",
+              "value": "-25.00",
+              "data_type": "money",
+              "currency": "USD",
+              "raw_text": "-25.00",
+              "page": 1,
+              "bbox": [
+                0.6462418300653595,
+                0.4059343434343434,
+                0.6911764705882353,
+                0.41603535353535354
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 90.0
+            },
+            {
+              "id": "row-003.balance",
+              "field": "balance",
+              "value": "15750.00",
+              "data_type": "money",
+              "currency": "USD",
+              "raw_text": "15,750.00",
+              "page": 1,
+              "bbox": [
+                0.8186274509803921,
+                0.4059343434343434,
+                0.8888888888888888,
+                0.4166666666666667
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 96.0
+            }
+          ]
+        },
+        {
+          "id": "row-004",
+          "cells": [
+            {
+              "id": "row-004.date",
+              "field": "date",
+              "value": "2026-11-04",
+              "data_type": "date",
+              "currency": null,
+              "raw_text": "2026-11-04",
+              "page": 1,
+              "bbox": [
+                0.06944444444444445,
+                0.43434343434343436,
+                0.15196078431372548,
+                0.4431818181818182
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 96.0
+            },
+            {
+              "id": "row-004.description",
+              "field": "description",
+              "value": "Client deposit",
+              "data_type": "text",
+              "currency": null,
+              "raw_text": "Client deposit",
+              "page": 1,
+              "bbox": [
+                0.23774509803921567,
+                0.4337121212121212,
+                0.3349673202614379,
+                0.4457070707070707
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 96.0
+            },
+            {
+              "id": "row-004.amount",
+              "field": "amount",
+              "value": "500.00",
+              "data_type": "money",
+              "currency": "USD",
+              "raw_text": "500.00",
+              "page": 1,
+              "bbox": [
+                0.6462418300653595,
+                0.43434343434343436,
+                0.6944444444444444,
+                0.4438131313131313
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 96.0
+            },
+            {
+              "id": "row-004.balance",
+              "field": "balance",
+              "value": "16250.00",
+              "data_type": "money",
+              "currency": "USD",
+              "raw_text": "16,250.00",
+              "page": 1,
+              "bbox": [
+                0.8186274509803921,
+                0.4337121212121212,
+                0.8888888888888888,
+                0.44507575757575757
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 96.0
+            }
+          ]
+        },
+        {
+          "id": "row-005",
+          "cells": [
+            {
+              "id": "row-005.date",
+              "field": "date",
+              "value": "2026-11-05",
+              "data_type": "date",
+              "currency": null,
+              "raw_text": "2026-11-05",
+              "page": 1,
+              "bbox": [
+                0.06944444444444445,
+                0.461489898989899,
+                0.1511437908496732,
+                0.4715909090909091
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 96.0
+            },
+            {
+              "id": "row-005.description",
+              "field": "description",
+              "value": "Supplier transfer",
+              "data_type": "text",
+              "currency": null,
+              "raw_text": "Supplier transfer",
+              "page": 1,
+              "bbox": [
+                0.23774509803921567,
+                0.461489898989899,
+                0.3562091503267974,
+                0.4734848484848485
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 94.0
+            },
+            {
+              "id": "row-005.amount",
+              "field": "amount",
+              "value": "-125.00",
+              "data_type": "money",
+              "currency": "USD",
+              "raw_text": "-125.00",
+              "page": 1,
+              "bbox": [
+                0.6462418300653595,
+                0.4621212121212121,
+                0.7001633986928104,
+                0.4715909090909091
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 92.0
+            },
+            {
+              "id": "row-005.balance",
+              "field": "balance",
+              "value": "16125.00",
+              "data_type": "money",
+              "currency": "USD",
+              "raw_text": "16,125.00",
+              "page": 1,
+              "bbox": [
+                0.8186274509803921,
+                0.461489898989899,
+                0.8888888888888888,
+                0.4715909090909091
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 96.0
+            }
+          ]
+        },
+        {
+          "id": "row-006",
+          "cells": [
+            {
+              "id": "row-006.date",
+              "field": "date",
+              "value": "2026-11-06",
+              "data_type": "date",
+              "currency": null,
+              "raw_text": "2026-11-06",
+              "page": 1,
+              "bbox": [
+                0.06944444444444445,
+                0.4898989898989899,
+                0.1511437908496732,
+                0.49936868686868685
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 96.0
+            },
+            {
+              "id": "row-006.description",
+              "field": "description",
+              "value": "Service charge",
+              "data_type": "text",
+              "currency": null,
+              "raw_text": "Service charge",
+              "page": 1,
+              "bbox": [
+                0.23774509803921567,
+                0.48926767676767674,
+                0.34558823529411764,
+                0.5012626262626263
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 96.0
+            },
+            {
+              "id": "row-006.amount",
+              "field": "amount",
+              "value": "-25.00",
+              "data_type": "money",
+              "currency": "USD",
+              "raw_text": "-25.00",
+              "page": 1,
+              "bbox": [
+                0.6462418300653595,
+                0.4898989898989899,
+                0.6911764705882353,
+                0.49936868686868685
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 91.0
+            },
+            {
+              "id": "row-006.balance",
+              "field": "balance",
+              "value": "16100.00",
+              "data_type": "money",
+              "currency": "USD",
+              "raw_text": "16,100.00",
+              "page": 1,
+              "bbox": [
+                0.8186274509803921,
+                0.48926767676767674,
+                0.8888888888888888,
+                0.5006313131313131
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 95.0
+            }
+          ]
+        },
+        {
+          "id": "row-007",
+          "cells": [
+            {
+              "id": "row-007.date",
+              "field": "date",
+              "value": "2026-11-07",
+              "data_type": "date",
+              "currency": null,
+              "raw_text": "2026-11-07",
+              "page": 1,
+              "bbox": [
+                0.06944444444444445,
+                0.5170454545454546,
+                0.15196078431372548,
+                0.5271464646464646
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 96.0
+            },
+            {
+              "id": "row-007.description",
+              "field": "description",
+              "value": "Client deposit",
+              "data_type": "text",
+              "currency": null,
+              "raw_text": "Client deposit",
+              "page": 1,
+              "bbox": [
+                0.23774509803921567,
+                0.5170454545454546,
+                0.3349673202614379,
+                0.5290404040404041
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 95.0
+            },
+            {
+              "id": "row-007.amount",
+              "field": "amount",
+              "value": "500.00",
+              "data_type": "money",
+              "currency": "USD",
+              "raw_text": "500.00",
+              "page": 1,
+              "bbox": [
+                0.6462418300653595,
+                0.5170454545454546,
+                0.6944444444444444,
+                0.5271464646464646
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 96.0
+            },
+            {
+              "id": "row-007.balance",
+              "field": "balance",
+              "value": "16600.00",
+              "data_type": "money",
+              "currency": "USD",
+              "raw_text": "16,600.00",
+              "page": 1,
+              "bbox": [
+                0.8186274509803921,
+                0.5170454545454546,
+                0.8888888888888888,
+                0.5277777777777778
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 96.0
+            }
+          ]
+        },
+        {
+          "id": "row-008",
+          "cells": [
+            {
+              "id": "row-008.date",
+              "field": "date",
+              "value": "2026-11-08",
+              "data_type": "date",
+              "currency": null,
+              "raw_text": "2026-11-08",
+              "page": 1,
+              "bbox": [
+                0.06944444444444445,
+                0.5454545454545454,
+                0.1511437908496732,
+                0.5549242424242424
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 96.0
+            },
+            {
+              "id": "row-008.description",
+              "field": "description",
+              "value": "Supplier transfer",
+              "data_type": "text",
+              "currency": null,
+              "raw_text": "Supplier transfer",
+              "page": 1,
+              "bbox": [
+                0.23774509803921567,
+                0.5448232323232324,
+                0.3562091503267974,
+                0.5568181818181818
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 96.0
+            },
+            {
+              "id": "row-008.amount",
+              "field": "amount",
+              "value": "-125.00",
+              "data_type": "money",
+              "currency": "USD",
+              "raw_text": "-125.00",
+              "page": 1,
+              "bbox": [
+                0.6462418300653595,
+                0.5454545454545454,
+                0.7001633986928104,
+                0.5549242424242424
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 91.0
+            },
+            {
+              "id": "row-008.balance",
+              "field": "balance",
+              "value": "16475.00",
+              "data_type": "money",
+              "currency": "USD",
+              "raw_text": "16,475.00",
+              "page": 1,
+              "bbox": [
+                0.8186274509803921,
+                0.5448232323232324,
+                0.8888888888888888,
+                0.5561868686868687
+              ],
+              "extraction_method": "ocr",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": 94.0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "text": "NORTHBRIDGE / BUSINESS SERVICES\nFictional sample - not valid for payment\nCurrency: USD\nAccount number: 0000-4821-1004\nAccount holder: Harbor Research Ltd\nPeriod start: 2026-11-01\nPeriod end: 2026-11-30\nOpening balance: 15,400.00\nDate Description Amount Balance\n2026-11-01 Client deposit 500.00 15,900.00\n2026-11-02 Supplier transfer -125.00 15,775.00\n2026-11-03 Service charge -25.00 15,750.00\n2026-11-04 Client deposit 500.00 16,250.00\n2026-11-05 Supplier transfer -125.00 16,125.00\n2026-11-06 Service charge -25.00 16,100.00\n2026-11-07 Client deposit 500.00 16,600.00\n2026-11-08 Supplier transfer -125.00 16,475.00\nTotal credits: 1,500.00\nTotal debits: 425.00\nClosing balance: 16,475.00\nPlease review transactions and report discrepancies within 30 days.\nSTATEMENT-005 | Page 1\n‘Synthetic benchmark document. All parties and account details are fictional.",
+      "blocks": [
+        {
+          "text": "NORTHBRIDGE",
+          "bbox": [
+            0.06944444444444445,
+            0.07828282828282829,
+            0.20179738562091504,
+            0.08901515151515152
+          ]
+        },
+        {
+          "text": "/",
+          "bbox": [
+            0.21241830065359477,
+            0.07828282828282829,
+            0.2173202614379085,
+            0.08838383838383838
+          ]
+        },
+        {
+          "text": "BUSINESS",
+          "bbox": [
+            0.22875816993464052,
+            0.07828282828282829,
+            0.31862745098039214,
+            0.08901515151515152
+          ]
+        },
+        {
+          "text": "SERVICES",
+          "bbox": [
+            0.32516339869281047,
+            0.07828282828282829,
+            0.41421568627450983,
+            0.08901515151515152
+          ]
+        },
+        {
+          "text": "Fictional",
+          "bbox": [
+            0.06944444444444445,
+            0.10101010101010101,
+            0.11683006535947713,
+            0.10921717171717171
+          ]
+        },
+        {
+          "text": "sample",
+          "bbox": [
+            0.12173202614379085,
+            0.10164141414141414,
+            0.16258169934640523,
+            0.11047979797979798
+          ]
+        },
+        {
+          "text": "-",
+          "bbox": [
+            0.16748366013071894,
+            0.10542929292929293,
+            0.16993464052287582,
+            0.10606060606060606
+          ]
+        },
+        {
+          "text": "not",
+          "bbox": [
+            0.17565359477124182,
+            0.10164141414141414,
+            0.1919934640522876,
+            0.10858585858585859
+          ]
+        },
+        {
+          "text": "valid",
+          "bbox": [
+            0.1968954248366013,
+            0.10101010101010101,
+            0.22303921568627452,
+            0.10858585858585859
+          ]
+        },
+        {
+          "text": "for",
+          "bbox": [
+            0.22794117647058823,
+            0.10101010101010101,
+            0.24183006535947713,
+            0.10921717171717171
+          ]
+        },
+        {
+          "text": "payment",
+          "bbox": [
+            0.24673202614379086,
+            0.10227272727272728,
+            0.2949346405228758,
+            0.1111111111111111
+          ]
+        },
+        {
+          "text": "Currency:",
+          "bbox": [
+            0.06944444444444445,
+            0.12436868686868686,
+            0.14460784313725492,
+            0.14204545454545456
+          ]
+        },
+        {
+          "text": "USD",
+          "bbox": [
+            0.315359477124183,
+            0.1268939393939394,
+            0.3472222222222222,
+            0.1369949494949495
+          ]
+        },
+        {
+          "text": "Account",
+          "bbox": [
+            0.06944444444444445,
+            0.15467171717171718,
+            0.13316993464052287,
+            0.16477272727272727
+          ]
+        },
+        {
+          "text": "number:",
+          "bbox": [
+            0.1388888888888889,
+            0.15467171717171718,
+            0.20261437908496732,
+            0.16477272727272727
+          ]
+        },
+        {
+          "text": "0000-4821-1004",
+          "bbox": [
+            0.3145424836601307,
+            0.15467171717171718,
+            0.43300653594771243,
+            0.16477272727272727
+          ]
+        },
+        {
+          "text": "Account",
+          "bbox": [
+            0.06944444444444445,
+            0.18244949494949494,
+            0.13316993464052287,
+            0.19255050505050506
+          ]
+        },
+        {
+          "text": "holder:",
+          "bbox": [
+            0.13970588235294118,
+            0.18244949494949494,
+            0.19281045751633988,
+            0.19255050505050506
+          ]
+        },
+        {
+          "text": "Harbor",
+          "bbox": [
+            0.315359477124183,
+            0.18244949494949494,
+            0.36356209150326796,
+            0.1919191919191919
+          ]
+        },
+        {
+          "text": "Research",
+          "bbox": [
+            0.369281045751634,
+            0.18244949494949494,
+            0.43709150326797386,
+            0.19255050505050506
+          ]
+        },
+        {
+          "text": "Ltd",
+          "bbox": [
+            0.44362745098039214,
+            0.1830808080808081,
+            0.46486928104575165,
+            0.1919191919191919
+          ]
+        },
+        {
+          "text": "Period",
+          "bbox": [
+            0.06944444444444445,
+            0.21022727272727273,
+            0.1184640522875817,
+            0.2196969696969697
+          ]
+        },
+        {
+          "text": "start:",
+          "bbox": [
+            0.125,
+            0.21085858585858586,
+            0.1642156862745098,
+            0.22032828282828282
+          ]
+        },
+        {
+          "text": "2026-11-01",
+          "bbox": [
+            0.3145424836601307,
+            0.21022727272727273,
+            0.3946078431372549,
+            0.2196969696969697
+          ]
+        },
+        {
+          "text": "Period",
+          "bbox": [
+            0.06944444444444445,
+            0.2380050505050505,
+            0.1184640522875817,
+            0.2474747474747475
+          ]
+        },
+        {
+          "text": "end:",
+          "bbox": [
+            0.12418300653594772,
+            0.2380050505050505,
+            0.1576797385620915,
+            0.2474747474747475
+          ]
+        },
+        {
+          "text": "2026-11-30",
+          "bbox": [
+            0.3145424836601307,
+            0.2380050505050505,
+            0.39705882352941174,
+            0.2474747474747475
+          ]
+        },
+        {
+          "text": "Opening",
+          "bbox": [
+            0.06944444444444445,
+            0.26830808080808083,
+            0.13398692810457516,
+            0.2809343434343434
+          ]
+        },
+        {
+          "text": "balance:",
+          "bbox": [
+            0.14052287581699346,
+            0.26830808080808083,
+            0.20506535947712418,
+            0.2777777777777778
+          ]
+        },
+        {
+          "text": "15,400.00",
+          "bbox": [
+            0.315359477124183,
+            0.26830808080808083,
+            0.38562091503267976,
+            0.27904040404040403
+          ]
+        },
+        {
+          "text": "Date",
+          "bbox": [
+            0.06944444444444445,
+            0.317550505050505,
+            0.10049019607843138,
+            0.3333333333333333
+          ]
+        },
+        {
+          "text": "Description",
+          "bbox": [
+            0.23447712418300654,
+            0.317550505050505,
+            0.31699346405228757,
+            0.3333333333333333
+          ]
+        },
+        {
+          "text": "Amount",
+          "bbox": [
+            0.6462418300653595,
+            0.317550505050505,
+            0.7009803921568627,
+            0.3333333333333333
+          ]
+        },
+        {
+          "text": "Balance",
+          "bbox": [
+            0.8178104575163399,
+            0.32007575757575757,
+            0.8733660130718954,
+            0.3282828282828283
+          ]
+        },
+        {
+          "text": "2026-11-01",
+          "bbox": [
+            0.06944444444444445,
+            0.3503787878787879,
+            0.14950980392156862,
+            0.36047979797979796
+          ]
+        },
+        {
+          "text": "Client",
+          "bbox": [
+            0.23774509803921567,
+            0.3503787878787879,
+            0.2777777777777778,
+            0.36047979797979796
+          ]
+        },
+        {
+          "text": "deposit",
+          "bbox": [
+            0.2834967320261438,
+            0.351010101010101,
+            0.3349673202614379,
+            0.36237373737373735
+          ]
+        },
+        {
+          "text": "500.00",
+          "bbox": [
+            0.6462418300653595,
+            0.3503787878787879,
+            0.6944444444444444,
+            0.36047979797979796
+          ]
+        },
+        {
+          "text": "15,900.00",
+          "bbox": [
+            0.8186274509803921,
+            0.3503787878787879,
+            0.8888888888888888,
+            0.3611111111111111
+          ]
+        },
+        {
+          "text": "2026-11-02",
+          "bbox": [
+            0.06944444444444445,
+            0.3787878787878788,
+            0.1511437908496732,
+            0.38825757575757575
+          ]
+        },
+        {
+          "text": "Supplier",
+          "bbox": [
+            0.23774509803921567,
+            0.37815656565656564,
+            0.2965686274509804,
+            0.39015151515151514
+          ]
+        },
+        {
+          "text": "transfer",
+          "bbox": [
+            0.3022875816993464,
+            0.37815656565656564,
+            0.3562091503267974,
+            0.38825757575757575
+          ]
+        },
+        {
+          "text": "-125.00",
+          "bbox": [
+            0.6462418300653595,
+            0.3787878787878788,
+            0.7001633986928104,
+            0.38825757575757575
+          ]
+        },
+        {
+          "text": "15,775.00",
+          "bbox": [
+            0.8186274509803921,
+            0.3787878787878788,
+            0.8888888888888888,
+            0.38952020202020204
+          ]
+        },
+        {
+          "text": "2026-11-03",
+          "bbox": [
+            0.06944444444444445,
+            0.4059343434343434,
+            0.1511437908496732,
+            0.41603535353535354
+          ]
+        },
+        {
+          "text": "Service",
+          "bbox": [
+            0.23774509803921567,
+            0.4059343434343434,
+            0.2908496732026144,
+            0.41603535353535354
+          ]
+        },
+        {
+          "text": "charge",
+          "bbox": [
+            0.2965686274509804,
+            0.4065656565656566,
+            0.34558823529411764,
+            0.41792929292929293
+          ]
+        },
+        {
+          "text": "-25.00",
+          "bbox": [
+            0.6462418300653595,
+            0.4059343434343434,
+            0.6911764705882353,
+            0.41603535353535354
+          ]
+        },
+        {
+          "text": "15,750.00",
+          "bbox": [
+            0.8186274509803921,
+            0.4059343434343434,
+            0.8888888888888888,
+            0.4166666666666667
+          ]
+        },
+        {
+          "text": "2026-11-04",
+          "bbox": [
+            0.06944444444444445,
+            0.43434343434343436,
+            0.15196078431372548,
+            0.4431818181818182
+          ]
+        },
+        {
+          "text": "Client",
+          "bbox": [
+            0.23774509803921567,
+            0.4337121212121212,
+            0.2777777777777778,
+            0.4438131313131313
+          ]
+        },
+        {
+          "text": "deposit",
+          "bbox": [
+            0.2834967320261438,
+            0.43434343434343436,
+            0.3349673202614379,
+            0.4457070707070707
+          ]
+        },
+        {
+          "text": "500.00",
+          "bbox": [
+            0.6462418300653595,
+            0.43434343434343436,
+            0.6944444444444444,
+            0.4438131313131313
+          ]
+        },
+        {
+          "text": "16,250.00",
+          "bbox": [
+            0.8186274509803921,
+            0.4337121212121212,
+            0.8888888888888888,
+            0.44507575757575757
+          ]
+        },
+        {
+          "text": "2026-11-05",
+          "bbox": [
+            0.06944444444444445,
+            0.461489898989899,
+            0.1511437908496732,
+            0.4715909090909091
+          ]
+        },
+        {
+          "text": "Supplier",
+          "bbox": [
+            0.23774509803921567,
+            0.461489898989899,
+            0.2965686274509804,
+            0.4734848484848485
+          ]
+        },
+        {
+          "text": "transfer",
+          "bbox": [
+            0.3022875816993464,
+            0.461489898989899,
+            0.3562091503267974,
+            0.4715909090909091
+          ]
+        },
+        {
+          "text": "-125.00",
+          "bbox": [
+            0.6462418300653595,
+            0.4621212121212121,
+            0.7001633986928104,
+            0.4715909090909091
+          ]
+        },
+        {
+          "text": "16,125.00",
+          "bbox": [
+            0.8186274509803921,
+            0.461489898989899,
+            0.8888888888888888,
+            0.4715909090909091
+          ]
+        },
+        {
+          "text": "2026-11-06",
+          "bbox": [
+            0.06944444444444445,
+            0.4898989898989899,
+            0.1511437908496732,
+            0.49936868686868685
+          ]
+        },
+        {
+          "text": "Service",
+          "bbox": [
+            0.23774509803921567,
+            0.48926767676767674,
+            0.2908496732026144,
+            0.49936868686868685
+          ]
+        },
+        {
+          "text": "charge",
+          "bbox": [
+            0.2965686274509804,
+            0.4898989898989899,
+            0.34558823529411764,
+            0.5012626262626263
+          ]
+        },
+        {
+          "text": "-25.00",
+          "bbox": [
+            0.6462418300653595,
+            0.4898989898989899,
+            0.6911764705882353,
+            0.49936868686868685
+          ]
+        },
+        {
+          "text": "16,100.00",
+          "bbox": [
+            0.8186274509803921,
+            0.48926767676767674,
+            0.8888888888888888,
+            0.5006313131313131
+          ]
+        },
+        {
+          "text": "2026-11-07",
+          "bbox": [
+            0.06944444444444445,
+            0.5170454545454546,
+            0.15196078431372548,
+            0.5271464646464646
+          ]
+        },
+        {
+          "text": "Client",
+          "bbox": [
+            0.23774509803921567,
+            0.5170454545454546,
+            0.2777777777777778,
+            0.5271464646464646
+          ]
+        },
+        {
+          "text": "deposit",
+          "bbox": [
+            0.2834967320261438,
+            0.5176767676767676,
+            0.3349673202614379,
+            0.5290404040404041
+          ]
+        },
+        {
+          "text": "500.00",
+          "bbox": [
+            0.6462418300653595,
+            0.5170454545454546,
+            0.6944444444444444,
+            0.5271464646464646
+          ]
+        },
+        {
+          "text": "16,600.00",
+          "bbox": [
+            0.8186274509803921,
+            0.5170454545454546,
+            0.8888888888888888,
+            0.5277777777777778
+          ]
+        },
+        {
+          "text": "2026-11-08",
+          "bbox": [
+            0.06944444444444445,
+            0.5454545454545454,
+            0.1511437908496732,
+            0.5549242424242424
+          ]
+        },
+        {
+          "text": "Supplier",
+          "bbox": [
+            0.23774509803921567,
+            0.5448232323232324,
+            0.2965686274509804,
+            0.5568181818181818
+          ]
+        },
+        {
+          "text": "transfer",
+          "bbox": [
+            0.3022875816993464,
+            0.5448232323232324,
+            0.3562091503267974,
+            0.5549242424242424
+          ]
+        },
+        {
+          "text": "-125.00",
+          "bbox": [
+            0.6462418300653595,
+            0.5454545454545454,
+            0.7001633986928104,
+            0.5549242424242424
+          ]
+        },
+        {
+          "text": "16,475.00",
+          "bbox": [
+            0.8186274509803921,
+            0.5448232323232324,
+            0.8888888888888888,
+            0.5561868686868687
+          ]
+        },
+        {
+          "text": "Total",
+          "bbox": [
+            0.06862745098039216,
+            0.5978535353535354,
+            0.10702614379084967,
+            0.6079545454545454
+          ]
+        },
+        {
+          "text": "credits:",
+          "bbox": [
+            0.11274509803921569,
+            0.5978535353535354,
+            0.16993464052287582,
+            0.6079545454545454
+          ]
+        },
+        {
+          "text": "1,500.00",
+          "bbox": [
+            0.315359477124183,
+            0.5978535353535354,
+            0.37663398692810457,
+            0.6079545454545454
+          ]
+        },
+        {
+          "text": "Total",
+          "bbox": [
+            0.06862745098039216,
+            0.6268939393939394,
+            0.10702614379084967,
+            0.6363636363636364
+          ]
+        },
+        {
+          "text": "debits:",
+          "bbox": [
+            0.11274509803921569,
+            0.6268939393939394,
+            0.1650326797385621,
+            0.6369949494949495
+          ]
+        },
+        {
+          "text": "425.00",
+          "bbox": [
+            0.3145424836601307,
+            0.6268939393939394,
+            0.3627450980392157,
+            0.6363636363636364
+          ]
+        },
+        {
+          "text": "Closing",
+          "bbox": [
+            0.06944444444444445,
+            0.6559343434343434,
+            0.12745098039215685,
+            0.6685606060606061
+          ]
+        },
+        {
+          "text": "balance:",
+          "bbox": [
+            0.13398692810457516,
+            0.6559343434343434,
+            0.19852941176470587,
+            0.6660353535353535
+          ]
+        },
+        {
+          "text": "16,475.00",
+          "bbox": [
+            0.3161764705882353,
+            0.6559343434343434,
+            0.38562091503267976,
+            0.6672979797979798
+          ]
+        },
+        {
+          "text": "Please",
+          "bbox": [
+            0.06944444444444445,
+            0.7051767676767676,
+            0.11274509803921569,
+            0.7140151515151515
+          ]
+        },
+        {
+          "text": "review",
+          "bbox": [
+            0.1184640522875817,
+            0.7051767676767676,
+            0.15931372549019607,
+            0.7140151515151515
+          ]
+        },
+        {
+          "text": "transactions",
+          "bbox": [
+            0.1650326797385621,
+            0.7051767676767676,
+            0.2426470588235294,
+            0.7140151515151515
+          ]
+        },
+        {
+          "text": "and",
+          "bbox": [
+            0.24836601307189543,
+            0.7051767676767676,
+            0.27124183006535946,
+            0.7140151515151515
+          ]
+        },
+        {
+          "text": "report",
+          "bbox": [
+            0.2769607843137255,
+            0.7058080808080808,
+            0.3137254901960784,
+            0.7159090909090909
+          ]
+        },
+        {
+          "text": "discrepancies",
+          "bbox": [
+            0.3194444444444444,
+            0.7051767676767676,
+            0.4084967320261438,
+            0.7159090909090909
+          ]
+        },
+        {
+          "text": "within",
+          "bbox": [
+            0.4133986928104575,
+            0.7051767676767676,
+            0.4493464052287582,
+            0.7133838383838383
+          ]
+        },
+        {
+          "text": "30",
+          "bbox": [
+            0.4550653594771242,
+            0.7051767676767676,
+            0.47058823529411764,
+            0.7140151515151515
+          ]
+        },
+        {
+          "text": "days.",
+          "bbox": [
+            0.47549019607843135,
+            0.7051767676767676,
+            0.5089869281045751,
+            0.7159090909090909
+          ]
+        },
+        {
+          "text": "STATEMENT-005",
+          "bbox": [
+            0.06944444444444445,
+            0.9494949494949495,
+            0.17320261437908496,
+            0.9570707070707071
+          ]
+        },
+        {
+          "text": "|",
+          "bbox": [
+            0.18218954248366012,
+            0.9507575757575758,
+            0.1830065359477124,
+            0.9583333333333334
+          ]
+        },
+        {
+          "text": "Page",
+          "bbox": [
+            0.19281045751633988,
+            0.9494949494949495,
+            0.22140522875816993,
+            0.9589646464646465
+          ]
+        },
+        {
+          "text": "1",
+          "bbox": [
+            0.22794117647058823,
+            0.9501262626262627,
+            0.2312091503267974,
+            0.9570707070707071
+          ]
+        },
+        {
+          "text": "‘Synthetic",
+          "bbox": [
+            0.06944444444444445,
+            0.9678030303030303,
+            0.11519607843137254,
+            0.9766414141414141
+          ]
+        },
+        {
+          "text": "benchmark",
+          "bbox": [
+            0.119281045751634,
+            0.9684343434343434,
+            0.17483660130718953,
+            0.9747474747474747
+          ]
+        },
+        {
+          "text": "document.",
+          "bbox": [
+            0.17892156862745098,
+            0.9684343434343434,
+            0.22875816993464052,
+            0.9747474747474747
+          ]
+        },
+        {
+          "text": "All",
+          "bbox": [
+            0.23529411764705882,
+            0.9684343434343434,
+            0.24673202614379086,
+            0.9747474747474747
+          ]
+        },
+        {
+          "text": "parties",
+          "bbox": [
+            0.25163398692810457,
+            0.9690656565656566,
+            0.28513071895424835,
+            0.9766414141414141
+          ]
+        },
+        {
+          "text": "and",
+          "bbox": [
+            0.28921568627450983,
+            0.9684343434343434,
+            0.30718954248366015,
+            0.9747474747474747
+          ]
+        },
+        {
+          "text": "account",
+          "bbox": [
+            0.3112745098039216,
+            0.9696969696969697,
+            0.35049019607843135,
+            0.9747474747474747
+          ]
+        },
+        {
+          "text": "details",
+          "bbox": [
+            0.3545751633986928,
+            0.9684343434343434,
+            0.38643790849673204,
+            0.9747474747474747
+          ]
+        },
+        {
+          "text": "are",
+          "bbox": [
+            0.39133986928104575,
+            0.9703282828282829,
+            0.40604575163398693,
+            0.9747474747474747
+          ]
+        },
+        {
+          "text": "fictional.",
+          "bbox": [
+            0.41094771241830064,
+            0.9684343434343434,
+            0.4485294117647059,
+            0.9747474747474747
+          ]
+        }
+      ],
+      "extraction_method": "ocr"
+    }
+  ],
+  "warnings": [
+    "Unsupported document type"
+  ]
+}

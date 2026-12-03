@@ -1,0 +1,2016 @@
+{
+  "schema_version": "1.0",
+  "document_id": "invoice-012",
+  "document_type": "invoice",
+  "source_file": "invoice-012.pdf",
+  "source_sha256": "e6d4d0858fba63687a8b2d12ed6c32c4c02d28749c7924870f5f77d1517ab433",
+  "page_count": 1,
+  "status": "complete",
+  "fields": [
+    {
+      "id": "currency",
+      "field": "currency",
+      "value": "JPY",
+      "data_type": "text",
+      "currency": null,
+      "raw_text": "JPY",
+      "page": 1,
+      "bbox": [
+        0.31862745098039214,
+        0.12279040404040405,
+        0.3485947652579912,
+        0.1401388861916282
+      ],
+      "extraction_method": "pdf_text",
+      "status": "extracted",
+      "evidence": [],
+      "ocr_confidence": null
+    },
+    {
+      "id": "invoice_number",
+      "field": "invoice_number",
+      "value": "NB-2026-0012",
+      "data_type": "text",
+      "currency": null,
+      "raw_text": "NB-2026-0012",
+      "page": 1,
+      "bbox": [
+        0.31862745098039214,
+        0.14804292929292928,
+        0.4248856189204197,
+        0.16539142107722735
+      ],
+      "extraction_method": "pdf_text",
+      "status": "extracted",
+      "evidence": [],
+      "ocr_confidence": null
+    },
+    {
+      "id": "invoice_date",
+      "field": "invoice_date",
+      "value": "2026-11-01",
+      "data_type": "date",
+      "currency": null,
+      "raw_text": "2026-11-01",
+      "page": 1,
+      "bbox": [
+        0.31862745098039214,
+        0.17329545454545456,
+        0.4021895165536918,
+        0.1906439463297526
+      ],
+      "extraction_method": "pdf_text",
+      "status": "extracted",
+      "evidence": [],
+      "ocr_confidence": null
+    },
+    {
+      "id": "supply_date",
+      "field": "supply_date",
+      "value": "2026-10-31",
+      "data_type": "date",
+      "currency": null,
+      "raw_text": "2026-10-31",
+      "page": 1,
+      "bbox": [
+        0.31862745098039214,
+        0.1985479797979798,
+        0.4021895165536918,
+        0.21589647158227784
+      ],
+      "extraction_method": "pdf_text",
+      "status": "extracted",
+      "evidence": [],
+      "ocr_confidence": null
+    },
+    {
+      "id": "due_date",
+      "field": "due_date",
+      "value": "2026-12-01",
+      "data_type": "date",
+      "currency": null,
+      "raw_text": "2026-12-01",
+      "page": 1,
+      "bbox": [
+        0.31862745098039214,
+        0.22380050505050506,
+        0.4021895165536918,
+        0.24114899683480312
+      ],
+      "extraction_method": "pdf_text",
+      "status": "extracted",
+      "evidence": [],
+      "ocr_confidence": null
+    },
+    {
+      "id": "supplier",
+      "field": "supplier",
+      "value": "Northbridge Services Ltd",
+      "data_type": "text",
+      "currency": null,
+      "raw_text": "Northbridge Services Ltd",
+      "page": 1,
+      "bbox": [
+        0.31862745098039214,
+        0.2490530303030303,
+        0.49843133664598654,
+        0.26640152208732837
+      ],
+      "extraction_method": "pdf_text",
+      "status": "extracted",
+      "evidence": [],
+      "ocr_confidence": null
+    },
+    {
+      "id": "customer",
+      "field": "customer",
+      "value": "Harbor Research Ltd",
+      "data_type": "text",
+      "currency": null,
+      "raw_text": "Harbor Research Ltd",
+      "page": 1,
+      "bbox": [
+        0.31862745098039214,
+        0.29198232323232326,
+        0.47027772392322814,
+        0.3093308150166213
+      ],
+      "extraction_method": "pdf_text",
+      "status": "extracted",
+      "evidence": [],
+      "ocr_confidence": null
+    },
+    {
+      "id": "subtotal",
+      "field": "subtotal",
+      "value": "2740",
+      "data_type": "money",
+      "currency": "JPY",
+      "raw_text": "2,740",
+      "page": 1,
+      "bbox": [
+        0.31862745098039214,
+        0.6013257575757576,
+        0.35950978597005206,
+        0.6186742300939079
+      ],
+      "extraction_method": "pdf_text",
+      "status": "extracted",
+      "evidence": [],
+      "ocr_confidence": null
+    },
+    {
+      "id": "discount",
+      "field": "discount",
+      "value": "20",
+      "data_type": "money",
+      "currency": "JPY",
+      "raw_text": "20",
+      "page": 1,
+      "bbox": [
+        0.31862745098039214,
+        0.6303661616161617,
+        0.33679737764246326,
+        0.6477146341343119
+      ],
+      "extraction_method": "pdf_text",
+      "status": "extracted",
+      "evidence": [],
+      "ocr_confidence": null
+    },
+    {
+      "id": "tax",
+      "field": "tax",
+      "value": "272",
+      "data_type": "money",
+      "currency": "JPY",
+      "raw_text": "272",
+      "page": 1,
+      "bbox": [
+        0.31862745098039214,
+        0.6594065656565656,
+        0.3458823409734988,
+        0.6767550381747159
+      ],
+      "extraction_method": "pdf_text",
+      "status": "extracted",
+      "evidence": [],
+      "ocr_confidence": null
+    },
+    {
+      "id": "invoice_total",
+      "field": "invoice_total",
+      "value": "2992",
+      "data_type": "money",
+      "currency": "JPY",
+      "raw_text": "2,992",
+      "page": 1,
+      "bbox": [
+        0.31862745098039214,
+        0.6884469696969697,
+        0.35950978597005206,
+        0.7057954422151199
+      ],
+      "extraction_method": "pdf_text",
+      "status": "extracted",
+      "evidence": [],
+      "ocr_confidence": null
+    }
+  ],
+  "tables": [
+    {
+      "id": "primary",
+      "rows": [
+        {
+          "id": "row-001",
+          "cells": [
+            {
+              "id": "row-001.description",
+              "field": "description",
+              "value": "Research support",
+              "data_type": "text",
+              "currency": null,
+              "raw_text": "Research support",
+              "page": 1,
+              "bbox": [
+                0.07352941176470588,
+                0.40940656565656564,
+                0.2024836446724686,
+                0.4267550381747159
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            },
+            {
+              "id": "row-001.quantity",
+              "field": "quantity",
+              "value": "1",
+              "data_type": "decimal",
+              "currency": null,
+              "raw_text": "1",
+              "page": 1,
+              "bbox": [
+                0.45751633986928103,
+                0.40940656565656564,
+                0.46660130320031656,
+                0.4267550381747159
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            },
+            {
+              "id": "row-001.unit_price",
+              "field": "unit_price",
+              "value": "200",
+              "data_type": "money",
+              "currency": "JPY",
+              "raw_text": "200",
+              "page": 1,
+              "bbox": [
+                0.5310457516339869,
+                0.40940656565656564,
+                0.5583006416270936,
+                0.4267550381747159
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            },
+            {
+              "id": "row-001.line_discount",
+              "field": "line_discount",
+              "value": "5",
+              "data_type": "money",
+              "currency": "JPY",
+              "raw_text": "5",
+              "page": 1,
+              "bbox": [
+                0.6781045751633987,
+                0.40940656565656564,
+                0.6871895384944342,
+                0.4267550381747159
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            },
+            {
+              "id": "row-001.amount",
+              "field": "amount",
+              "value": "195",
+              "data_type": "money",
+              "currency": "JPY",
+              "raw_text": "195",
+              "page": 1,
+              "bbox": [
+                0.8251633986928104,
+                0.40940656565656564,
+                0.8524182886859171,
+                0.4267550381747159
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            }
+          ]
+        },
+        {
+          "id": "row-002",
+          "cells": [
+            {
+              "id": "row-002.description",
+              "field": "description",
+              "value": "Data preparation",
+              "data_type": "text",
+              "currency": null,
+              "raw_text": "Data preparation",
+              "page": 1,
+              "bbox": [
+                0.07352941176470588,
+                0.4371843434343434,
+                0.19522873872245838,
+                0.4545328159524937
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            },
+            {
+              "id": "row-002.quantity",
+              "field": "quantity",
+              "value": "2",
+              "data_type": "decimal",
+              "currency": null,
+              "raw_text": "2",
+              "page": 1,
+              "bbox": [
+                0.45751633986928103,
+                0.4371843434343434,
+                0.46660130320031656,
+                0.4545328159524937
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            },
+            {
+              "id": "row-002.unit_price",
+              "field": "unit_price",
+              "value": "225",
+              "data_type": "money",
+              "currency": "JPY",
+              "raw_text": "225",
+              "page": 1,
+              "bbox": [
+                0.5310457516339869,
+                0.4371843434343434,
+                0.5583006416270936,
+                0.4545328159524937
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            },
+            {
+              "id": "row-002.line_discount",
+              "field": "line_discount",
+              "value": "0",
+              "data_type": "money",
+              "currency": "JPY",
+              "raw_text": "0",
+              "page": 1,
+              "bbox": [
+                0.6781045751633987,
+                0.4371843434343434,
+                0.6871895384944342,
+                0.4545328159524937
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            },
+            {
+              "id": "row-002.amount",
+              "field": "amount",
+              "value": "450",
+              "data_type": "money",
+              "currency": "JPY",
+              "raw_text": "450",
+              "page": 1,
+              "bbox": [
+                0.8251633986928104,
+                0.4371843434343434,
+                0.8524182886859171,
+                0.4545328159524937
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            }
+          ]
+        },
+        {
+          "id": "row-003",
+          "cells": [
+            {
+              "id": "row-003.description",
+              "field": "description",
+              "value": "Review services",
+              "data_type": "text",
+              "currency": null,
+              "raw_text": "Review services",
+              "page": 1,
+              "bbox": [
+                0.07352941176470588,
+                0.4649621212121212,
+                0.19155228060055401,
+                0.48231059373027146
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            },
+            {
+              "id": "row-003.quantity",
+              "field": "quantity",
+              "value": "3",
+              "data_type": "decimal",
+              "currency": null,
+              "raw_text": "3",
+              "page": 1,
+              "bbox": [
+                0.45751633986928103,
+                0.4649621212121212,
+                0.46660130320031656,
+                0.48231059373027146
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            },
+            {
+              "id": "row-003.unit_price",
+              "field": "unit_price",
+              "value": "250",
+              "data_type": "money",
+              "currency": "JPY",
+              "raw_text": "250",
+              "page": 1,
+              "bbox": [
+                0.5310457516339869,
+                0.4649621212121212,
+                0.5583006416270936,
+                0.48231059373027146
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            },
+            {
+              "id": "row-003.line_discount",
+              "field": "line_discount",
+              "value": "0",
+              "data_type": "money",
+              "currency": "JPY",
+              "raw_text": "0",
+              "page": 1,
+              "bbox": [
+                0.6781045751633987,
+                0.4649621212121212,
+                0.6871895384944342,
+                0.48231059373027146
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            },
+            {
+              "id": "row-003.amount",
+              "field": "amount",
+              "value": "750",
+              "data_type": "money",
+              "currency": "JPY",
+              "raw_text": "750",
+              "page": 1,
+              "bbox": [
+                0.8251633986928104,
+                0.4649621212121212,
+                0.8524182886859171,
+                0.48231059373027146
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            }
+          ]
+        },
+        {
+          "id": "row-004",
+          "cells": [
+            {
+              "id": "row-004.description",
+              "field": "description",
+              "value": "Technical support",
+              "data_type": "text",
+              "currency": null,
+              "raw_text": "Technical support",
+              "page": 1,
+              "bbox": [
+                0.07352941176470588,
+                0.492739898989899,
+                0.2024836446724686,
+                0.5100883715080492
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            },
+            {
+              "id": "row-004.quantity",
+              "field": "quantity",
+              "value": "1",
+              "data_type": "decimal",
+              "currency": null,
+              "raw_text": "1",
+              "page": 1,
+              "bbox": [
+                0.45751633986928103,
+                0.492739898989899,
+                0.46660130320031656,
+                0.5100883715080492
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            },
+            {
+              "id": "row-004.unit_price",
+              "field": "unit_price",
+              "value": "275",
+              "data_type": "money",
+              "currency": "JPY",
+              "raw_text": "275",
+              "page": 1,
+              "bbox": [
+                0.5310457516339869,
+                0.492739898989899,
+                0.5583006416270936,
+                0.5100883715080492
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            },
+            {
+              "id": "row-004.line_discount",
+              "field": "line_discount",
+              "value": "5",
+              "data_type": "money",
+              "currency": "JPY",
+              "raw_text": "5",
+              "page": 1,
+              "bbox": [
+                0.6781045751633987,
+                0.492739898989899,
+                0.6871895384944342,
+                0.5100883715080492
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            },
+            {
+              "id": "row-004.amount",
+              "field": "amount",
+              "value": "270",
+              "data_type": "money",
+              "currency": "JPY",
+              "raw_text": "270",
+              "page": 1,
+              "bbox": [
+                0.8251633986928104,
+                0.492739898989899,
+                0.8524182886859171,
+                0.5100883715080492
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            }
+          ]
+        },
+        {
+          "id": "row-005",
+          "cells": [
+            {
+              "id": "row-005.description",
+              "field": "description",
+              "value": "Research support",
+              "data_type": "text",
+              "currency": null,
+              "raw_text": "Research support",
+              "page": 1,
+              "bbox": [
+                0.07352941176470588,
+                0.5205176767676768,
+                0.2024836446724686,
+                0.537866149285827
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            },
+            {
+              "id": "row-005.quantity",
+              "field": "quantity",
+              "value": "2",
+              "data_type": "decimal",
+              "currency": null,
+              "raw_text": "2",
+              "page": 1,
+              "bbox": [
+                0.45751633986928103,
+                0.5205176767676768,
+                0.46660130320031656,
+                0.537866149285827
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            },
+            {
+              "id": "row-005.unit_price",
+              "field": "unit_price",
+              "value": "200",
+              "data_type": "money",
+              "currency": "JPY",
+              "raw_text": "200",
+              "page": 1,
+              "bbox": [
+                0.5310457516339869,
+                0.5205176767676768,
+                0.5583006416270936,
+                0.537866149285827
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            },
+            {
+              "id": "row-005.line_discount",
+              "field": "line_discount",
+              "value": "0",
+              "data_type": "money",
+              "currency": "JPY",
+              "raw_text": "0",
+              "page": 1,
+              "bbox": [
+                0.6781045751633987,
+                0.5205176767676768,
+                0.6871895384944342,
+                0.537866149285827
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            },
+            {
+              "id": "row-005.amount",
+              "field": "amount",
+              "value": "400",
+              "data_type": "money",
+              "currency": "JPY",
+              "raw_text": "400",
+              "page": 1,
+              "bbox": [
+                0.8251633986928104,
+                0.5205176767676768,
+                0.8524182886859171,
+                0.537866149285827
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            }
+          ]
+        },
+        {
+          "id": "row-006",
+          "cells": [
+            {
+              "id": "row-006.description",
+              "field": "description",
+              "value": "Data preparation",
+              "data_type": "text",
+              "currency": null,
+              "raw_text": "Data preparation",
+              "page": 1,
+              "bbox": [
+                0.07352941176470588,
+                0.5482954545454546,
+                0.19522873872245838,
+                0.5656439270636048
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            },
+            {
+              "id": "row-006.quantity",
+              "field": "quantity",
+              "value": "3",
+              "data_type": "decimal",
+              "currency": null,
+              "raw_text": "3",
+              "page": 1,
+              "bbox": [
+                0.45751633986928103,
+                0.5482954545454546,
+                0.46660130320031656,
+                0.5656439270636048
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            },
+            {
+              "id": "row-006.unit_price",
+              "field": "unit_price",
+              "value": "225",
+              "data_type": "money",
+              "currency": "JPY",
+              "raw_text": "225",
+              "page": 1,
+              "bbox": [
+                0.5310457516339869,
+                0.5482954545454546,
+                0.5583006416270936,
+                0.5656439270636048
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            },
+            {
+              "id": "row-006.line_discount",
+              "field": "line_discount",
+              "value": "0",
+              "data_type": "money",
+              "currency": "JPY",
+              "raw_text": "0",
+              "page": 1,
+              "bbox": [
+                0.6781045751633987,
+                0.5482954545454546,
+                0.6871895384944342,
+                0.5656439270636048
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            },
+            {
+              "id": "row-006.amount",
+              "field": "amount",
+              "value": "675",
+              "data_type": "money",
+              "currency": "JPY",
+              "raw_text": "675",
+              "page": 1,
+              "bbox": [
+                0.8251633986928104,
+                0.5482954545454546,
+                0.8524182886859171,
+                0.5656439270636048
+              ],
+              "extraction_method": "pdf_text",
+              "status": "extracted",
+              "evidence": [],
+              "ocr_confidence": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "text": "INVOICE\nNORTHBRIDGE / BUSINESS SERVICES\nFictional sample - not valid for payment\nCurrency: JPY\nInvoice no.: NB-2026-0012\nDate issued: 2026-11-01\nSupply date: 2026-10-31\nDue date: 2026-12-01\nIssued by: Northbridge Services Ltd\n10 Example Street, Tokyo, Japan\nBill to: Harbor Research Ltd\n22 Sample Lane - Accounts Payable\nRegistration: T0000000000000 (fictional); consumption tax: 10%.\nDescription Qty Unit price Discount Amount\nResearch support 1 200 5 195\nData preparation 2 225 0 450\nReview services 3 250 0 750\nTechnical support 1 275 5 270\nResearch support 2 200 0 400\nData preparation 3 225 0 675\nSubtotal: 2,740\nInvoice discount: 20\nConsumption tax: 272\nAmount payable: 2,992\nTerms: Net 30. Tax calculated on net subtotal after invoice discount.\nINVOICE-012 | Page 1\nSynthetic benchmark document. All parties and account details are fictional.",
+      "blocks": [
+        {
+          "text": "INVOICE",
+          "bbox": [
+            0.07352941176470588,
+            0.01608585829686637,
+            0.19447059880674275,
+            0.04738131436434659
+          ]
+        },
+        {
+          "text": "NORTHBRIDGE",
+          "bbox": [
+            0.07352941176470588,
+            0.07352272669474284,
+            0.20732680177376941,
+            0.09264772588556464
+          ]
+        },
+        {
+          "text": "/",
+          "bbox": [
+            0.2173202614379085,
+            0.07352272669474284,
+            0.22231699126997803,
+            0.09264772588556464
+          ]
+        },
+        {
+          "text": "BUSINESS",
+          "bbox": [
+            0.23231045093411715,
+            0.07352272669474284,
+            0.3241928449643204,
+            0.09264772588556464
+          ]
+        },
+        {
+          "text": "SERVICES",
+          "bbox": [
+            0.3291895747963899,
+            0.07352272669474284,
+            0.4200833887835733,
+            0.09264772588556464
+          ]
+        },
+        {
+          "text": "Fictional",
+          "bbox": [
+            0.07352941176470588,
+            0.0977272746538875,
+            0.1221960728464563,
+            0.11160605844825205
+          ]
+        },
+        {
+          "text": "sample",
+          "bbox": [
+            0.1258300581788705,
+            0.0977272746538875,
+            0.1679607715482026,
+            0.11160605844825205
+          ]
+        },
+        {
+          "text": "-",
+          "bbox": [
+            0.17159475688061682,
+            0.0977272746538875,
+            0.17594770045062297,
+            0.11160605844825205
+          ]
+        },
+        {
+          "text": "not",
+          "bbox": [
+            0.17958168578303718,
+            0.0977272746538875,
+            0.19775161244510825,
+            0.11160605844825205
+          ]
+        },
+        {
+          "text": "valid",
+          "bbox": [
+            0.20138559777752246,
+            0.0977272746538875,
+            0.2282614115796058,
+            0.11160605844825205
+          ]
+        },
+        {
+          "text": "for",
+          "bbox": [
+            0.23189539691202002,
+            0.0977272746538875,
+            0.24715029647926878,
+            0.11160605844825205
+          ]
+        },
+        {
+          "text": "payment",
+          "bbox": [
+            0.250784281811683,
+            0.0977272746538875,
+            0.3009149887982537,
+            0.11160605844825205
+          ]
+        },
+        {
+          "text": "INVOICE-012",
+          "bbox": [
+            0.07352941176470588,
+            0.9462121520379577,
+            0.15343789493336396,
+            0.9600909454653962
+          ]
+        },
+        {
+          "text": "|",
+          "bbox": [
+            0.16070586559819242,
+            0.9462121520379577,
+            0.16410456140056934,
+            0.9600909454653962
+          ]
+        },
+        {
+          "text": "Page",
+          "bbox": [
+            0.17137253206539776,
+            0.9462121520379577,
+            0.20189539591471353,
+            0.9600909454653962
+          ]
+        },
+        {
+          "text": "1",
+          "bbox": [
+            0.20552938124712775,
+            0.9462121520379577,
+            0.2127973519119562,
+            0.9600909454653962
+          ]
+        },
+        {
+          "text": "Synthetic",
+          "bbox": [
+            0.07352941176470588,
+            0.9652461812953756,
+            0.12057353001014859,
+            0.9773901737097538
+          ]
+        },
+        {
+          "text": "benchmark",
+          "bbox": [
+            0.12375326717601103,
+            0.9652461812953756,
+            0.18032515282724418,
+            0.9773901737097538
+          ]
+        },
+        {
+          "text": "document.",
+          "bbox": [
+            0.18350488999310663,
+            0.9652461812953756,
+            0.23690845763761234,
+            0.9773901737097538
+          ]
+        },
+        {
+          "text": "All",
+          "bbox": [
+            0.24008819480347476,
+            0.9652461812953756,
+            0.2527957243077895,
+            0.9773901737097538
+          ]
+        },
+        {
+          "text": "parties",
+          "bbox": [
+            0.25597546147365197,
+            0.9652461812953756,
+            0.29030060612298303,
+            0.9773901737097538
+          ]
+        },
+        {
+          "text": "and",
+          "bbox": [
+            0.2934803432888455,
+            0.9652461812953756,
+            0.31255876628402013,
+            0.9773901737097538
+          ]
+        },
+        {
+          "text": "account",
+          "bbox": [
+            0.3157385034498826,
+            0.9652461812953756,
+            0.3557940464393765,
+            0.9773901737097538
+          ]
+        },
+        {
+          "text": "details",
+          "bbox": [
+            0.35897378360523896,
+            0.9652461812953756,
+            0.3920293321796492,
+            0.9773901737097538
+          ]
+        },
+        {
+          "text": "are",
+          "bbox": [
+            0.39520906934551164,
+            0.9652461812953756,
+            0.4117368311663858,
+            0.9773901737097538
+          ]
+        },
+        {
+          "text": "fictional.",
+          "bbox": [
+            0.41491656833224827,
+            0.9652461812953756,
+            0.45687078338822507,
+            0.9773901737097538
+          ]
+        },
+        {
+          "text": "Currency:",
+          "bbox": [
+            0.07352941176470588,
+            0.12285353920676491,
+            0.15070260739793964,
+            0.14023989860457603
+          ]
+        },
+        {
+          "text": "JPY",
+          "bbox": [
+            0.31862745098039214,
+            0.12279040404040405,
+            0.3485947652579912,
+            0.1401388861916282
+          ]
+        },
+        {
+          "text": "Invoice",
+          "bbox": [
+            0.07352941176470588,
+            0.14810606445929017,
+            0.1298365873448989,
+            0.1654924334901752
+          ]
+        },
+        {
+          "text": "no.:",
+          "bbox": [
+            0.13437906901041666,
+            0.14810606445929017,
+            0.16433005239449294,
+            0.1654924334901752
+          ]
+        },
+        {
+          "text": "NB-2026-0012",
+          "bbox": [
+            0.31862745098039214,
+            0.14804292929292928,
+            0.4248856189204197,
+            0.16539142107722735
+          ]
+        },
+        {
+          "text": "Date",
+          "bbox": [
+            0.07352941176470588,
+            0.17335858971181542,
+            0.1089379055048126,
+            0.19074495874270045
+          ]
+        },
+        {
+          "text": "issued:",
+          "bbox": [
+            0.11348038717033038,
+            0.17335858971181542,
+            0.17068626054751326,
+            0.19074495874270045
+          ]
+        },
+        {
+          "text": "2026-11-01",
+          "bbox": [
+            0.31862745098039214,
+            0.17329545454545456,
+            0.4021895165536918,
+            0.1906439463297526
+          ]
+        },
+        {
+          "text": "Supply",
+          "bbox": [
+            0.07352941176470588,
+            0.19861111496434067,
+            0.12800652996387357,
+            0.2159974839952257
+          ]
+        },
+        {
+          "text": "date:",
+          "bbox": [
+            0.13254901162939134,
+            0.19861111496434067,
+            0.17158495834450316,
+            0.2159974839952257
+          ]
+        },
+        {
+          "text": "2026-10-31",
+          "bbox": [
+            0.31862745098039214,
+            0.1985479797979798,
+            0.4021895165536918,
+            0.21589647158227784
+          ]
+        },
+        {
+          "text": "Due",
+          "bbox": [
+            0.07352941176470588,
+            0.22386364021686592,
+            0.1043954300724603,
+            0.24125000924775095
+          ]
+        },
+        {
+          "text": "date:",
+          "bbox": [
+            0.10893791797114354,
+            0.22386364021686592,
+            0.14797386468625537,
+            0.24125000924775095
+          ]
+        },
+        {
+          "text": "2026-12-01",
+          "bbox": [
+            0.31862745098039214,
+            0.22380050505050506,
+            0.4021895165536918,
+            0.24114899683480312
+          ]
+        },
+        {
+          "text": "Issued",
+          "bbox": [
+            0.07352941176470588,
+            0.24911616546939117,
+            0.12529411814571206,
+            0.2665025345002762
+          ]
+        },
+        {
+          "text": "by:",
+          "bbox": [
+            0.12983659981122983,
+            0.24911616546939117,
+            0.15434640373279845,
+            0.2665025345002762
+          ]
+        },
+        {
+          "text": "Northbridge",
+          "bbox": [
+            0.31862745098039214,
+            0.2490530303030303,
+            0.4039869121476716,
+            0.26640152208732837
+          ]
+        },
+        {
+          "text": "Services",
+          "bbox": [
+            0.4085293938131893,
+            0.2490530303030303,
+            0.4711764466528799,
+            0.26640152208732837
+          ]
+        },
+        {
+          "text": "Ltd",
+          "bbox": [
+            0.4757189283183977,
+            0.2490530303030303,
+            0.49843133664598654,
+            0.26640152208732837
+          ]
+        },
+        {
+          "text": "10",
+          "bbox": [
+            0.31862745098039214,
+            0.2680871173588916,
+            0.33498038497625615,
+            0.283700750331686
+          ]
+        },
+        {
+          "text": "Example",
+          "bbox": [
+            0.3390686184752221,
+            0.2680871173588916,
+            0.39627449185240504,
+            0.283700750331686
+          ]
+        },
+        {
+          "text": "Street,",
+          "bbox": [
+            0.400362725351371,
+            0.2680871173588916,
+            0.4436862920623979,
+            0.283700750331686
+          ]
+        },
+        {
+          "text": "Tokyo,",
+          "bbox": [
+            0.44777455049402576,
+            0.2680871173588916,
+            0.49190690782335067,
+            0.283700750331686
+          ]
+        },
+        {
+          "text": "Japan",
+          "bbox": [
+            0.4959951662549786,
+            0.2680871173588916,
+            0.5360539754231771,
+            0.283700750331686
+          ]
+        },
+        {
+          "text": "Bill",
+          "bbox": [
+            0.07352941176470588,
+            0.2920454583986841,
+            0.09895424437678717,
+            0.30943182742956915
+          ]
+        },
+        {
+          "text": "to:",
+          "bbox": [
+            0.10349672604230495,
+            0.2920454583986841,
+            0.12436274609534569,
+            0.30943182742956915
+          ]
+        },
+        {
+          "text": "Harbor",
+          "bbox": [
+            0.31862745098039214,
+            0.29198232323232326,
+            0.36856208751404207,
+            0.3093308150166213
+          ]
+        },
+        {
+          "text": "Research",
+          "bbox": [
+            0.37310456917955986,
+            0.29198232323232326,
+            0.44302283393012154,
+            0.3093308150166213
+          ]
+        },
+        {
+          "text": "Ltd",
+          "bbox": [
+            0.4475653155956393,
+            0.29198232323232326,
+            0.47027772392322814,
+            0.3093308150166213
+          ]
+        },
+        {
+          "text": "22",
+          "bbox": [
+            0.31862745098039214,
+            0.31101641028818455,
+            0.33498038497625615,
+            0.32663006252712673
+          ]
+        },
+        {
+          "text": "Sample",
+          "bbox": [
+            0.3390686184752221,
+            0.31101641028818455,
+            0.3889215506759344,
+            0.32663006252712673
+          ]
+        },
+        {
+          "text": "Lane",
+          "bbox": [
+            0.39300978417490046,
+            0.31101641028818455,
+            0.42571567709929026,
+            0.32663006252712673
+          ]
+        },
+        {
+          "text": "-",
+          "bbox": [
+            0.4298039355309181,
+            0.31101641028818455,
+            0.43470100951350593,
+            0.32663006252712673
+          ]
+        },
+        {
+          "text": "Accounts",
+          "bbox": [
+            0.4387892679451338,
+            0.31101641028818455,
+            0.4992745592703227,
+            0.32663006252712673
+          ]
+        },
+        {
+          "text": "Payable",
+          "bbox": [
+            0.5033628177019506,
+            0.31101641028818455,
+            0.5564951179853452,
+            0.32663006252712673
+          ]
+        },
+        {
+          "text": "Registration:",
+          "bbox": [
+            0.07352941176470588,
+            0.3387942073321102,
+            0.15607352661930657,
+            0.3544078403049045
+          ]
+        },
+        {
+          "text": "T0000000000000",
+          "bbox": [
+            0.16016176011827257,
+            0.3387942073321102,
+            0.2754411385729422,
+            0.3544078403049045
+          ]
+        },
+        {
+          "text": "(fictional);",
+          "bbox": [
+            0.2795293720719082,
+            0.3387942073321102,
+            0.3432646358714384,
+            0.3544078403049045
+          ]
+        },
+        {
+          "text": "consumption",
+          "bbox": [
+            0.34735286937040444,
+            0.3387942073321102,
+            0.4307205100464665,
+            0.3544078403049045
+          ]
+        },
+        {
+          "text": "tax:",
+          "bbox": [
+            0.43480876847809435,
+            0.3387942073321102,
+            0.45851469351575264,
+            0.3544078403049045
+          ]
+        },
+        {
+          "text": "10%.",
+          "bbox": [
+            0.4626029519473805,
+            0.3387942073321102,
+            0.49611768535539214,
+            0.3544078403049045
+          ]
+        },
+        {
+          "text": "Description",
+          "bbox": [
+            0.07352941176470588,
+            0.3792550443398832,
+            0.1544264749763838,
+            0.3949027783942945
+          ]
+        },
+        {
+          "text": "Qty",
+          "bbox": [
+            0.45751633986928103,
+            0.3792550443398832,
+            0.48203108045789933,
+            0.3949027783942945
+          ]
+        },
+        {
+          "text": "Unit",
+          "bbox": [
+            0.5310457516339869,
+            0.3792550443398832,
+            0.5596339905184079,
+            0.3949027783942945
+          ]
+        },
+        {
+          "text": "price",
+          "bbox": [
+            0.5637222489500358,
+            0.3792550443398832,
+            0.5988693237304688,
+            0.3949027783942945
+          ]
+        },
+        {
+          "text": "Discount",
+          "bbox": [
+            0.6781045751633987,
+            0.3792550443398832,
+            0.7410163131414675,
+            0.3949027783942945
+          ]
+        },
+        {
+          "text": "Amount",
+          "bbox": [
+            0.8251633986928104,
+            0.3792550443398832,
+            0.8807075849545547,
+            0.3949027783942945
+          ]
+        },
+        {
+          "text": "Research",
+          "bbox": [
+            0.07352941176470588,
+            0.40940656565656564,
+            0.14344771391426037,
+            0.4267550381747159
+          ]
+        },
+        {
+          "text": "support",
+          "bbox": [
+            0.14799019557977813,
+            0.40940656565656564,
+            0.2024836446724686,
+            0.4267550381747159
+          ]
+        },
+        {
+          "text": "1",
+          "bbox": [
+            0.45751633986928103,
+            0.40940656565656564,
+            0.46660130320031656,
+            0.4267550381747159
+          ]
+        },
+        {
+          "text": "200",
+          "bbox": [
+            0.5310457516339869,
+            0.40940656565656564,
+            0.5583006416270936,
+            0.4267550381747159
+          ]
+        },
+        {
+          "text": "5",
+          "bbox": [
+            0.6781045751633987,
+            0.40940656565656564,
+            0.6871895384944342,
+            0.4267550381747159
+          ]
+        },
+        {
+          "text": "195",
+          "bbox": [
+            0.8251633986928104,
+            0.40940656565656564,
+            0.8524182886859171,
+            0.4267550381747159
+          ]
+        },
+        {
+          "text": "Data",
+          "bbox": [
+            0.07352941176470588,
+            0.4371843434343434,
+            0.10803922017415364,
+            0.4545328159524937
+          ]
+        },
+        {
+          "text": "preparation",
+          "bbox": [
+            0.11258170183967142,
+            0.4371843434343434,
+            0.19522873872245838,
+            0.4545328159524937
+          ]
+        },
+        {
+          "text": "2",
+          "bbox": [
+            0.45751633986928103,
+            0.4371843434343434,
+            0.46660130320031656,
+            0.4545328159524937
+          ]
+        },
+        {
+          "text": "225",
+          "bbox": [
+            0.5310457516339869,
+            0.4371843434343434,
+            0.5583006416270936,
+            0.4545328159524937
+          ]
+        },
+        {
+          "text": "0",
+          "bbox": [
+            0.6781045751633987,
+            0.4371843434343434,
+            0.6871895384944342,
+            0.4545328159524937
+          ]
+        },
+        {
+          "text": "450",
+          "bbox": [
+            0.8251633986928104,
+            0.4371843434343434,
+            0.8524182886859171,
+            0.4545328159524937
+          ]
+        },
+        {
+          "text": "Review",
+          "bbox": [
+            0.07352941176470588,
+            0.4649621212121212,
+            0.1270915012733609,
+            0.48231059373027146
+          ]
+        },
+        {
+          "text": "services",
+          "bbox": [
+            0.13163398293887868,
+            0.4649621212121212,
+            0.19155228060055401,
+            0.48231059373027146
+          ]
+        },
+        {
+          "text": "3",
+          "bbox": [
+            0.45751633986928103,
+            0.4649621212121212,
+            0.46660130320031656,
+            0.48231059373027146
+          ]
+        },
+        {
+          "text": "250",
+          "bbox": [
+            0.5310457516339869,
+            0.4649621212121212,
+            0.5583006416270936,
+            0.48231059373027146
+          ]
+        },
+        {
+          "text": "0",
+          "bbox": [
+            0.6781045751633987,
+            0.4649621212121212,
+            0.6871895384944342,
+            0.48231059373027146
+          ]
+        },
+        {
+          "text": "750",
+          "bbox": [
+            0.8251633986928104,
+            0.4649621212121212,
+            0.8524182886859171,
+            0.48231059373027146
+          ]
+        },
+        {
+          "text": "Technical",
+          "bbox": [
+            0.07352941176470588,
+            0.492739898989899,
+            0.14344771391426037,
+            0.5100883715080492
+          ]
+        },
+        {
+          "text": "support",
+          "bbox": [
+            0.14799019557977813,
+            0.492739898989899,
+            0.2024836446724686,
+            0.5100883715080492
+          ]
+        },
+        {
+          "text": "1",
+          "bbox": [
+            0.45751633986928103,
+            0.492739898989899,
+            0.46660130320031656,
+            0.5100883715080492
+          ]
+        },
+        {
+          "text": "275",
+          "bbox": [
+            0.5310457516339869,
+            0.492739898989899,
+            0.5583006416270936,
+            0.5100883715080492
+          ]
+        },
+        {
+          "text": "5",
+          "bbox": [
+            0.6781045751633987,
+            0.492739898989899,
+            0.6871895384944342,
+            0.5100883715080492
+          ]
+        },
+        {
+          "text": "270",
+          "bbox": [
+            0.8251633986928104,
+            0.492739898989899,
+            0.8524182886859171,
+            0.5100883715080492
+          ]
+        },
+        {
+          "text": "Research",
+          "bbox": [
+            0.07352941176470588,
+            0.5205176767676768,
+            0.14344771391426037,
+            0.537866149285827
+          ]
+        },
+        {
+          "text": "support",
+          "bbox": [
+            0.14799019557977813,
+            0.5205176767676768,
+            0.2024836446724686,
+            0.537866149285827
+          ]
+        },
+        {
+          "text": "2",
+          "bbox": [
+            0.45751633986928103,
+            0.5205176767676768,
+            0.46660130320031656,
+            0.537866149285827
+          ]
+        },
+        {
+          "text": "200",
+          "bbox": [
+            0.5310457516339869,
+            0.5205176767676768,
+            0.5583006416270936,
+            0.537866149285827
+          ]
+        },
+        {
+          "text": "0",
+          "bbox": [
+            0.6781045751633987,
+            0.5205176767676768,
+            0.6871895384944342,
+            0.537866149285827
+          ]
+        },
+        {
+          "text": "400",
+          "bbox": [
+            0.8251633986928104,
+            0.5205176767676768,
+            0.8524182886859171,
+            0.537866149285827
+          ]
+        },
+        {
+          "text": "Data",
+          "bbox": [
+            0.07352941176470588,
+            0.5482954545454546,
+            0.10803922017415364,
+            0.5656439270636048
+          ]
+        },
+        {
+          "text": "preparation",
+          "bbox": [
+            0.11258170183967142,
+            0.5482954545454546,
+            0.19522873872245838,
+            0.5656439270636048
+          ]
+        },
+        {
+          "text": "3",
+          "bbox": [
+            0.45751633986928103,
+            0.5482954545454546,
+            0.46660130320031656,
+            0.5656439270636048
+          ]
+        },
+        {
+          "text": "225",
+          "bbox": [
+            0.5310457516339869,
+            0.5482954545454546,
+            0.5583006416270936,
+            0.5656439270636048
+          ]
+        },
+        {
+          "text": "0",
+          "bbox": [
+            0.6781045751633987,
+            0.5482954545454546,
+            0.6871895384944342,
+            0.5656439270636048
+          ]
+        },
+        {
+          "text": "675",
+          "bbox": [
+            0.8251633986928104,
+            0.5482954545454546,
+            0.8524182886859171,
+            0.5656439270636048
+          ]
+        },
+        {
+          "text": "Subtotal:",
+          "bbox": [
+            0.07352941176470588,
+            0.6013888734759707,
+            0.14433006835139656,
+            0.6187752617730035
+          ]
+        },
+        {
+          "text": "2,740",
+          "bbox": [
+            0.31862745098039214,
+            0.6013257575757576,
+            0.35950978597005206,
+            0.6186742300939079
+          ]
+        },
+        {
+          "text": "Invoice",
+          "bbox": [
+            0.07352941176470588,
+            0.6304292775163747,
+            0.1298365873448989,
+            0.6478156658134075
+          ]
+        },
+        {
+          "text": "discount:",
+          "bbox": [
+            0.13437906901041666,
+            0.6304292775163747,
+            0.20790848077512256,
+            0.6478156658134075
+          ]
+        },
+        {
+          "text": "20",
+          "bbox": [
+            0.31862745098039214,
+            0.6303661616161617,
+            0.33679737764246326,
+            0.6477146341343119
+          ]
+        },
+        {
+          "text": "Consumption",
+          "bbox": [
+            0.07352941176470588,
+            0.6594696815567788,
+            0.1788235334009906,
+            0.6768560698538115
+          ]
+        },
+        {
+          "text": "tax:",
+          "bbox": [
+            0.18336601506650838,
+            0.6594696815567788,
+            0.21241830065359477,
+            0.6768560698538115
+          ]
+        },
+        {
+          "text": "272",
+          "bbox": [
+            0.31862745098039214,
+            0.6594065656565656,
+            0.3458823409734988,
+            0.6767550381747159
+          ]
+        },
+        {
+          "text": "Amount",
+          "bbox": [
+            0.07352941176470588,
+            0.6885100855971827,
+            0.13524510502036102,
+            0.7058964738942156
+          ]
+        },
+        {
+          "text": "payable:",
+          "bbox": [
+            0.1397875866858788,
+            0.6885100855971827,
+            0.2060784233940972,
+            0.7058964738942156
+          ]
+        },
+        {
+          "text": "2,992",
+          "bbox": [
+            0.31862745098039214,
+            0.6884469696969697,
+            0.35950978597005206,
+            0.7057954422151199
+          ]
+        },
+        {
+          "text": "Terms:",
+          "bbox": [
+            0.07352941176470588,
+            0.7377841063220092,
+            0.1192794126622817,
+            0.7533977007625079
+          ]
+        },
+        {
+          "text": "Net",
+          "bbox": [
+            0.12336764616124771,
+            0.7377841063220092,
+            0.14624999551212087,
+            0.7533977007625079
+          ]
+        },
+        {
+          "text": "30.",
+          "bbox": [
+            0.15033822901108684,
+            0.7377841063220092,
+            0.1707793965059168,
+            0.7533977007625079
+          ]
+        },
+        {
+          "text": "Tax",
+          "bbox": [
+            0.1748676300048828,
+            0.7377841063220092,
+            0.19938233319450827,
+            0.7533977007625079
+          ]
+        },
+        {
+          "text": "calculated",
+          "bbox": [
+            0.20347056669347427,
+            0.7377841063220092,
+            0.26967643289005055,
+            0.7533977007625079
+          ]
+        },
+        {
+          "text": "on",
+          "bbox": [
+            0.27376466638901653,
+            0.7377841063220092,
+            0.2901176003848805,
+            0.7533977007625079
+          ]
+        },
+        {
+          "text": "net",
+          "bbox": [
+            0.2942058338838465,
+            0.7377841063220092,
+            0.31464700137867646,
+            0.7533977007625079
+          ]
+        },
+        {
+          "text": "subtotal",
+          "bbox": [
+            0.31873523487764244,
+            0.7377841063220092,
+            0.37023521872127757,
+            0.7533977007625079
+          ]
+        },
+        {
+          "text": "after",
+          "bbox": [
+            0.37432345222024355,
+            0.7377841063220092,
+            0.40374990226396545,
+            0.7533977007625079
+          ]
+        },
+        {
+          "text": "invoice",
+          "bbox": [
+            0.4078381357629315,
+            0.7377841063220092,
+            0.4536028095320159,
+            0.7533977007625079
+          ]
+        },
+        {
+          "text": "discount.",
+          "bbox": [
+            0.4576910679636438,
+            0.7377841063220092,
+            0.5165440179164114,
+            0.7533977007625079
+          ]
+        }
+      ],
+      "extraction_method": "pdf_text"
+    }
+  ],
+  "warnings": []
+}

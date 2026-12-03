@@ -1,0 +1,621 @@
+{
+  "document_type": "invoice",
+  "fields": [
+    {
+      "id": "currency",
+      "field": "currency",
+      "value": "GBP",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.632156862745098,
+        0.8610227272727273,
+        0.6666666666666667,
+        0.8727020202020201
+      ],
+      "row": null
+    },
+    {
+      "id": "invoice_number",
+      "field": "invoice_number",
+      "value": "NB-2026-0030",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.5604084967320262,
+        0.835770202020202,
+        0.6666666666666667,
+        0.847449494949495
+      ],
+      "row": null
+    },
+    {
+      "id": "invoice_date",
+      "field": "invoice_date",
+      "value": "2026-11-01",
+      "data_type": "date",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.5831045751633988,
+        0.8105176767676767,
+        0.6666666666666667,
+        0.8221969696969698
+      ],
+      "row": null
+    },
+    {
+      "id": "supply_date",
+      "field": "supply_date",
+      "value": "2026-10-31",
+      "data_type": "date",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.5831045751633988,
+        0.7852651515151515,
+        0.6666666666666667,
+        0.7969444444444445
+      ],
+      "row": null
+    },
+    {
+      "id": "due_date",
+      "field": "due_date",
+      "value": "2026-12-01",
+      "data_type": "date",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.5831045751633988,
+        0.7600126262626263,
+        0.6666666666666667,
+        0.7716919191919192
+      ],
+      "row": null
+    },
+    {
+      "id": "supplier",
+      "field": "supplier",
+      "value": "Northbridge Services Ltd",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.4868627450980393,
+        0.734760101010101,
+        0.6666666666666667,
+        0.746439393939394
+      ],
+      "row": null
+    },
+    {
+      "id": "customer",
+      "field": "customer",
+      "value": "Harbor Research Ltd",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.5150163398692811,
+        0.6918308080808081,
+        0.6666666666666667,
+        0.703510101010101
+      ],
+      "row": null
+    },
+    {
+      "id": "row-001.description",
+      "field": "description",
+      "value": "Research support",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.7828104575163398,
+        0.5744065656565657,
+        0.9117647058823529,
+        0.5860858585858586
+      ],
+      "row": "row-001"
+    },
+    {
+      "id": "row-001.unit_price",
+      "field": "unit_price",
+      "value": "500.00",
+      "data_type": "money",
+      "currency": "GBP",
+      "page": 1,
+      "bbox": [
+        0.4925163398692811,
+        0.5744065656565657,
+        0.542483660130719,
+        0.5860858585858586
+      ],
+      "row": "row-001"
+    },
+    {
+      "id": "row-001.quantity",
+      "field": "quantity",
+      "value": "1",
+      "data_type": "decimal",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.3863398692810458,
+        0.5744065656565657,
+        0.39542483660130723,
+        0.5860858585858586
+      ],
+      "row": "row-001"
+    },
+    {
+      "id": "row-001.line_discount",
+      "field": "line_discount",
+      "value": "5.00",
+      "data_type": "money",
+      "currency": "GBP",
+      "page": 1,
+      "bbox": [
+        0.29009803921568633,
+        0.5744065656565657,
+        0.3218954248366013,
+        0.5860858585858586
+      ],
+      "row": "row-001"
+    },
+    {
+      "id": "row-001.amount",
+      "field": "amount",
+      "value": "495.00",
+      "data_type": "money",
+      "currency": "GBP",
+      "page": 1,
+      "bbox": [
+        0.12486928104575157,
+        0.5744065656565657,
+        0.1748366013071896,
+        0.5860858585858586
+      ],
+      "row": "row-001"
+    },
+    {
+      "id": "row-002.description",
+      "field": "description",
+      "value": "Data preparation",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.7900653594771241,
+        0.5466287878787879,
+        0.9117647058823529,
+        0.5583080808080808
+      ],
+      "row": "row-002"
+    },
+    {
+      "id": "row-002.unit_price",
+      "field": "unit_price",
+      "value": "525.00",
+      "data_type": "money",
+      "currency": "GBP",
+      "page": 1,
+      "bbox": [
+        0.4925163398692811,
+        0.5466287878787879,
+        0.542483660130719,
+        0.5583080808080808
+      ],
+      "row": "row-002"
+    },
+    {
+      "id": "row-002.quantity",
+      "field": "quantity",
+      "value": "2",
+      "data_type": "decimal",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.3863398692810458,
+        0.5466287878787879,
+        0.39542483660130723,
+        0.5583080808080808
+      ],
+      "row": "row-002"
+    },
+    {
+      "id": "row-002.line_discount",
+      "field": "line_discount",
+      "value": "0.00",
+      "data_type": "money",
+      "currency": "GBP",
+      "page": 1,
+      "bbox": [
+        0.29009803921568633,
+        0.5466287878787879,
+        0.3218954248366013,
+        0.5583080808080808
+      ],
+      "row": "row-002"
+    },
+    {
+      "id": "row-002.amount",
+      "field": "amount",
+      "value": "1050.00",
+      "data_type": "money",
+      "currency": "GBP",
+      "page": 1,
+      "bbox": [
+        0.11124183006535959,
+        0.5466287878787879,
+        0.1748366013071896,
+        0.5583080808080808
+      ],
+      "row": "row-002"
+    },
+    {
+      "id": "row-003.description",
+      "field": "description",
+      "value": "Review services",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.7937418300653595,
+        0.5188510101010101,
+        0.9117647058823529,
+        0.530530303030303
+      ],
+      "row": "row-003"
+    },
+    {
+      "id": "row-003.unit_price",
+      "field": "unit_price",
+      "value": "550.00",
+      "data_type": "money",
+      "currency": "GBP",
+      "page": 1,
+      "bbox": [
+        0.4925163398692811,
+        0.5188510101010101,
+        0.542483660130719,
+        0.530530303030303
+      ],
+      "row": "row-003"
+    },
+    {
+      "id": "row-003.quantity",
+      "field": "quantity",
+      "value": "3",
+      "data_type": "decimal",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.3863398692810458,
+        0.5188510101010101,
+        0.39542483660130723,
+        0.530530303030303
+      ],
+      "row": "row-003"
+    },
+    {
+      "id": "row-003.line_discount",
+      "field": "line_discount",
+      "value": "0.00",
+      "data_type": "money",
+      "currency": "GBP",
+      "page": 1,
+      "bbox": [
+        0.29009803921568633,
+        0.5188510101010101,
+        0.3218954248366013,
+        0.530530303030303
+      ],
+      "row": "row-003"
+    },
+    {
+      "id": "row-003.amount",
+      "field": "amount",
+      "value": "1650.00",
+      "data_type": "money",
+      "currency": "GBP",
+      "page": 1,
+      "bbox": [
+        0.11124183006535959,
+        0.5188510101010101,
+        0.1748366013071896,
+        0.530530303030303
+      ],
+      "row": "row-003"
+    },
+    {
+      "id": "row-004.description",
+      "field": "description",
+      "value": "Technical support",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.7828104575163398,
+        0.4910732323232323,
+        0.9117647058823529,
+        0.5027525252525253
+      ],
+      "row": "row-004"
+    },
+    {
+      "id": "row-004.unit_price",
+      "field": "unit_price",
+      "value": "575.00",
+      "data_type": "money",
+      "currency": "GBP",
+      "page": 1,
+      "bbox": [
+        0.4925163398692811,
+        0.4910732323232323,
+        0.542483660130719,
+        0.5027525252525253
+      ],
+      "row": "row-004"
+    },
+    {
+      "id": "row-004.quantity",
+      "field": "quantity",
+      "value": "1",
+      "data_type": "decimal",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.3863398692810458,
+        0.4910732323232323,
+        0.39542483660130723,
+        0.5027525252525253
+      ],
+      "row": "row-004"
+    },
+    {
+      "id": "row-004.line_discount",
+      "field": "line_discount",
+      "value": "5.00",
+      "data_type": "money",
+      "currency": "GBP",
+      "page": 1,
+      "bbox": [
+        0.29009803921568633,
+        0.4910732323232323,
+        0.3218954248366013,
+        0.5027525252525253
+      ],
+      "row": "row-004"
+    },
+    {
+      "id": "row-004.amount",
+      "field": "amount",
+      "value": "570.00",
+      "data_type": "money",
+      "currency": "GBP",
+      "page": 1,
+      "bbox": [
+        0.12486928104575157,
+        0.4910732323232323,
+        0.1748366013071896,
+        0.5027525252525253
+      ],
+      "row": "row-004"
+    },
+    {
+      "id": "row-005.description",
+      "field": "description",
+      "value": "Research support",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.7828104575163398,
+        0.4632954545454545,
+        0.9117647058823529,
+        0.47497474747474744
+      ],
+      "row": "row-005"
+    },
+    {
+      "id": "row-005.unit_price",
+      "field": "unit_price",
+      "value": "500.00",
+      "data_type": "money",
+      "currency": "GBP",
+      "page": 1,
+      "bbox": [
+        0.4925163398692811,
+        0.4632954545454545,
+        0.542483660130719,
+        0.47497474747474744
+      ],
+      "row": "row-005"
+    },
+    {
+      "id": "row-005.quantity",
+      "field": "quantity",
+      "value": "2",
+      "data_type": "decimal",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.3863398692810458,
+        0.4632954545454545,
+        0.39542483660130723,
+        0.47497474747474744
+      ],
+      "row": "row-005"
+    },
+    {
+      "id": "row-005.line_discount",
+      "field": "line_discount",
+      "value": "0.00",
+      "data_type": "money",
+      "currency": "GBP",
+      "page": 1,
+      "bbox": [
+        0.29009803921568633,
+        0.4632954545454545,
+        0.3218954248366013,
+        0.47497474747474744
+      ],
+      "row": "row-005"
+    },
+    {
+      "id": "row-005.amount",
+      "field": "amount",
+      "value": "1000.00",
+      "data_type": "money",
+      "currency": "GBP",
+      "page": 1,
+      "bbox": [
+        0.11124183006535959,
+        0.4632954545454545,
+        0.1748366013071896,
+        0.47497474747474744
+      ],
+      "row": "row-005"
+    },
+    {
+      "id": "row-006.description",
+      "field": "description",
+      "value": "Data preparation",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.7900653594771241,
+        0.43551767676767683,
+        0.9117647058823529,
+        0.44719696969696976
+      ],
+      "row": "row-006"
+    },
+    {
+      "id": "row-006.unit_price",
+      "field": "unit_price",
+      "value": "525.00",
+      "data_type": "money",
+      "currency": "GBP",
+      "page": 1,
+      "bbox": [
+        0.4925163398692811,
+        0.43551767676767683,
+        0.542483660130719,
+        0.44719696969696976
+      ],
+      "row": "row-006"
+    },
+    {
+      "id": "row-006.quantity",
+      "field": "quantity",
+      "value": "3",
+      "data_type": "decimal",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.3863398692810458,
+        0.43551767676767683,
+        0.39542483660130723,
+        0.44719696969696976
+      ],
+      "row": "row-006"
+    },
+    {
+      "id": "row-006.line_discount",
+      "field": "line_discount",
+      "value": "0.00",
+      "data_type": "money",
+      "currency": "GBP",
+      "page": 1,
+      "bbox": [
+        0.29009803921568633,
+        0.43551767676767683,
+        0.3218954248366013,
+        0.44719696969696976
+      ],
+      "row": "row-006"
+    },
+    {
+      "id": "row-006.amount",
+      "field": "amount",
+      "value": "1575.00",
+      "data_type": "money",
+      "currency": "GBP",
+      "page": 1,
+      "bbox": [
+        0.11124183006535959,
+        0.43551767676767683,
+        0.1748366013071896,
+        0.44719696969696976
+      ],
+      "row": "row-006"
+    },
+    {
+      "id": "subtotal",
+      "field": "subtotal",
+      "value": "6340.00",
+      "data_type": "money",
+      "currency": "GBP",
+      "page": 1,
+      "bbox": [
+        0.6030718954248366,
+        0.38248737373737374,
+        0.6666666666666667,
+        0.39416666666666667
+      ],
+      "row": null
+    },
+    {
+      "id": "discount",
+      "field": "discount",
+      "value": "20.00",
+      "data_type": "money",
+      "currency": "GBP",
+      "page": 1,
+      "bbox": [
+        0.6257843137254901,
+        0.35344696969696965,
+        0.6666666666666667,
+        0.3651262626262627
+      ],
+      "row": null
+    },
+    {
+      "id": "tax",
+      "field": "tax",
+      "value": "1264.00",
+      "data_type": "money",
+      "currency": "GBP",
+      "page": 1,
+      "bbox": [
+        0.6030718954248366,
+        0.32440656565656556,
+        0.6666666666666667,
+        0.3360858585858585
+      ],
+      "row": null
+    },
+    {
+      "id": "invoice_total",
+      "field": "invoice_total",
+      "value": "7584.00",
+      "data_type": "money",
+      "currency": "GBP",
+      "page": 1,
+      "bbox": [
+        0.6030718954248366,
+        0.2953661616161616,
+        0.6666666666666667,
+        0.3070454545454545
+      ],
+      "row": null
+    }
+  ],
+  "relationships": "sum(quantity * unit_price - line_discount) - discount + tax = invoice_total"
+}

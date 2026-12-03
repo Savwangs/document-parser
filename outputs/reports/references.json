@@ -1,0 +1,302 @@
+{
+  "references": {
+    "uk": {
+      "url": "https://www.gov.uk/invoicing-and-taking-payment-from-customers/invoices-what-they-must-include",
+      "section": "Invoices: required information",
+      "features": [
+        "supplier/customer identity",
+        "invoice and supply dates",
+        "line descriptions",
+        "tax and total"
+      ]
+    },
+    "eu": {
+      "url": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-businesses/invoicing_en",
+      "section": "What information must a VAT invoice contain?",
+      "features": [
+        "quantity and unit price",
+        "discounts",
+        "VAT rate and amount"
+      ]
+    },
+    "jp": {
+      "url": "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0024006-039_01.pdf",
+      "pages": [
+        1
+      ],
+      "features": [
+        "issuer registration",
+        "tax base and rate",
+        "recipient"
+      ]
+    },
+    "ftc": {
+      "url": "https://www.consumer.gov/sites/www.consumer.gov/files/articles/pdf/pdf-1034l-best_bank_statement_using_debit_cards.pdf",
+      "pages": [
+        1
+      ],
+      "features": [
+        "account and period",
+        "balance summary",
+        "dated transactions",
+        "fees"
+      ]
+    },
+    "doj": {
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-J36-PURL-LPS24677/pdf/GOVPUB-J36-PURL-LPS24677.pdf",
+      "section": "Chapter 15: Components of a Contract; Payment Schedule Exhibit",
+      "features": [
+        "scope",
+        "deliverables",
+        "payment milestones",
+        "acceptance"
+      ]
+    },
+    "irs": {
+      "url": "https://www.irs.gov/pub/irs-pdf/f433d.pdf",
+      "pages": [
+        1,
+        4
+      ],
+      "features": [
+        "dated installment amounts",
+        "terms",
+        "signatures"
+      ],
+      "adaptation": "Payment timing structure only; this is a tax collection form, not a services-contract template. No IRS wording or tax collection terms copied."
+    }
+  },
+  "families": [
+    {
+      "layout": "invoice-1",
+      "references": [
+        "uk",
+        "eu",
+        "jp"
+      ],
+      "adopted_features": "identity, dates, itemized charges, summary",
+      "variations": {
+        "accent_index": 0,
+        "left_margin_points": 42,
+        "alternate_labels": false,
+        "invoice_column_reorder": false,
+        "installments": false
+      },
+      "intentional_departures": [
+        "fictional identities and original wording",
+        "English-only",
+        "unified house style",
+        "not a legal compliance specimen"
+      ]
+    },
+    {
+      "layout": "invoice-2",
+      "references": [
+        "uk",
+        "eu",
+        "jp"
+      ],
+      "adopted_features": "identity, dates, itemized charges, summary",
+      "variations": {
+        "accent_index": 1,
+        "left_margin_points": 45,
+        "alternate_labels": true,
+        "invoice_column_reorder": false,
+        "installments": false
+      },
+      "intentional_departures": [
+        "fictional identities and original wording",
+        "English-only",
+        "unified house style",
+        "not a legal compliance specimen"
+      ]
+    },
+    {
+      "layout": "invoice-3",
+      "references": [
+        "uk",
+        "eu",
+        "jp"
+      ],
+      "adopted_features": "identity, dates, itemized charges, summary",
+      "variations": {
+        "accent_index": 2,
+        "left_margin_points": 48,
+        "alternate_labels": false,
+        "invoice_column_reorder": false,
+        "installments": false
+      },
+      "intentional_departures": [
+        "fictional identities and original wording",
+        "English-only",
+        "unified house style",
+        "not a legal compliance specimen"
+      ]
+    },
+    {
+      "layout": "invoice-4",
+      "references": [
+        "uk",
+        "eu",
+        "jp"
+      ],
+      "adopted_features": "identity, dates, itemized charges, summary",
+      "variations": {
+        "accent_index": 3,
+        "left_margin_points": 51,
+        "alternate_labels": true,
+        "invoice_column_reorder": false,
+        "installments": false
+      },
+      "intentional_departures": [
+        "fictional identities and original wording",
+        "English-only",
+        "unified house style",
+        "not a legal compliance specimen"
+      ]
+    },
+    {
+      "layout": "invoice-5",
+      "references": [
+        "uk",
+        "eu",
+        "jp"
+      ],
+      "adopted_features": "identity, dates, itemized charges, summary",
+      "variations": {
+        "accent_index": 4,
+        "left_margin_points": 54,
+        "alternate_labels": false,
+        "invoice_column_reorder": true,
+        "installments": false
+      },
+      "intentional_departures": [
+        "fictional identities and original wording",
+        "English-only",
+        "unified house style",
+        "not a legal compliance specimen"
+      ]
+    },
+    {
+      "layout": "statement-1",
+      "references": [
+        "ftc"
+      ],
+      "adopted_features": "account, period, transactions, running balances, summary",
+      "variations": {
+        "accent_index": 0,
+        "left_margin_points": 42,
+        "alternate_labels": false,
+        "invoice_column_reorder": false,
+        "installments": false
+      },
+      "intentional_departures": [
+        "fictional identities and original wording",
+        "English-only",
+        "unified house style",
+        "not a legal compliance specimen"
+      ]
+    },
+    {
+      "layout": "statement-2",
+      "references": [
+        "ftc"
+      ],
+      "adopted_features": "account, period, transactions, running balances, summary",
+      "variations": {
+        "accent_index": 1,
+        "left_margin_points": 45,
+        "alternate_labels": true,
+        "invoice_column_reorder": false,
+        "installments": false
+      },
+      "intentional_departures": [
+        "fictional identities and original wording",
+        "English-only",
+        "unified house style",
+        "not a legal compliance specimen"
+      ]
+    },
+    {
+      "layout": "statement-3",
+      "references": [
+        "ftc"
+      ],
+      "adopted_features": "account, period, transactions, running balances, summary",
+      "variations": {
+        "accent_index": 2,
+        "left_margin_points": 48,
+        "alternate_labels": false,
+        "invoice_column_reorder": false,
+        "installments": false
+      },
+      "intentional_departures": [
+        "fictional identities and original wording",
+        "English-only",
+        "unified house style",
+        "not a legal compliance specimen"
+      ]
+    },
+    {
+      "layout": "statement-4",
+      "references": [
+        "ftc"
+      ],
+      "adopted_features": "account, period, transactions, running balances, summary",
+      "variations": {
+        "accent_index": 3,
+        "left_margin_points": 51,
+        "alternate_labels": true,
+        "invoice_column_reorder": false,
+        "installments": false
+      },
+      "intentional_departures": [
+        "fictional identities and original wording",
+        "English-only",
+        "unified house style",
+        "not a legal compliance specimen"
+      ]
+    },
+    {
+      "layout": "contract-1",
+      "references": [
+        "doj"
+      ],
+      "adopted_features": "parties, scope, consideration, payment schedule, acceptance, confidentiality, termination, signatures",
+      "variations": {
+        "accent_index": 0,
+        "left_margin_points": 42,
+        "alternate_labels": false,
+        "invoice_column_reorder": false,
+        "installments": false
+      },
+      "intentional_departures": [
+        "fictional identities and original wording",
+        "English-only",
+        "unified house style",
+        "not a legal compliance specimen"
+      ]
+    },
+    {
+      "layout": "contract-2",
+      "references": [
+        "doj",
+        "irs"
+      ],
+      "adopted_features": "parties, scope, consideration, payment schedule, acceptance, confidentiality, termination, signatures",
+      "variations": {
+        "accent_index": 1,
+        "left_margin_points": 45,
+        "alternate_labels": true,
+        "invoice_column_reorder": false,
+        "installments": true
+      },
+      "intentional_departures": [
+        "fictional identities and original wording",
+        "English-only",
+        "unified house style",
+        "not a legal compliance specimen"
+      ]
+    }
+  ]
+}

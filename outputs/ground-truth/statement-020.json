@@ -1,0 +1,621 @@
+{
+  "document_type": "statement",
+  "fields": [
+    {
+      "id": "currency",
+      "field": "currency",
+      "value": "JPY",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.6416013071895426,
+        0.8610227272727273,
+        0.6715686274509804,
+        0.8727020202020201
+      ],
+      "row": null
+    },
+    {
+      "id": "account_number",
+      "field": "account_number",
+      "value": "0000-4821-1019",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.5516666666666667,
+        0.8332449494949495,
+        0.6715686274509804,
+        0.8449242424242425
+      ],
+      "row": null
+    },
+    {
+      "id": "account_holder",
+      "field": "account_holder",
+      "value": "Harbor Research Ltd",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.5199183006535948,
+        0.8054671717171717,
+        0.6715686274509804,
+        0.8171464646464647
+      ],
+      "row": null
+    },
+    {
+      "id": "period_start",
+      "field": "period_start",
+      "value": "2026-11-01",
+      "data_type": "date",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.5880065359477125,
+        0.777689393939394,
+        0.6715686274509804,
+        0.7893686868686869
+      ],
+      "row": null
+    },
+    {
+      "id": "period_end",
+      "field": "period_end",
+      "value": "2026-11-30",
+      "data_type": "date",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.5880065359477125,
+        0.7499116161616162,
+        0.6715686274509804,
+        0.7615909090909091
+      ],
+      "row": null
+    },
+    {
+      "id": "opening_balance",
+      "field": "opening_balance",
+      "value": "16900",
+      "data_type": "money",
+      "currency": "JPY",
+      "page": 1,
+      "bbox": [
+        0.6216013071895425,
+        0.7196085858585859,
+        0.6715686274509804,
+        0.7312878787878788
+      ],
+      "row": null
+    },
+    {
+      "id": "row-001.date",
+      "field": "date",
+      "value": "2026-11-01",
+      "data_type": "date",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.8331045751633988,
+        0.6375378787878788,
+        0.9166666666666666,
+        0.6492171717171717
+      ],
+      "row": "row-001"
+    },
+    {
+      "id": "row-001.description",
+      "field": "description",
+      "value": "Client deposit",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.6640849673202615,
+        0.6375378787878788,
+        0.7630718954248366,
+        0.6492171717171717
+      ],
+      "row": "row-001"
+    },
+    {
+      "id": "row-001.amount",
+      "field": "amount",
+      "value": "500",
+      "data_type": "money",
+      "currency": "JPY",
+      "page": 1,
+      "bbox": [
+        0.3273202614379085,
+        0.6375378787878788,
+        0.35457516339869277,
+        0.6492171717171717
+      ],
+      "row": "row-001"
+    },
+    {
+      "id": "row-001.balance",
+      "field": "balance",
+      "value": "17400",
+      "data_type": "money",
+      "currency": "JPY",
+      "page": 1,
+      "bbox": [
+        0.13303921568627441,
+        0.6375378787878788,
+        0.18300653594771243,
+        0.6492171717171717
+      ],
+      "row": "row-001"
+    },
+    {
+      "id": "row-002.date",
+      "field": "date",
+      "value": "2026-11-02",
+      "data_type": "date",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.8331045751633988,
+        0.609760101010101,
+        0.9166666666666666,
+        0.621439393939394
+      ],
+      "row": "row-002"
+    },
+    {
+      "id": "row-002.description",
+      "field": "description",
+      "value": "Supplier transfer",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.643202614379085,
+        0.609760101010101,
+        0.7630718954248366,
+        0.621439393939394
+      ],
+      "row": "row-002"
+    },
+    {
+      "id": "row-002.amount",
+      "field": "amount",
+      "value": "-125",
+      "data_type": "money",
+      "currency": "JPY",
+      "page": 1,
+      "bbox": [
+        0.31643790849673203,
+        0.609760101010101,
+        0.35457516339869277,
+        0.621439393939394
+      ],
+      "row": "row-002"
+    },
+    {
+      "id": "row-002.balance",
+      "field": "balance",
+      "value": "17275",
+      "data_type": "money",
+      "currency": "JPY",
+      "page": 1,
+      "bbox": [
+        0.13303921568627441,
+        0.609760101010101,
+        0.18300653594771243,
+        0.621439393939394
+      ],
+      "row": "row-002"
+    },
+    {
+      "id": "row-003.date",
+      "field": "date",
+      "value": "2026-11-03",
+      "data_type": "date",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.8331045751633988,
+        0.5819823232323232,
+        0.9166666666666666,
+        0.5936616161616162
+      ],
+      "row": "row-003"
+    },
+    {
+      "id": "row-003.description",
+      "field": "description",
+      "value": "Service charge",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.6541013071895425,
+        0.5819823232323232,
+        0.7630718954248366,
+        0.5936616161616162
+      ],
+      "row": "row-003"
+    },
+    {
+      "id": "row-003.amount",
+      "field": "amount",
+      "value": "-25",
+      "data_type": "money",
+      "currency": "JPY",
+      "page": 1,
+      "bbox": [
+        0.32552287581699346,
+        0.5819823232323232,
+        0.35457516339869277,
+        0.5936616161616162
+      ],
+      "row": "row-003"
+    },
+    {
+      "id": "row-003.balance",
+      "field": "balance",
+      "value": "17250",
+      "data_type": "money",
+      "currency": "JPY",
+      "page": 1,
+      "bbox": [
+        0.13303921568627441,
+        0.5819823232323232,
+        0.18300653594771243,
+        0.5936616161616162
+      ],
+      "row": "row-003"
+    },
+    {
+      "id": "row-004.date",
+      "field": "date",
+      "value": "2026-11-04",
+      "data_type": "date",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.8331045751633988,
+        0.5542045454545454,
+        0.9166666666666666,
+        0.5658838383838384
+      ],
+      "row": "row-004"
+    },
+    {
+      "id": "row-004.description",
+      "field": "description",
+      "value": "Client deposit",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.6640849673202615,
+        0.5542045454545454,
+        0.7630718954248366,
+        0.5658838383838384
+      ],
+      "row": "row-004"
+    },
+    {
+      "id": "row-004.amount",
+      "field": "amount",
+      "value": "500",
+      "data_type": "money",
+      "currency": "JPY",
+      "page": 1,
+      "bbox": [
+        0.3273202614379085,
+        0.5542045454545454,
+        0.35457516339869277,
+        0.5658838383838384
+      ],
+      "row": "row-004"
+    },
+    {
+      "id": "row-004.balance",
+      "field": "balance",
+      "value": "17750",
+      "data_type": "money",
+      "currency": "JPY",
+      "page": 1,
+      "bbox": [
+        0.13303921568627441,
+        0.5542045454545454,
+        0.18300653594771243,
+        0.5658838383838384
+      ],
+      "row": "row-004"
+    },
+    {
+      "id": "row-005.date",
+      "field": "date",
+      "value": "2026-11-05",
+      "data_type": "date",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.8331045751633988,
+        0.5264267676767677,
+        0.9166666666666666,
+        0.5381060606060606
+      ],
+      "row": "row-005"
+    },
+    {
+      "id": "row-005.description",
+      "field": "description",
+      "value": "Supplier transfer",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.643202614379085,
+        0.5264267676767677,
+        0.7630718954248366,
+        0.5381060606060606
+      ],
+      "row": "row-005"
+    },
+    {
+      "id": "row-005.amount",
+      "field": "amount",
+      "value": "-125",
+      "data_type": "money",
+      "currency": "JPY",
+      "page": 1,
+      "bbox": [
+        0.31643790849673203,
+        0.5264267676767677,
+        0.35457516339869277,
+        0.5381060606060606
+      ],
+      "row": "row-005"
+    },
+    {
+      "id": "row-005.balance",
+      "field": "balance",
+      "value": "17625",
+      "data_type": "money",
+      "currency": "JPY",
+      "page": 1,
+      "bbox": [
+        0.13303921568627441,
+        0.5264267676767677,
+        0.18300653594771243,
+        0.5381060606060606
+      ],
+      "row": "row-005"
+    },
+    {
+      "id": "row-006.date",
+      "field": "date",
+      "value": "2026-11-06",
+      "data_type": "date",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.8331045751633988,
+        0.49864898989898987,
+        0.9166666666666666,
+        0.5103282828282829
+      ],
+      "row": "row-006"
+    },
+    {
+      "id": "row-006.description",
+      "field": "description",
+      "value": "Service charge",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.6541013071895425,
+        0.49864898989898987,
+        0.7630718954248366,
+        0.5103282828282829
+      ],
+      "row": "row-006"
+    },
+    {
+      "id": "row-006.amount",
+      "field": "amount",
+      "value": "-25",
+      "data_type": "money",
+      "currency": "JPY",
+      "page": 1,
+      "bbox": [
+        0.32552287581699346,
+        0.49864898989898987,
+        0.35457516339869277,
+        0.5103282828282829
+      ],
+      "row": "row-006"
+    },
+    {
+      "id": "row-006.balance",
+      "field": "balance",
+      "value": "17600",
+      "data_type": "money",
+      "currency": "JPY",
+      "page": 1,
+      "bbox": [
+        0.13303921568627441,
+        0.49864898989898987,
+        0.18300653594771243,
+        0.5103282828282829
+      ],
+      "row": "row-006"
+    },
+    {
+      "id": "row-007.date",
+      "field": "date",
+      "value": "2026-11-07",
+      "data_type": "date",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.8331045751633988,
+        0.4708712121212121,
+        0.9166666666666666,
+        0.482550505050505
+      ],
+      "row": "row-007"
+    },
+    {
+      "id": "row-007.description",
+      "field": "description",
+      "value": "Client deposit",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.6640849673202615,
+        0.4708712121212121,
+        0.7630718954248366,
+        0.482550505050505
+      ],
+      "row": "row-007"
+    },
+    {
+      "id": "row-007.amount",
+      "field": "amount",
+      "value": "500",
+      "data_type": "money",
+      "currency": "JPY",
+      "page": 1,
+      "bbox": [
+        0.3273202614379085,
+        0.4708712121212121,
+        0.35457516339869277,
+        0.482550505050505
+      ],
+      "row": "row-007"
+    },
+    {
+      "id": "row-007.balance",
+      "field": "balance",
+      "value": "18100",
+      "data_type": "money",
+      "currency": "JPY",
+      "page": 1,
+      "bbox": [
+        0.13303921568627441,
+        0.4708712121212121,
+        0.18300653594771243,
+        0.482550505050505
+      ],
+      "row": "row-007"
+    },
+    {
+      "id": "row-008.date",
+      "field": "date",
+      "value": "2026-11-08",
+      "data_type": "date",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.8331045751633988,
+        0.4430934343434344,
+        0.9166666666666666,
+        0.45477272727272733
+      ],
+      "row": "row-008"
+    },
+    {
+      "id": "row-008.description",
+      "field": "description",
+      "value": "Supplier transfer",
+      "data_type": "text",
+      "currency": null,
+      "page": 1,
+      "bbox": [
+        0.643202614379085,
+        0.4430934343434344,
+        0.7630718954248366,
+        0.45477272727272733
+      ],
+      "row": "row-008"
+    },
+    {
+      "id": "row-008.amount",
+      "field": "amount",
+      "value": "-125",
+      "data_type": "money",
+      "currency": "JPY",
+      "page": 1,
+      "bbox": [
+        0.31643790849673203,
+        0.4430934343434344,
+        0.35457516339869277,
+        0.45477272727272733
+      ],
+      "row": "row-008"
+    },
+    {
+      "id": "row-008.balance",
+      "field": "balance",
+      "value": "17975",
+      "data_type": "money",
+      "currency": "JPY",
+      "page": 1,
+      "bbox": [
+        0.13303921568627441,
+        0.4430934343434344,
+        0.18300653594771243,
+        0.45477272727272733
+      ],
+      "row": "row-008"
+    },
+    {
+      "id": "credits",
+      "field": "credits",
+      "value": "1500",
+      "data_type": "money",
+      "currency": "JPY",
+      "page": 1,
+      "bbox": [
+        0.6306862745098039,
+        0.3900631313131313,
+        0.6715686274509804,
+        0.40174242424242423
+      ],
+      "row": null
+    },
+    {
+      "id": "debits",
+      "field": "debits",
+      "value": "425",
+      "data_type": "money",
+      "currency": "JPY",
+      "page": 1,
+      "bbox": [
+        0.644313725490196,
+        0.36102272727272733,
+        0.6715686274509804,
+        0.37270202020202026
+      ],
+      "row": null
+    },
+    {
+      "id": "closing_balance",
+      "field": "closing_balance",
+      "value": "17975",
+      "data_type": "money",
+      "currency": "JPY",
+      "page": 1,
+      "bbox": [
+        0.6216013071895425,
+        0.33198232323232313,
+        0.6715686274509804,
+        0.34366161616161606
+      ],
+      "row": null
+    }
+  ],
+  "relationships": "opening_balance + credits - debits = closing_balance"
+}
