@@ -1,0 +1,2649 @@
+{
+  "checker_sha256": "04f9f81a9d6bab2d587b77b2d0f822011927c250b0baccc13e649ba5637d0ab2",
+  "groups": {
+    "control/native": {
+      "pass": 36,
+      "expected finding": 0
+    },
+    "control/clean_scan": {
+      "needs_review": 6,
+      "expected finding": 0,
+      "pass": 6
+    },
+    "control/degraded_scan": {
+      "needs_review": 8,
+      "expected finding": 0,
+      "pass": 4
+    },
+    "changed_digit": {
+      "fail": 1,
+      "expected finding": 1
+    },
+    "shifted_decimal": {
+      "fail": 1,
+      "expected finding": 1
+    },
+    "dropped_sign": {
+      "fail": 1,
+      "expected finding": 1
+    },
+    "wrong_currency": {
+      "fail": 1,
+      "expected finding": 1
+    },
+    "wrong_page": {
+      "fail": 1,
+      "expected finding": 1
+    },
+    "shifted_box": {
+      "fail": 1,
+      "expected finding": 1
+    },
+    "oversized_box": {
+      "fail": 1,
+      "expected finding": 1
+    },
+    "out_of_bounds": {
+      "fail": 1,
+      "expected finding": 1
+    },
+    "repeated_amount": {
+      "fail": 1,
+      "expected finding": 1
+    },
+    "swapped_totals": {
+      "fail": 1,
+      "expected finding": 1
+    },
+    "omitted_row": {
+      "fail": 1,
+      "expected finding": 1
+    },
+    "duplicated_row": {
+      "fail": 1,
+      "expected finding": 1
+    },
+    "duplicate_identifier": {
+      "fail": 1,
+      "expected finding": 1
+    },
+    "wrong_hash": {
+      "fail": 1,
+      "expected finding": 1
+    },
+    "balanced_change": {
+      "fail": 1,
+      "expected finding": 1
+    },
+    "source_inconsistency": {
+      "fail": 1,
+      "expected finding": 1
+    },
+    "actual/native": {
+      "pass": 36,
+      "expected finding": 0
+    },
+    "actual/clean_scan": {
+      "needs_review": 8,
+      "expected finding": 0,
+      "fail": 4
+    },
+    "actual/degraded_scan": {
+      "needs_review": 10,
+      "expected finding": 0,
+      "fail": 2
+    }
+  },
+  "cases": [
+    {
+      "track": "controlled",
+      "document_id": "invoice-001",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 116,
+        "row_count_match": 1,
+        "arithmetic_match": 30
+      },
+      "citation_count": 116,
+      "localized": 116,
+      "localized_correct": 116,
+      "seconds": 2.724
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-002",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 28,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 28,
+      "seconds": 1.176
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-003",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 28,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 28,
+      "seconds": 1.499
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-006",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 28,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 28,
+      "seconds": 1.312
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-007",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 116,
+        "row_count_match": 1,
+        "arithmetic_match": 30
+      },
+      "citation_count": 116,
+      "localized": 116,
+      "localized_correct": 116,
+      "seconds": 2.87
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-008",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 28,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 28,
+      "seconds": 1.237
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-011",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 28,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 28,
+      "seconds": 1.158
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-012",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 28,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 28,
+      "seconds": 1.187
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-013",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 116,
+        "row_count_match": 1,
+        "arithmetic_match": 30
+      },
+      "citation_count": 116,
+      "localized": 116,
+      "localized_correct": 116,
+      "seconds": 3.162
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-016",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 116,
+        "row_count_match": 1,
+        "arithmetic_match": 30
+      },
+      "citation_count": 116,
+      "localized": 116,
+      "localized_correct": 116,
+      "seconds": 2.524
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-017",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 28,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 28,
+      "seconds": 1.146
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-018",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 28,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 28,
+      "seconds": 1.08
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-021",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 28,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 28,
+      "seconds": 1.176
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-022",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 116,
+        "row_count_match": 1,
+        "arithmetic_match": 30
+      },
+      "citation_count": 116,
+      "localized": 116,
+      "localized_correct": 116,
+      "seconds": 3.46
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-023",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 28,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 28,
+      "seconds": 1.248
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-026",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 28,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 28,
+      "seconds": 1.112
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-027",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 28,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 28,
+      "seconds": 1.226
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-028",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 116,
+        "row_count_match": 1,
+        "arithmetic_match": 30
+      },
+      "citation_count": 116,
+      "localized": 116,
+      "localized_correct": 116,
+      "seconds": 2.725
+    },
+    {
+      "track": "controlled",
+      "document_id": "statement-001",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 64,
+        "row_count_match": 1,
+        "arithmetic_match": 34
+      },
+      "citation_count": 64,
+      "localized": 64,
+      "localized_correct": 64,
+      "seconds": 2.592
+    },
+    {
+      "track": "controlled",
+      "document_id": "statement-002",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 20,
+        "row_count_match": 1,
+        "arithmetic_match": 12
+      },
+      "citation_count": 20,
+      "localized": 20,
+      "localized_correct": 20,
+      "seconds": 1.178
+    },
+    {
+      "track": "controlled",
+      "document_id": "statement-003",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 20,
+        "row_count_match": 1,
+        "arithmetic_match": 12
+      },
+      "citation_count": 20,
+      "localized": 20,
+      "localized_correct": 20,
+      "seconds": 1.071
+    },
+    {
+      "track": "controlled",
+      "document_id": "statement-006",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 20,
+        "row_count_match": 1,
+        "arithmetic_match": 12
+      },
+      "citation_count": 20,
+      "localized": 20,
+      "localized_correct": 20,
+      "seconds": 0.954
+    },
+    {
+      "track": "controlled",
+      "document_id": "statement-007",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 64,
+        "row_count_match": 1,
+        "arithmetic_match": 34
+      },
+      "citation_count": 64,
+      "localized": 64,
+      "localized_correct": 64,
+      "seconds": 2.256
+    },
+    {
+      "track": "controlled",
+      "document_id": "statement-008",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 20,
+        "row_count_match": 1,
+        "arithmetic_match": 12
+      },
+      "citation_count": 20,
+      "localized": 20,
+      "localized_correct": 20,
+      "seconds": 0.822
+    },
+    {
+      "track": "controlled",
+      "document_id": "statement-011",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 20,
+        "row_count_match": 1,
+        "arithmetic_match": 12
+      },
+      "citation_count": 20,
+      "localized": 20,
+      "localized_correct": 20,
+      "seconds": 0.919
+    },
+    {
+      "track": "controlled",
+      "document_id": "statement-012",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 20,
+        "row_count_match": 1,
+        "arithmetic_match": 12
+      },
+      "citation_count": 20,
+      "localized": 20,
+      "localized_correct": 20,
+      "seconds": 0.938
+    },
+    {
+      "track": "controlled",
+      "document_id": "statement-013",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 64,
+        "row_count_match": 1,
+        "arithmetic_match": 34
+      },
+      "citation_count": 64,
+      "localized": 64,
+      "localized_correct": 64,
+      "seconds": 2.781
+    },
+    {
+      "track": "controlled",
+      "document_id": "statement-016",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 64,
+        "row_count_match": 1,
+        "arithmetic_match": 34
+      },
+      "citation_count": 64,
+      "localized": 64,
+      "localized_correct": 64,
+      "seconds": 2.505
+    },
+    {
+      "track": "controlled",
+      "document_id": "statement-017",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 20,
+        "row_count_match": 1,
+        "arithmetic_match": 12
+      },
+      "citation_count": 20,
+      "localized": 20,
+      "localized_correct": 20,
+      "seconds": 1.1
+    },
+    {
+      "track": "controlled",
+      "document_id": "statement-018",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 20,
+        "row_count_match": 1,
+        "arithmetic_match": 12
+      },
+      "citation_count": 20,
+      "localized": 20,
+      "localized_correct": 20,
+      "seconds": 1.07
+    },
+    {
+      "track": "controlled",
+      "document_id": "contract-001",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 4,
+        "row_count_match": 1,
+        "arithmetic_match": 1
+      },
+      "citation_count": 4,
+      "localized": 4,
+      "localized_correct": 4,
+      "seconds": 1.179
+    },
+    {
+      "track": "controlled",
+      "document_id": "contract-002",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 4,
+        "row_count_match": 1,
+        "arithmetic_match": 1
+      },
+      "citation_count": 4,
+      "localized": 4,
+      "localized_correct": 4,
+      "seconds": 0.922
+    },
+    {
+      "track": "controlled",
+      "document_id": "contract-003",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 4,
+        "row_count_match": 1,
+        "arithmetic_match": 1
+      },
+      "citation_count": 4,
+      "localized": 4,
+      "localized_correct": 4,
+      "seconds": 1.0
+    },
+    {
+      "track": "controlled",
+      "document_id": "contract-006",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 4,
+        "row_count_match": 1,
+        "arithmetic_match": 1
+      },
+      "citation_count": 4,
+      "localized": 4,
+      "localized_correct": 4,
+      "seconds": 1.185
+    },
+    {
+      "track": "controlled",
+      "document_id": "contract-007",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 4,
+        "row_count_match": 1,
+        "arithmetic_match": 1
+      },
+      "citation_count": 4,
+      "localized": 4,
+      "localized_correct": 4,
+      "seconds": 0.947
+    },
+    {
+      "track": "controlled",
+      "document_id": "contract-008",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 4,
+        "row_count_match": 1,
+        "arithmetic_match": 1
+      },
+      "citation_count": 4,
+      "localized": 4,
+      "localized_correct": 4,
+      "seconds": 0.905
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-004",
+      "scenario": "original",
+      "quality": "clean_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "ocr_disagreement": 55,
+        "verified": 61,
+        "row_count_match": 1,
+        "arithmetic_match": 30
+      },
+      "citation_count": 116,
+      "localized": 116,
+      "localized_correct": 106,
+      "seconds": 3.797
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-009",
+      "scenario": "original",
+      "quality": "clean_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 26,
+        "ocr_disagreement": 2,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 26,
+      "seconds": 1.428
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-014",
+      "scenario": "original",
+      "quality": "clean_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 26,
+        "ocr_disagreement": 2,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 26,
+      "seconds": 1.517
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-019",
+      "scenario": "original",
+      "quality": "clean_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 115,
+        "ocr_disagreement": 1,
+        "row_count_match": 1,
+        "arithmetic_match": 30
+      },
+      "citation_count": 116,
+      "localized": 116,
+      "localized_correct": 106,
+      "seconds": 4.448
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-024",
+      "scenario": "original",
+      "quality": "clean_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 16,
+        "ocr_disagreement": 12,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 26,
+      "seconds": 1.419
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-029",
+      "scenario": "original",
+      "quality": "clean_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 26,
+        "ocr_disagreement": 2,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 26,
+      "seconds": 1.384
+    },
+    {
+      "track": "controlled",
+      "document_id": "statement-004",
+      "scenario": "original",
+      "quality": "clean_scan",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 64,
+        "row_count_match": 1,
+        "arithmetic_match": 34
+      },
+      "citation_count": 64,
+      "localized": 64,
+      "localized_correct": 64,
+      "seconds": 2.69
+    },
+    {
+      "track": "controlled",
+      "document_id": "statement-009",
+      "scenario": "original",
+      "quality": "clean_scan",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 20,
+        "row_count_match": 1,
+        "arithmetic_match": 12
+      },
+      "citation_count": 20,
+      "localized": 20,
+      "localized_correct": 20,
+      "seconds": 1.114
+    },
+    {
+      "track": "controlled",
+      "document_id": "statement-014",
+      "scenario": "original",
+      "quality": "clean_scan",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 20,
+        "row_count_match": 1,
+        "arithmetic_match": 12
+      },
+      "citation_count": 20,
+      "localized": 20,
+      "localized_correct": 20,
+      "seconds": 1.326
+    },
+    {
+      "track": "controlled",
+      "document_id": "statement-019",
+      "scenario": "original",
+      "quality": "clean_scan",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 64,
+        "row_count_match": 1,
+        "arithmetic_match": 34
+      },
+      "citation_count": 64,
+      "localized": 64,
+      "localized_correct": 64,
+      "seconds": 3.267
+    },
+    {
+      "track": "controlled",
+      "document_id": "contract-004",
+      "scenario": "original",
+      "quality": "clean_scan",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 4,
+        "row_count_match": 1,
+        "arithmetic_match": 1
+      },
+      "citation_count": 4,
+      "localized": 4,
+      "localized_correct": 4,
+      "seconds": 1.171
+    },
+    {
+      "track": "controlled",
+      "document_id": "contract-009",
+      "scenario": "original",
+      "quality": "clean_scan",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 4,
+        "row_count_match": 1,
+        "arithmetic_match": 1
+      },
+      "citation_count": 4,
+      "localized": 4,
+      "localized_correct": 4,
+      "seconds": 1.148
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-005",
+      "scenario": "original",
+      "quality": "degraded_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 27,
+        "ocr_disagreement": 1,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 26,
+      "seconds": 1.342
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-010",
+      "scenario": "original",
+      "quality": "degraded_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "unreadable_evidence": 114,
+        "ocr_disagreement": 2,
+        "document_type_unresolved": 1,
+        "table_unresolved": 1,
+        "arithmetic_unavailable": 30
+      },
+      "citation_count": 116,
+      "localized": 2,
+      "localized_correct": 1,
+      "seconds": 4.137
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-015",
+      "scenario": "original",
+      "quality": "degraded_scan",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 28,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 26,
+      "seconds": 1.344
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-020",
+      "scenario": "original",
+      "quality": "degraded_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "unreadable_evidence": 23,
+        "ocr_disagreement": 5,
+        "document_type_unresolved": 1,
+        "table_unresolved": 1,
+        "arithmetic_unavailable": 8
+      },
+      "citation_count": 28,
+      "localized": 5,
+      "localized_correct": 5,
+      "seconds": 1.281
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-025",
+      "scenario": "original",
+      "quality": "degraded_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 112,
+        "ocr_disagreement": 4,
+        "row_count_match": 1,
+        "arithmetic_match": 30
+      },
+      "citation_count": 116,
+      "localized": 116,
+      "localized_correct": 106,
+      "seconds": 3.732
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-030",
+      "scenario": "original",
+      "quality": "degraded_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "unreadable_evidence": 27,
+        "ocr_disagreement": 1,
+        "document_type_unresolved": 1,
+        "table_unresolved": 1,
+        "arithmetic_unavailable": 8
+      },
+      "citation_count": 28,
+      "localized": 1,
+      "localized_correct": 0,
+      "seconds": 1.522
+    },
+    {
+      "track": "controlled",
+      "document_id": "statement-005",
+      "scenario": "original",
+      "quality": "degraded_scan",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 20,
+        "row_count_match": 1,
+        "arithmetic_match": 12
+      },
+      "citation_count": 20,
+      "localized": 20,
+      "localized_correct": 20,
+      "seconds": 1.156
+    },
+    {
+      "track": "controlled",
+      "document_id": "statement-010",
+      "scenario": "original",
+      "quality": "degraded_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "unreadable_evidence": 64,
+        "document_type_unresolved": 1,
+        "table_unresolved": 1,
+        "arithmetic_unavailable": 34
+      },
+      "citation_count": 64,
+      "localized": 0,
+      "localized_correct": 0,
+      "seconds": 3.464
+    },
+    {
+      "track": "controlled",
+      "document_id": "statement-015",
+      "scenario": "original",
+      "quality": "degraded_scan",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 20,
+        "row_count_match": 1,
+        "arithmetic_match": 12
+      },
+      "citation_count": 20,
+      "localized": 20,
+      "localized_correct": 20,
+      "seconds": 1.227
+    },
+    {
+      "track": "controlled",
+      "document_id": "statement-020",
+      "scenario": "original",
+      "quality": "degraded_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "unreadable_evidence": 20,
+        "document_type_unresolved": 1,
+        "table_unresolved": 1,
+        "arithmetic_unavailable": 12
+      },
+      "citation_count": 20,
+      "localized": 0,
+      "localized_correct": 0,
+      "seconds": 1.349
+    },
+    {
+      "track": "controlled",
+      "document_id": "contract-005",
+      "scenario": "original",
+      "quality": "degraded_scan",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 4,
+        "row_count_match": 1,
+        "arithmetic_match": 1
+      },
+      "citation_count": 4,
+      "localized": 4,
+      "localized_correct": 4,
+      "seconds": 1.074
+    },
+    {
+      "track": "controlled",
+      "document_id": "contract-010",
+      "scenario": "original",
+      "quality": "degraded_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "unreadable_evidence": 4,
+        "document_type_unresolved": 1,
+        "table_unresolved": 1,
+        "arithmetic_unavailable": 1
+      },
+      "citation_count": 4,
+      "localized": 0,
+      "localized_correct": 0,
+      "seconds": 1.248
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-001",
+      "scenario": "changed_digit",
+      "quality": "native",
+      "verdict": "fail",
+      "expected_codes": [
+        "value_mismatch"
+      ],
+      "matched": true,
+      "codes": {
+        "verified": 115,
+        "value_mismatch": 1,
+        "row_count_match": 1,
+        "arithmetic_match": 29,
+        "unverified_arithmetic_mismatch": 1
+      },
+      "citation_count": 116,
+      "localized": 116,
+      "localized_correct": 0,
+      "seconds": 2.762
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-001",
+      "scenario": "shifted_decimal",
+      "quality": "native",
+      "verdict": "fail",
+      "expected_codes": [
+        "value_mismatch"
+      ],
+      "matched": true,
+      "codes": {
+        "verified": 115,
+        "value_mismatch": 1,
+        "row_count_match": 1,
+        "arithmetic_match": 29,
+        "unverified_arithmetic_mismatch": 1
+      },
+      "citation_count": 116,
+      "localized": 116,
+      "localized_correct": 0,
+      "seconds": 2.899
+    },
+    {
+      "track": "controlled",
+      "document_id": "statement-002",
+      "scenario": "dropped_sign",
+      "quality": "native",
+      "verdict": "fail",
+      "expected_codes": [
+        "value_mismatch"
+      ],
+      "matched": true,
+      "codes": {
+        "verified": 19,
+        "value_mismatch": 1,
+        "row_count_match": 1,
+        "arithmetic_match": 2,
+        "unverified_arithmetic_mismatch": 10
+      },
+      "citation_count": 20,
+      "localized": 20,
+      "localized_correct": 0,
+      "seconds": 1.068
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-001",
+      "scenario": "wrong_currency",
+      "quality": "native",
+      "verdict": "fail",
+      "expected_codes": [
+        "currency_mismatch"
+      ],
+      "matched": true,
+      "codes": {
+        "verified": 115,
+        "currency_mismatch": 1,
+        "row_count_match": 1,
+        "arithmetic_match": 29,
+        "arithmetic_unavailable": 1
+      },
+      "citation_count": 116,
+      "localized": 116,
+      "localized_correct": 0,
+      "seconds": 3.324
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-001",
+      "scenario": "wrong_page",
+      "quality": "native",
+      "verdict": "fail",
+      "expected_codes": [
+        "context_mismatch",
+        "empty_location",
+        "invalid_location",
+        "value_mismatch"
+      ],
+      "matched": true,
+      "codes": {
+        "empty_location": 1,
+        "verified": 115,
+        "row_count_match": 1,
+        "arithmetic_match": 30
+      },
+      "citation_count": 116,
+      "localized": 115,
+      "localized_correct": 0,
+      "seconds": 3.076
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-001",
+      "scenario": "shifted_box",
+      "quality": "native",
+      "verdict": "fail",
+      "expected_codes": [
+        "empty_location"
+      ],
+      "matched": true,
+      "codes": {
+        "verified": 115,
+        "empty_location": 1,
+        "row_count_match": 1,
+        "arithmetic_match": 30
+      },
+      "citation_count": 116,
+      "localized": 115,
+      "localized_correct": 0,
+      "seconds": 3.098
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-001",
+      "scenario": "oversized_box",
+      "quality": "native",
+      "verdict": "fail",
+      "expected_codes": [
+        "multiple_numbers",
+        "oversized_box"
+      ],
+      "matched": true,
+      "codes": {
+        "verified": 115,
+        "multiple_numbers": 1,
+        "row_count_match": 1,
+        "arithmetic_match": 30
+      },
+      "citation_count": 116,
+      "localized": 115,
+      "localized_correct": 0,
+      "seconds": 3.448
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-001",
+      "scenario": "out_of_bounds",
+      "quality": "native",
+      "verdict": "fail",
+      "expected_codes": [
+        "invalid_location"
+      ],
+      "matched": true,
+      "codes": {
+        "invalid_location": 1,
+        "verified": 115,
+        "row_count_match": 1,
+        "arithmetic_match": 30
+      },
+      "citation_count": 116,
+      "localized": 115,
+      "localized_correct": 0,
+      "seconds": 3.06
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-001",
+      "scenario": "repeated_amount",
+      "quality": "native",
+      "verdict": "fail",
+      "expected_codes": [
+        "context_mismatch"
+      ],
+      "matched": true,
+      "codes": {
+        "verified": 115,
+        "context_mismatch": 1,
+        "duplicate_citation": 1,
+        "row_count_match": 1,
+        "row_order_or_context_mismatch": 1,
+        "arithmetic_match": 30
+      },
+      "citation_count": 116,
+      "localized": 116,
+      "localized_correct": 0,
+      "seconds": 2.919
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-001",
+      "scenario": "swapped_totals",
+      "quality": "native",
+      "verdict": "fail",
+      "expected_codes": [
+        "context_mismatch"
+      ],
+      "matched": true,
+      "codes": {
+        "verified": 114,
+        "context_mismatch": 2,
+        "row_count_match": 1,
+        "arithmetic_match": 28,
+        "unverified_arithmetic_mismatch": 2
+      },
+      "citation_count": 116,
+      "localized": 116,
+      "localized_correct": 0,
+      "seconds": 2.786
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-001",
+      "scenario": "omitted_row",
+      "quality": "native",
+      "verdict": "fail",
+      "expected_codes": [
+        "row_count_mismatch"
+      ],
+      "matched": true,
+      "codes": {
+        "verified": 112,
+        "row_count_mismatch": 1,
+        "arithmetic_match": 28,
+        "unverified_arithmetic_mismatch": 1
+      },
+      "citation_count": 112,
+      "localized": 112,
+      "localized_correct": 0,
+      "seconds": 2.784
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-001",
+      "scenario": "duplicated_row",
+      "quality": "native",
+      "verdict": "fail",
+      "expected_codes": [
+        "duplicate_citation",
+        "row_count_mismatch"
+      ],
+      "matched": true,
+      "codes": {
+        "verified": 116,
+        "context_unresolved": 4,
+        "duplicate_citation": 1,
+        "row_count_mismatch": 1,
+        "arithmetic_match": 30,
+        "unverified_arithmetic_mismatch": 1
+      },
+      "citation_count": 120,
+      "localized": 120,
+      "localized_correct": 0,
+      "seconds": 2.704
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-001",
+      "scenario": "duplicate_identifier",
+      "quality": "native",
+      "verdict": "fail",
+      "expected_codes": [
+        "duplicate_identifier"
+      ],
+      "matched": true,
+      "codes": {
+        "duplicate_identifier": 1,
+        "verified": 116,
+        "row_count_match": 1,
+        "arithmetic_match": 30
+      },
+      "citation_count": 116,
+      "localized": 116,
+      "localized_correct": 0,
+      "seconds": 2.678
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-001",
+      "scenario": "wrong_hash",
+      "quality": "native",
+      "verdict": "fail",
+      "expected_codes": [
+        "hash_mismatch"
+      ],
+      "matched": true,
+      "codes": {
+        "hash_mismatch": 1
+      },
+      "citation_count": 0,
+      "localized": 0,
+      "localized_correct": 0,
+      "seconds": 0.03
+    },
+    {
+      "track": "controlled",
+      "document_id": "invoice-001",
+      "scenario": "balanced_change",
+      "quality": "native",
+      "verdict": "fail",
+      "expected_codes": [
+        "value_mismatch"
+      ],
+      "matched": true,
+      "codes": {
+        "verified": 114,
+        "value_mismatch": 2,
+        "row_count_match": 1,
+        "arithmetic_match": 30
+      },
+      "citation_count": 116,
+      "localized": 116,
+      "localized_correct": 0,
+      "seconds": 4.653
+    },
+    {
+      "track": "controlled",
+      "document_id": "printed-inconsistency",
+      "scenario": "source_inconsistency",
+      "quality": "native",
+      "verdict": "fail",
+      "expected_codes": [
+        "source_inconsistency"
+      ],
+      "matched": true,
+      "codes": {
+        "verified": 3,
+        "row_count_match": 1,
+        "source_inconsistency": 1
+      },
+      "citation_count": 3,
+      "localized": 3,
+      "localized_correct": 0,
+      "seconds": 0.799
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-001",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 116,
+        "row_count_match": 1,
+        "arithmetic_match": 30
+      },
+      "citation_count": 116,
+      "localized": 116,
+      "localized_correct": 116,
+      "seconds": 2.558
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-002",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 28,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 28,
+      "seconds": 0.884
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-003",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 28,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 28,
+      "seconds": 0.977
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-004",
+      "scenario": "original",
+      "quality": "clean_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "ocr_disagreement": 55,
+        "verified": 61,
+        "row_count_match": 1,
+        "arithmetic_match": 30
+      },
+      "citation_count": 116,
+      "localized": 116,
+      "localized_correct": 106,
+      "seconds": 4.206
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-005",
+      "scenario": "original",
+      "quality": "degraded_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 26,
+        "ocr_disagreement": 2,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 26,
+      "seconds": 1.429
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-006",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 28,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 28,
+      "seconds": 0.842
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-007",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 116,
+        "row_count_match": 1,
+        "arithmetic_match": 30
+      },
+      "citation_count": 116,
+      "localized": 116,
+      "localized_correct": 116,
+      "seconds": 2.448
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-008",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 28,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 28,
+      "seconds": 1.047
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-009",
+      "scenario": "original",
+      "quality": "clean_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 26,
+        "ocr_disagreement": 2,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 26,
+      "seconds": 1.598
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-010",
+      "scenario": "original",
+      "quality": "degraded_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "document_type_unresolved": 1,
+        "table_unresolved": 1,
+        "arithmetic_unavailable": 1
+      },
+      "citation_count": 0,
+      "localized": 0,
+      "localized_correct": 0,
+      "seconds": 2.188
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-011",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 28,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 28,
+      "seconds": 1.02
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-012",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 28,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 28,
+      "seconds": 1.03
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-013",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 116,
+        "row_count_match": 1,
+        "arithmetic_match": 30
+      },
+      "citation_count": 116,
+      "localized": 116,
+      "localized_correct": 116,
+      "seconds": 2.096
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-014",
+      "scenario": "original",
+      "quality": "clean_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 26,
+        "ocr_disagreement": 2,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 26,
+      "seconds": 1.897
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-015",
+      "scenario": "original",
+      "quality": "degraded_scan",
+      "verdict": "fail",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 27,
+        "value_mismatch": 1,
+        "row_count_match": 1,
+        "arithmetic_match": 7,
+        "unverified_arithmetic_mismatch": 1
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 26,
+      "seconds": 1.744
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-016",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 116,
+        "row_count_match": 1,
+        "arithmetic_match": 30
+      },
+      "citation_count": 116,
+      "localized": 116,
+      "localized_correct": 116,
+      "seconds": 2.644
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-017",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 28,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 28,
+      "seconds": 1.146
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-018",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 28,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 28,
+      "seconds": 1.148
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-019",
+      "scenario": "original",
+      "quality": "clean_scan",
+      "verdict": "fail",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 114,
+        "value_mismatch": 2,
+        "row_count_match": 1,
+        "arithmetic_match": 28,
+        "unverified_arithmetic_mismatch": 2
+      },
+      "citation_count": 116,
+      "localized": 116,
+      "localized_correct": 106,
+      "seconds": 4.66
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-020",
+      "scenario": "original",
+      "quality": "degraded_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "document_type_unresolved": 1,
+        "table_unresolved": 1,
+        "arithmetic_unavailable": 1
+      },
+      "citation_count": 0,
+      "localized": 0,
+      "localized_correct": 0,
+      "seconds": 0.967
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-021",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 28,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 28,
+      "seconds": 0.852
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-022",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 116,
+        "row_count_match": 1,
+        "arithmetic_match": 30
+      },
+      "citation_count": 116,
+      "localized": 116,
+      "localized_correct": 116,
+      "seconds": 2.382
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-023",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 28,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 28,
+      "seconds": 0.823
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-024",
+      "scenario": "original",
+      "quality": "clean_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 16,
+        "ocr_disagreement": 12,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 26,
+      "seconds": 1.431
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-025",
+      "scenario": "original",
+      "quality": "degraded_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "unresolved_claim": 2,
+        "unreadable_evidence": 2,
+        "ocr_disagreement": 21,
+        "verified": 91,
+        "row_count_match": 1,
+        "arithmetic_match": 28,
+        "arithmetic_unavailable": 2
+      },
+      "citation_count": 116,
+      "localized": 112,
+      "localized_correct": 104,
+      "seconds": 4.236
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-026",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 28,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 28,
+      "seconds": 0.826
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-027",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 28,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 28,
+      "seconds": 0.839
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-028",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 116,
+        "row_count_match": 1,
+        "arithmetic_match": 30
+      },
+      "citation_count": 116,
+      "localized": 116,
+      "localized_correct": 116,
+      "seconds": 2.173
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-029",
+      "scenario": "original",
+      "quality": "clean_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 22,
+        "ocr_disagreement": 6,
+        "row_count_match": 1,
+        "arithmetic_match": 8
+      },
+      "citation_count": 28,
+      "localized": 28,
+      "localized_correct": 26,
+      "seconds": 1.585
+    },
+    {
+      "track": "actual",
+      "document_id": "invoice-030",
+      "scenario": "original",
+      "quality": "degraded_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "document_type_unresolved": 1,
+        "table_unresolved": 1,
+        "arithmetic_unavailable": 1
+      },
+      "citation_count": 0,
+      "localized": 0,
+      "localized_correct": 0,
+      "seconds": 1.03
+    },
+    {
+      "track": "actual",
+      "document_id": "statement-001",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 64,
+        "row_count_match": 1,
+        "arithmetic_match": 34
+      },
+      "citation_count": 64,
+      "localized": 64,
+      "localized_correct": 64,
+      "seconds": 1.802
+    },
+    {
+      "track": "actual",
+      "document_id": "statement-002",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 20,
+        "row_count_match": 1,
+        "arithmetic_match": 12
+      },
+      "citation_count": 20,
+      "localized": 20,
+      "localized_correct": 20,
+      "seconds": 0.835
+    },
+    {
+      "track": "actual",
+      "document_id": "statement-003",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 20,
+        "row_count_match": 1,
+        "arithmetic_match": 12
+      },
+      "citation_count": 20,
+      "localized": 20,
+      "localized_correct": 20,
+      "seconds": 0.868
+    },
+    {
+      "track": "actual",
+      "document_id": "statement-004",
+      "scenario": "original",
+      "quality": "clean_scan",
+      "verdict": "fail",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 63,
+        "value_mismatch": 1,
+        "row_count_match": 1,
+        "arithmetic_match": 33,
+        "unverified_arithmetic_mismatch": 1
+      },
+      "citation_count": 64,
+      "localized": 64,
+      "localized_correct": 64,
+      "seconds": 2.467
+    },
+    {
+      "track": "actual",
+      "document_id": "statement-005",
+      "scenario": "original",
+      "quality": "degraded_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 20,
+        "document_type_unresolved": 1,
+        "row_count_match": 1,
+        "arithmetic_match": 12
+      },
+      "citation_count": 20,
+      "localized": 20,
+      "localized_correct": 20,
+      "seconds": 0.983
+    },
+    {
+      "track": "actual",
+      "document_id": "statement-006",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 20,
+        "row_count_match": 1,
+        "arithmetic_match": 12
+      },
+      "citation_count": 20,
+      "localized": 20,
+      "localized_correct": 20,
+      "seconds": 0.782
+    },
+    {
+      "track": "actual",
+      "document_id": "statement-007",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 64,
+        "row_count_match": 1,
+        "arithmetic_match": 34
+      },
+      "citation_count": 64,
+      "localized": 64,
+      "localized_correct": 64,
+      "seconds": 1.539
+    },
+    {
+      "track": "actual",
+      "document_id": "statement-008",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 20,
+        "row_count_match": 1,
+        "arithmetic_match": 12
+      },
+      "citation_count": 20,
+      "localized": 20,
+      "localized_correct": 20,
+      "seconds": 0.611
+    },
+    {
+      "track": "actual",
+      "document_id": "statement-009",
+      "scenario": "original",
+      "quality": "clean_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 20,
+        "document_type_unresolved": 1,
+        "row_count_match": 1,
+        "arithmetic_match": 12
+      },
+      "citation_count": 20,
+      "localized": 20,
+      "localized_correct": 20,
+      "seconds": 1.344
+    },
+    {
+      "track": "actual",
+      "document_id": "statement-010",
+      "scenario": "original",
+      "quality": "degraded_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "document_type_unresolved": 1,
+        "table_unresolved": 1,
+        "arithmetic_unavailable": 1
+      },
+      "citation_count": 0,
+      "localized": 0,
+      "localized_correct": 0,
+      "seconds": 1.501
+    },
+    {
+      "track": "actual",
+      "document_id": "statement-011",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 20,
+        "row_count_match": 1,
+        "arithmetic_match": 12
+      },
+      "citation_count": 20,
+      "localized": 20,
+      "localized_correct": 20,
+      "seconds": 0.621
+    },
+    {
+      "track": "actual",
+      "document_id": "statement-012",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 20,
+        "row_count_match": 1,
+        "arithmetic_match": 12
+      },
+      "citation_count": 20,
+      "localized": 20,
+      "localized_correct": 20,
+      "seconds": 0.654
+    },
+    {
+      "track": "actual",
+      "document_id": "statement-013",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 64,
+        "row_count_match": 1,
+        "arithmetic_match": 34
+      },
+      "citation_count": 64,
+      "localized": 64,
+      "localized_correct": 64,
+      "seconds": 1.652
+    },
+    {
+      "track": "actual",
+      "document_id": "statement-014",
+      "scenario": "original",
+      "quality": "clean_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 20,
+        "document_type_unresolved": 1,
+        "row_count_match": 1,
+        "arithmetic_match": 12
+      },
+      "citation_count": 20,
+      "localized": 20,
+      "localized_correct": 20,
+      "seconds": 1.249
+    },
+    {
+      "track": "actual",
+      "document_id": "statement-015",
+      "scenario": "original",
+      "quality": "degraded_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 20,
+        "document_type_unresolved": 1,
+        "row_count_match": 1,
+        "arithmetic_match": 12
+      },
+      "citation_count": 20,
+      "localized": 20,
+      "localized_correct": 20,
+      "seconds": 1.248
+    },
+    {
+      "track": "actual",
+      "document_id": "statement-016",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 64,
+        "row_count_match": 1,
+        "arithmetic_match": 34
+      },
+      "citation_count": 64,
+      "localized": 64,
+      "localized_correct": 64,
+      "seconds": 1.539
+    },
+    {
+      "track": "actual",
+      "document_id": "statement-017",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 20,
+        "row_count_match": 1,
+        "arithmetic_match": 12
+      },
+      "citation_count": 20,
+      "localized": 20,
+      "localized_correct": 20,
+      "seconds": 0.775
+    },
+    {
+      "track": "actual",
+      "document_id": "statement-018",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 20,
+        "row_count_match": 1,
+        "arithmetic_match": 12
+      },
+      "citation_count": 20,
+      "localized": 20,
+      "localized_correct": 20,
+      "seconds": 0.728
+    },
+    {
+      "track": "actual",
+      "document_id": "statement-019",
+      "scenario": "original",
+      "quality": "clean_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 64,
+        "document_type_unresolved": 1,
+        "row_count_match": 1,
+        "arithmetic_match": 34
+      },
+      "citation_count": 64,
+      "localized": 64,
+      "localized_correct": 64,
+      "seconds": 2.705
+    },
+    {
+      "track": "actual",
+      "document_id": "statement-020",
+      "scenario": "original",
+      "quality": "degraded_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "document_type_unresolved": 1,
+        "table_unresolved": 1,
+        "arithmetic_unavailable": 1
+      },
+      "citation_count": 0,
+      "localized": 0,
+      "localized_correct": 0,
+      "seconds": 0.771
+    },
+    {
+      "track": "actual",
+      "document_id": "contract-001",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 4,
+        "row_count_match": 1,
+        "arithmetic_match": 1
+      },
+      "citation_count": 4,
+      "localized": 4,
+      "localized_correct": 4,
+      "seconds": 0.71
+    },
+    {
+      "track": "actual",
+      "document_id": "contract-002",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 4,
+        "row_count_match": 1,
+        "arithmetic_match": 1
+      },
+      "citation_count": 4,
+      "localized": 4,
+      "localized_correct": 4,
+      "seconds": 0.703
+    },
+    {
+      "track": "actual",
+      "document_id": "contract-003",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 4,
+        "row_count_match": 1,
+        "arithmetic_match": 1
+      },
+      "citation_count": 4,
+      "localized": 4,
+      "localized_correct": 4,
+      "seconds": 0.931
+    },
+    {
+      "track": "actual",
+      "document_id": "contract-004",
+      "scenario": "original",
+      "quality": "clean_scan",
+      "verdict": "fail",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "unresolved_claim": 1,
+        "verified": 4,
+        "document_type_mismatch": 1,
+        "row_count_match": 1,
+        "arithmetic_match": 1
+      },
+      "citation_count": 5,
+      "localized": 4,
+      "localized_correct": 4,
+      "seconds": 1.196
+    },
+    {
+      "track": "actual",
+      "document_id": "contract-005",
+      "scenario": "original",
+      "quality": "degraded_scan",
+      "verdict": "fail",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "unresolved_claim": 1,
+        "verified": 4,
+        "document_type_mismatch": 1,
+        "row_count_match": 1,
+        "arithmetic_match": 1
+      },
+      "citation_count": 5,
+      "localized": 4,
+      "localized_correct": 4,
+      "seconds": 1.2
+    },
+    {
+      "track": "actual",
+      "document_id": "contract-006",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 4,
+        "row_count_match": 1,
+        "arithmetic_match": 1
+      },
+      "citation_count": 4,
+      "localized": 4,
+      "localized_correct": 4,
+      "seconds": 0.806
+    },
+    {
+      "track": "actual",
+      "document_id": "contract-007",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 4,
+        "row_count_match": 1,
+        "arithmetic_match": 1
+      },
+      "citation_count": 4,
+      "localized": 4,
+      "localized_correct": 4,
+      "seconds": 0.787
+    },
+    {
+      "track": "actual",
+      "document_id": "contract-008",
+      "scenario": "original",
+      "quality": "native",
+      "verdict": "pass",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "verified": 4,
+        "row_count_match": 1,
+        "arithmetic_match": 1
+      },
+      "citation_count": 4,
+      "localized": 4,
+      "localized_correct": 4,
+      "seconds": 0.864
+    },
+    {
+      "track": "actual",
+      "document_id": "contract-009",
+      "scenario": "original",
+      "quality": "clean_scan",
+      "verdict": "fail",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "unresolved_claim": 1,
+        "verified": 4,
+        "document_type_mismatch": 1,
+        "row_count_match": 1,
+        "arithmetic_match": 1
+      },
+      "citation_count": 5,
+      "localized": 4,
+      "localized_correct": 4,
+      "seconds": 1.081
+    },
+    {
+      "track": "actual",
+      "document_id": "contract-010",
+      "scenario": "original",
+      "quality": "degraded_scan",
+      "verdict": "needs_review",
+      "expected_codes": [],
+      "matched": false,
+      "codes": {
+        "document_type_unresolved": 1,
+        "table_unresolved": 1,
+        "arithmetic_unavailable": 1
+      },
+      "citation_count": 0,
+      "localized": 0,
+      "localized_correct": 0,
+      "seconds": 0.832
+    }
+  ]
+}

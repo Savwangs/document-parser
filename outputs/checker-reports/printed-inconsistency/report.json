@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0",
+  "checker_version": "1.0",
+  "configuration": {
+    "tolerance_points": 2,
+    "minimum_coverage": 0.9,
+    "maximum_area_ratio": 4,
+    "rounding": "ROUND_HALF_UP",
+    "ocr": "Tesseract English"
+  },
+  "input_status": "valid",
+  "status": "fail",
+  "document_id": "printed-inconsistency",
+  "document_type": "contract",
+  "source_sha256": "10b1cf9f04c1ac24901864625aad0fecb4d7739eb3c7facffd790cb8cd60c258",
+  "input_findings": [],
+  "citations": [
+    {
+      "subject": "contract_value",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "contract_value",
+      "table": null,
+      "row": null,
+      "claimed": "400.00",
+      "observed": "400.00",
+      "page": 1,
+      "bbox": [
+        0.3137254901960784,
+        0.2182070707070707,
+        0.36369281045751634,
+        0.22988636363636364
+      ],
+      "observed_bbox": [
+        0.313725,
+        0.21726,
+        0.363693,
+        0.229886
+      ],
+      "crop": "crop-1.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-001.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-001",
+      "claimed": "100.00",
+      "observed": "100.00",
+      "page": 1,
+      "bbox": [
+        0.8169934640522876,
+        0.30027777777777775,
+        0.8669607843137256,
+        0.3119570707070707
+      ],
+      "observed_bbox": [
+        0.816993,
+        0.299331,
+        0.866961,
+        0.311957
+      ],
+      "crop": "crop-4.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-002.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-002",
+      "claimed": "200.00",
+      "observed": "200.00",
+      "page": 1,
+      "bbox": [
+        0.8169934640522876,
+        0.33184343434343433,
+        0.8669607843137256,
+        0.34352272727272726
+      ],
+      "observed_bbox": [
+        0.816993,
+        0.330896,
+        0.866961,
+        0.343523
+      ],
+      "crop": "crop-7.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    }
+  ],
+  "completeness": [
+    {
+      "subject": "table",
+      "status": "pass",
+      "code": "row_count_match",
+      "detail": "Located 2 supported source rows and 2 submitted rows."
+    }
+  ],
+  "arithmetic": [
+    {
+      "subject": "contract value",
+      "status": "fail",
+      "code": "source_inconsistency",
+      "detail": "Verified source values do not reconcile.",
+      "expression": "sum of scheduled payments",
+      "operands": {
+        "row 1": "100.00",
+        "row 2": "200.00"
+      },
+      "expected": "300.00",
+      "reported": "400.00",
+      "difference": "100.00"
+    }
+  ],
+  "pages": {
+    "1": "page-1.png"
+  },
+  "elapsed_seconds": 0.799
+}

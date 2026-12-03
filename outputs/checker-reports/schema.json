@@ -1,0 +1,396 @@
+{
+  "$defs": {
+    "Citation": {
+      "properties": {
+        "subject": {
+          "title": "Subject",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "pass",
+            "fail",
+            "needs_review"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "code": {
+          "title": "Code",
+          "type": "string"
+        },
+        "detail": {
+          "title": "Detail",
+          "type": "string"
+        },
+        "field": {
+          "title": "Field",
+          "type": "string"
+        },
+        "table": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Table"
+        },
+        "row": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Row"
+        },
+        "claimed": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Claimed"
+        },
+        "observed": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Observed"
+        },
+        "page": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Page"
+        },
+        "bbox": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "number"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Bbox"
+        },
+        "observed_bbox": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "number"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Observed Bbox"
+        },
+        "crop": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Crop"
+        },
+        "evidence_status": {
+          "default": "needs_review",
+          "enum": [
+            "pass",
+            "fail",
+            "needs_review"
+          ],
+          "title": "Evidence Status",
+          "type": "string"
+        },
+        "context_status": {
+          "default": "needs_review",
+          "enum": [
+            "pass",
+            "fail",
+            "needs_review"
+          ],
+          "title": "Context Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "subject",
+        "status",
+        "code",
+        "detail",
+        "field"
+      ],
+      "title": "Citation",
+      "type": "object"
+    },
+    "Equation": {
+      "properties": {
+        "subject": {
+          "title": "Subject",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "pass",
+            "fail",
+            "needs_review"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "code": {
+          "title": "Code",
+          "type": "string"
+        },
+        "detail": {
+          "title": "Detail",
+          "type": "string"
+        },
+        "expression": {
+          "title": "Expression",
+          "type": "string"
+        },
+        "operands": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Operands",
+          "type": "object"
+        },
+        "expected": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Expected"
+        },
+        "reported": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reported"
+        },
+        "difference": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Difference"
+        }
+      },
+      "required": [
+        "subject",
+        "status",
+        "code",
+        "detail",
+        "expression"
+      ],
+      "title": "Equation",
+      "type": "object"
+    },
+    "Finding": {
+      "properties": {
+        "subject": {
+          "title": "Subject",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "pass",
+            "fail",
+            "needs_review"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "code": {
+          "title": "Code",
+          "type": "string"
+        },
+        "detail": {
+          "title": "Detail",
+          "type": "string"
+        }
+      },
+      "required": [
+        "subject",
+        "status",
+        "code",
+        "detail"
+      ],
+      "title": "Finding",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "checker_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Checker Version",
+      "type": "string"
+    },
+    "configuration": {
+      "additionalProperties": true,
+      "title": "Configuration",
+      "type": "object"
+    },
+    "input_status": {
+      "default": "valid",
+      "enum": [
+        "valid",
+        "invalid",
+        "error"
+      ],
+      "title": "Input Status",
+      "type": "string"
+    },
+    "status": {
+      "default": "needs_review",
+      "enum": [
+        "pass",
+        "fail",
+        "needs_review",
+        "error"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "document_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Document Id"
+    },
+    "document_type": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Document Type"
+    },
+    "source_sha256": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Source Sha256"
+    },
+    "input_findings": {
+      "items": {
+        "$ref": "#/$defs/Finding"
+      },
+      "title": "Input Findings",
+      "type": "array"
+    },
+    "citations": {
+      "items": {
+        "$ref": "#/$defs/Citation"
+      },
+      "title": "Citations",
+      "type": "array"
+    },
+    "completeness": {
+      "items": {
+        "$ref": "#/$defs/Finding"
+      },
+      "title": "Completeness",
+      "type": "array"
+    },
+    "arithmetic": {
+      "items": {
+        "$ref": "#/$defs/Equation"
+      },
+      "title": "Arithmetic",
+      "type": "array"
+    },
+    "pages": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Pages",
+      "type": "object"
+    },
+    "elapsed_seconds": {
+      "default": 0,
+      "title": "Elapsed Seconds",
+      "type": "number"
+    }
+  },
+  "title": "CheckReport",
+  "type": "object"
+}

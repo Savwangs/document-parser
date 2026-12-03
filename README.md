@@ -1,6 +1,6 @@
 # Document Parser
 
-Local PDF-to-JSON extraction and a reproducible 60-document synthetic benchmark. No API keys or cloud inference. The independent verification checker and localhost UI are the next phase.
+Local PDF-to-JSON extraction and a reproducible 60-document synthetic benchmark. No API keys or cloud inference. The citation checker and localhost demo verify extracted numbers against the source PDF.
 
 ## Setup
 
@@ -50,3 +50,36 @@ Never treat this parser as the future checker: confidence, numerical correctness
 ## Reference and visual QA reproduction
 
 `python scripts/build_provenance.py` writes source attribution per template family. After generation, `python scripts/render_review.py` uses Poppler to render every clean original and produces review contact sheets under `work/`. Scan images are derived from these originals with exact 180-degree ground-truth transformations where applicable.
+
+## Citation checker
+
+The checker uses the original PDF and a version 1.0 parser result. It checks each submitted amount and quantity against the cited location, associates the evidence with a label or table row, and reconciles the document with decimal arithmetic. The checker rebuilds observations from PDF characters and rendered pixels. Parser page text, raw text, OCR confidence, and benchmark answers cannot establish verification.
+
+```sh
+docparse check outputs/dataset/invoice-001.pdf outputs/parser-results/invoice-001.json --output work/check
+docparse serve --host 127.0.0.1 --port 8000
+docparse check-benchmark --output outputs/checker-reports
+```
+
+Open [the local demo](http://127.0.0.1:8000). Select a sample and a planted error, or upload a PDF with its matching JSON. For a quick demonstration, choose `invoice-001` and **Change amounts while preserving arithmetic**. Both modified amounts fail their citations even though the submitted equations reconcile.
+
+`check` writes JSON, standalone HTML, page images, and evidence crops. Exit codes are 0 (pass), 1 (fail), 2 (needs review), and 3 (processing error). A hash mismatch stops the run. A bad individual citation is reported and the checker continues with the other fields. The report schema and benchmark are in `outputs/checker-reports/`.
+
+### Reports and HTTP API
+
+- **Verified** means the printed number, currency when applicable, and source label or row support the claim. For supported documents, the checker also requires completeness and passing equations for the overall pass.
+- **Failure** indicates a definite discrepancy. An equation is marked as a source inconsistency only when its operands and the source rows are verified. An equation may reconcile even when its inputs fail their citations.
+- **Needs review** preserves uncertainty about layout, currency, number formatting, OCR, missing values, or unsupported evidence. Results for degraded scans are especially likely to require review.
+
+`GET /api/documents` lists samples. `GET /api/documents/{id}/scenarios` lists applicable mutations. Submit multipart form data to `POST /api/jobs` with `document_id` and `scenario`, or `pdf` and `claims` for uploads. Poll `GET /api/jobs/{id}` for status, then fetch `/api/jobs/{id}/report.json` or `report.html`. Check artifacts and uploaded documents are stored locally under `work/checker-runs/`; job status is held in memory until the server restarts.
+
+The supported profile is the existing English invoice, statement, and services-contract layouts. The checker requires at least 90% containment after a two-point allowance and flags boxes larger than four times the observed number. Whole-page OCR corroborates native PDF text. Scans also use two Tesseract segmentation modes on enlarged citation crops; the same OCR engine can repeat a mistake. Rotated crop coordinates are supported, while reading upside-down or sideways layouts may require review. The checker uses the displayed decimal convention, supported currencies and round-half-up at the currency precision. It cannot certify arbitrary layouts, reconstruct split numbers, or infer missing tax or discount operands.
+
+Run the automated and browser checks with the demo running for the browser command:
+
+```sh
+pip install -e '.[test]'
+pytest -q
+python -m playwright install chromium
+python scripts/checker_browser_smoke.py
+```

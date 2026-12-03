@@ -1,0 +1,3641 @@
+{
+  "schema_version": "1.0",
+  "checker_version": "1.0",
+  "configuration": {
+    "tolerance_points": 2,
+    "minimum_coverage": 0.9,
+    "maximum_area_ratio": 4,
+    "rounding": "ROUND_HALF_UP",
+    "ocr": "Tesseract English"
+  },
+  "input_status": "valid",
+  "status": "fail",
+  "document_id": "invoice-001",
+  "document_type": "invoice",
+  "source_sha256": "487b562d48111041acb7aa85f8448e1e1748d52948232d2490c86af69ec9cbb8",
+  "input_findings": [],
+  "citations": [
+    {
+      "subject": "row-001.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-001",
+      "claimed": "1",
+      "observed": "1",
+      "page": 1,
+      "bbox": [
+        0.45751633986928103,
+        0.4139141414141414,
+        0.4666013071895425,
+        0.42559343434343433
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.412967,
+        0.466601,
+        0.425593
+      ],
+      "crop": "crop-13.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-001.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-001",
+      "claimed": "100.00",
+      "observed": "100.00",
+      "page": 1,
+      "bbox": [
+        0.5310457516339869,
+        0.4139141414141414,
+        0.5810130718954248,
+        0.42559343434343433
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.412967,
+        0.581013,
+        0.425593
+      ],
+      "crop": "crop-14.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-001.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-001",
+      "claimed": "5.00",
+      "observed": "5.00",
+      "page": 1,
+      "bbox": [
+        0.6781045751633987,
+        0.4139141414141414,
+        0.7099019607843137,
+        0.42559343434343433
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.412967,
+        0.709902,
+        0.425593
+      ],
+      "crop": "crop-15.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-001.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-001",
+      "claimed": "95.00",
+      "observed": "95.00",
+      "page": 1,
+      "bbox": [
+        0.8251633986928104,
+        0.4139141414141414,
+        0.8660457516339869,
+        0.42559343434343433
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.412967,
+        0.866046,
+        0.425593
+      ],
+      "crop": "crop-16.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-002.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-002",
+      "claimed": "2",
+      "observed": "2",
+      "page": 1,
+      "bbox": [
+        0.45751633986928103,
+        0.4416919191919192,
+        0.4666013071895425,
+        0.4533712121212121
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.440745,
+        0.466601,
+        0.453371
+      ],
+      "crop": "crop-18.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-002.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-002",
+      "claimed": "125.00",
+      "observed": "125.00",
+      "page": 1,
+      "bbox": [
+        0.5310457516339869,
+        0.4416919191919192,
+        0.5810130718954248,
+        0.4533712121212121
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.440745,
+        0.581013,
+        0.453371
+      ],
+      "crop": "crop-19.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-002.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-002",
+      "claimed": "0.00",
+      "observed": "0.00",
+      "page": 1,
+      "bbox": [
+        0.6781045751633987,
+        0.4416919191919192,
+        0.7099019607843137,
+        0.4533712121212121
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.440745,
+        0.709902,
+        0.453371
+      ],
+      "crop": "crop-20.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-002.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-002",
+      "claimed": "250.00",
+      "observed": "250.00",
+      "page": 1,
+      "bbox": [
+        0.8251633986928104,
+        0.4416919191919192,
+        0.8751307189542484,
+        0.4533712121212121
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.440745,
+        0.875131,
+        0.453371
+      ],
+      "crop": "crop-21.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-003.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-003",
+      "claimed": "3",
+      "observed": "3",
+      "page": 1,
+      "bbox": [
+        0.45751633986928103,
+        0.469469696969697,
+        0.4666013071895425,
+        0.4811489898989899
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.468523,
+        0.466601,
+        0.481149
+      ],
+      "crop": "crop-23.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-003.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-003",
+      "claimed": "150.00",
+      "observed": "150.00",
+      "page": 1,
+      "bbox": [
+        0.5310457516339869,
+        0.469469696969697,
+        0.5810130718954248,
+        0.4811489898989899
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.468523,
+        0.581013,
+        0.481149
+      ],
+      "crop": "crop-24.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-003.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-003",
+      "claimed": "0.00",
+      "observed": "0.00",
+      "page": 1,
+      "bbox": [
+        0.6781045751633987,
+        0.469469696969697,
+        0.7099019607843137,
+        0.4811489898989899
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.468523,
+        0.709902,
+        0.481149
+      ],
+      "crop": "crop-25.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-003.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-003",
+      "claimed": "450.00",
+      "observed": "450.00",
+      "page": 1,
+      "bbox": [
+        0.8251633986928104,
+        0.469469696969697,
+        0.8751307189542484,
+        0.4811489898989899
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.468523,
+        0.875131,
+        0.481149
+      ],
+      "crop": "crop-26.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-004.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-004",
+      "claimed": "1",
+      "observed": "1",
+      "page": 1,
+      "bbox": [
+        0.45751633986928103,
+        0.4972474747474747,
+        0.4666013071895425,
+        0.5089267676767677
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.496301,
+        0.466601,
+        0.508927
+      ],
+      "crop": "crop-28.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-004.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-004",
+      "claimed": "175.00",
+      "observed": "175.00",
+      "page": 1,
+      "bbox": [
+        0.5310457516339869,
+        0.4972474747474747,
+        0.5810130718954248,
+        0.5089267676767677
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.496301,
+        0.581013,
+        0.508927
+      ],
+      "crop": "crop-29.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-004.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-004",
+      "claimed": "5.00",
+      "observed": "5.00",
+      "page": 1,
+      "bbox": [
+        0.6781045751633987,
+        0.4972474747474747,
+        0.7099019607843137,
+        0.5089267676767677
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.496301,
+        0.709902,
+        0.508927
+      ],
+      "crop": "crop-30.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-004.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-004",
+      "claimed": "170.00",
+      "observed": "170.00",
+      "page": 1,
+      "bbox": [
+        0.8251633986928104,
+        0.4972474747474747,
+        0.8751307189542484,
+        0.5089267676767677
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.496301,
+        0.875131,
+        0.508927
+      ],
+      "crop": "crop-31.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-005.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-005",
+      "claimed": "2",
+      "observed": "2",
+      "page": 1,
+      "bbox": [
+        0.45751633986928103,
+        0.5250252525252526,
+        0.4666013071895425,
+        0.5367045454545455
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.524078,
+        0.466601,
+        0.536705
+      ],
+      "crop": "crop-33.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-005.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-005",
+      "claimed": "100.00",
+      "observed": "100.00",
+      "page": 1,
+      "bbox": [
+        0.5310457516339869,
+        0.5250252525252526,
+        0.5810130718954248,
+        0.5367045454545455
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.524078,
+        0.581013,
+        0.536705
+      ],
+      "crop": "crop-34.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-005.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-005",
+      "claimed": "0.00",
+      "observed": "0.00",
+      "page": 1,
+      "bbox": [
+        0.6781045751633987,
+        0.5250252525252526,
+        0.7099019607843137,
+        0.5367045454545455
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.524078,
+        0.709902,
+        0.536705
+      ],
+      "crop": "crop-35.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-005.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-005",
+      "claimed": "200.00",
+      "observed": "200.00",
+      "page": 1,
+      "bbox": [
+        0.8251633986928104,
+        0.5250252525252526,
+        0.8751307189542484,
+        0.5367045454545455
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.524078,
+        0.875131,
+        0.536705
+      ],
+      "crop": "crop-36.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-006.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-006",
+      "claimed": "3",
+      "observed": "3",
+      "page": 1,
+      "bbox": [
+        0.45751633986928103,
+        0.5528030303030302,
+        0.4666013071895425,
+        0.5644823232323232
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.551856,
+        0.466601,
+        0.564482
+      ],
+      "crop": "crop-38.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-006.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-006",
+      "claimed": "125.00",
+      "observed": "125.00",
+      "page": 1,
+      "bbox": [
+        0.5310457516339869,
+        0.5528030303030302,
+        0.5810130718954248,
+        0.5644823232323232
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.551856,
+        0.581013,
+        0.564482
+      ],
+      "crop": "crop-39.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-006.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-006",
+      "claimed": "0.00",
+      "observed": "0.00",
+      "page": 1,
+      "bbox": [
+        0.6781045751633987,
+        0.5528030303030302,
+        0.7099019607843137,
+        0.5644823232323232
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.551856,
+        0.709902,
+        0.564482
+      ],
+      "crop": "crop-40.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-006.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-006",
+      "claimed": "375.00",
+      "observed": "375.00",
+      "page": 1,
+      "bbox": [
+        0.8251633986928104,
+        0.5528030303030302,
+        0.8751307189542484,
+        0.5644823232323232
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.551856,
+        0.875131,
+        0.564482
+      ],
+      "crop": "crop-41.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-007.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-007",
+      "claimed": "1",
+      "observed": "1",
+      "page": 1,
+      "bbox": [
+        0.45751633986928103,
+        0.580580808080808,
+        0.4666013071895425,
+        0.592260101010101
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.579634,
+        0.466601,
+        0.59226
+      ],
+      "crop": "crop-43.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-007.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-007",
+      "claimed": "150.00",
+      "observed": "150.00",
+      "page": 1,
+      "bbox": [
+        0.5310457516339869,
+        0.580580808080808,
+        0.5810130718954248,
+        0.592260101010101
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.579634,
+        0.581013,
+        0.59226
+      ],
+      "crop": "crop-44.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-007.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-007",
+      "claimed": "5.00",
+      "observed": "5.00",
+      "page": 1,
+      "bbox": [
+        0.6781045751633987,
+        0.580580808080808,
+        0.7099019607843137,
+        0.592260101010101
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.579634,
+        0.709902,
+        0.59226
+      ],
+      "crop": "crop-45.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-007.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-007",
+      "claimed": "145.00",
+      "observed": "145.00",
+      "page": 1,
+      "bbox": [
+        0.8251633986928104,
+        0.580580808080808,
+        0.8751307189542484,
+        0.592260101010101
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.579634,
+        0.875131,
+        0.59226
+      ],
+      "crop": "crop-46.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-008.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-008",
+      "claimed": "2",
+      "observed": "2",
+      "page": 1,
+      "bbox": [
+        0.45751633986928103,
+        0.6083585858585858,
+        0.4666013071895425,
+        0.6200378787878787
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.607412,
+        0.466601,
+        0.620038
+      ],
+      "crop": "crop-48.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-008.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-008",
+      "claimed": "175.00",
+      "observed": "175.00",
+      "page": 1,
+      "bbox": [
+        0.5310457516339869,
+        0.6083585858585858,
+        0.5810130718954248,
+        0.6200378787878787
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.607412,
+        0.581013,
+        0.620038
+      ],
+      "crop": "crop-49.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-008.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-008",
+      "claimed": "0.00",
+      "observed": "0.00",
+      "page": 1,
+      "bbox": [
+        0.6781045751633987,
+        0.6083585858585858,
+        0.7099019607843137,
+        0.6200378787878787
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.607412,
+        0.709902,
+        0.620038
+      ],
+      "crop": "crop-50.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-008.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-008",
+      "claimed": "350.00",
+      "observed": "350.00",
+      "page": 1,
+      "bbox": [
+        0.8251633986928104,
+        0.6083585858585858,
+        0.8751307189542484,
+        0.6200378787878787
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.607412,
+        0.875131,
+        0.620038
+      ],
+      "crop": "crop-51.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-009.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-009",
+      "claimed": "3",
+      "observed": "3",
+      "page": 1,
+      "bbox": [
+        0.45751633986928103,
+        0.6361363636363636,
+        0.4666013071895425,
+        0.6478156565656567
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.635189,
+        0.466601,
+        0.647816
+      ],
+      "crop": "crop-53.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-009.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-009",
+      "claimed": "100.00",
+      "observed": "100.00",
+      "page": 1,
+      "bbox": [
+        0.5310457516339869,
+        0.6361363636363636,
+        0.5810130718954248,
+        0.6478156565656567
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.635189,
+        0.581013,
+        0.647816
+      ],
+      "crop": "crop-54.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-009.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-009",
+      "claimed": "0.00",
+      "observed": "0.00",
+      "page": 1,
+      "bbox": [
+        0.6781045751633987,
+        0.6361363636363636,
+        0.7099019607843137,
+        0.6478156565656567
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.635189,
+        0.709902,
+        0.647816
+      ],
+      "crop": "crop-55.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-009.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-009",
+      "claimed": "300.00",
+      "observed": "300.00",
+      "page": 1,
+      "bbox": [
+        0.8251633986928104,
+        0.6361363636363636,
+        0.8751307189542484,
+        0.6478156565656567
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.635189,
+        0.875131,
+        0.647816
+      ],
+      "crop": "crop-56.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-010.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-010",
+      "claimed": "1",
+      "observed": "1",
+      "page": 1,
+      "bbox": [
+        0.45751633986928103,
+        0.6639141414141415,
+        0.4666013071895425,
+        0.6755934343434344
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.662967,
+        0.466601,
+        0.675593
+      ],
+      "crop": "crop-58.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-010.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-010",
+      "claimed": "125.00",
+      "observed": "125.00",
+      "page": 1,
+      "bbox": [
+        0.5310457516339869,
+        0.6639141414141415,
+        0.5810130718954248,
+        0.6755934343434344
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.662967,
+        0.581013,
+        0.675593
+      ],
+      "crop": "crop-59.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-010.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-010",
+      "claimed": "5.00",
+      "observed": "5.00",
+      "page": 1,
+      "bbox": [
+        0.6781045751633987,
+        0.6639141414141415,
+        0.7099019607843137,
+        0.6755934343434344
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.662967,
+        0.709902,
+        0.675593
+      ],
+      "crop": "crop-60.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-010.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-010",
+      "claimed": "120.00",
+      "observed": "120.00",
+      "page": 1,
+      "bbox": [
+        0.8251633986928104,
+        0.6639141414141415,
+        0.8751307189542484,
+        0.6755934343434344
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.662967,
+        0.875131,
+        0.675593
+      ],
+      "crop": "crop-61.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-011.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-011",
+      "claimed": "2",
+      "observed": "2",
+      "page": 1,
+      "bbox": [
+        0.45751633986928103,
+        0.6916919191919193,
+        0.4666013071895425,
+        0.7033712121212122
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.690745,
+        0.466601,
+        0.703371
+      ],
+      "crop": "crop-63.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-011.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-011",
+      "claimed": "150.00",
+      "observed": "150.00",
+      "page": 1,
+      "bbox": [
+        0.5310457516339869,
+        0.6916919191919193,
+        0.5810130718954248,
+        0.7033712121212122
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.690745,
+        0.581013,
+        0.703371
+      ],
+      "crop": "crop-64.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-011.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-011",
+      "claimed": "0.00",
+      "observed": "0.00",
+      "page": 1,
+      "bbox": [
+        0.6781045751633987,
+        0.6916919191919193,
+        0.7099019607843137,
+        0.7033712121212122
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.690745,
+        0.709902,
+        0.703371
+      ],
+      "crop": "crop-65.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-011.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-011",
+      "claimed": "300.00",
+      "observed": "300.00",
+      "page": 1,
+      "bbox": [
+        0.8251633986928104,
+        0.6916919191919193,
+        0.8751307189542484,
+        0.7033712121212122
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.690745,
+        0.875131,
+        0.703371
+      ],
+      "crop": "crop-66.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-012.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-012",
+      "claimed": "3",
+      "observed": "3",
+      "page": 1,
+      "bbox": [
+        0.45751633986928103,
+        0.719469696969697,
+        0.4666013071895425,
+        0.7311489898989899
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.718523,
+        0.466601,
+        0.731149
+      ],
+      "crop": "crop-68.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-012.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-012",
+      "claimed": "175.00",
+      "observed": "175.00",
+      "page": 1,
+      "bbox": [
+        0.5310457516339869,
+        0.719469696969697,
+        0.5810130718954248,
+        0.7311489898989899
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.718523,
+        0.581013,
+        0.731149
+      ],
+      "crop": "crop-69.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-012.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-012",
+      "claimed": "0.00",
+      "observed": "0.00",
+      "page": 1,
+      "bbox": [
+        0.6781045751633987,
+        0.719469696969697,
+        0.7099019607843137,
+        0.7311489898989899
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.718523,
+        0.709902,
+        0.731149
+      ],
+      "crop": "crop-70.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-012.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-012",
+      "claimed": "525.00",
+      "observed": "525.00",
+      "page": 1,
+      "bbox": [
+        0.8251633986928104,
+        0.719469696969697,
+        0.8751307189542484,
+        0.7311489898989899
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.718523,
+        0.875131,
+        0.731149
+      ],
+      "crop": "crop-71.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-013.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-013",
+      "claimed": "1",
+      "observed": "1",
+      "page": 1,
+      "bbox": [
+        0.45751633986928103,
+        0.7472474747474748,
+        0.4666013071895425,
+        0.7589267676767677
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.746301,
+        0.466601,
+        0.758927
+      ],
+      "crop": "crop-73.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-013.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-013",
+      "claimed": "100.00",
+      "observed": "100.00",
+      "page": 1,
+      "bbox": [
+        0.5310457516339869,
+        0.7472474747474748,
+        0.5810130718954248,
+        0.7589267676767677
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.746301,
+        0.581013,
+        0.758927
+      ],
+      "crop": "crop-74.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-013.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-013",
+      "claimed": "5.00",
+      "observed": "5.00",
+      "page": 1,
+      "bbox": [
+        0.6781045751633987,
+        0.7472474747474748,
+        0.7099019607843137,
+        0.7589267676767677
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.746301,
+        0.709902,
+        0.758927
+      ],
+      "crop": "crop-75.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-013.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-013",
+      "claimed": "95.00",
+      "observed": "95.00",
+      "page": 1,
+      "bbox": [
+        0.8251633986928104,
+        0.7472474747474748,
+        0.8660457516339869,
+        0.7589267676767677
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.746301,
+        0.866046,
+        0.758927
+      ],
+      "crop": "crop-76.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-014.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-014",
+      "claimed": "2",
+      "observed": "2",
+      "page": 1,
+      "bbox": [
+        0.45751633986928103,
+        0.7750252525252526,
+        0.4666013071895425,
+        0.7867045454545455
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.774078,
+        0.466601,
+        0.786705
+      ],
+      "crop": "crop-78.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-014.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-014",
+      "claimed": "125.00",
+      "observed": "125.00",
+      "page": 1,
+      "bbox": [
+        0.5310457516339869,
+        0.7750252525252526,
+        0.5810130718954248,
+        0.7867045454545455
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.774078,
+        0.581013,
+        0.786705
+      ],
+      "crop": "crop-79.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-014.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-014",
+      "claimed": "0.00",
+      "observed": "0.00",
+      "page": 1,
+      "bbox": [
+        0.6781045751633987,
+        0.7750252525252526,
+        0.7099019607843137,
+        0.7867045454545455
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.774078,
+        0.709902,
+        0.786705
+      ],
+      "crop": "crop-80.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-014.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-014",
+      "claimed": "250.00",
+      "observed": "250.00",
+      "page": 1,
+      "bbox": [
+        0.8251633986928104,
+        0.7750252525252526,
+        0.8751307189542484,
+        0.7867045454545455
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.774078,
+        0.875131,
+        0.786705
+      ],
+      "crop": "crop-81.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-015.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-015",
+      "claimed": "3",
+      "observed": "3",
+      "page": 1,
+      "bbox": [
+        0.45751633986928103,
+        0.8028030303030304,
+        0.4666013071895425,
+        0.8144823232323233
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.801856,
+        0.466601,
+        0.814482
+      ],
+      "crop": "crop-83.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-015.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-015",
+      "claimed": "150.00",
+      "observed": "150.00",
+      "page": 1,
+      "bbox": [
+        0.5310457516339869,
+        0.8028030303030304,
+        0.5810130718954248,
+        0.8144823232323233
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.801856,
+        0.581013,
+        0.814482
+      ],
+      "crop": "crop-84.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-015.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-015",
+      "claimed": "0.00",
+      "observed": "0.00",
+      "page": 1,
+      "bbox": [
+        0.6781045751633987,
+        0.8028030303030304,
+        0.7099019607843137,
+        0.8144823232323233
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.801856,
+        0.709902,
+        0.814482
+      ],
+      "crop": "crop-85.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-015.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-015",
+      "claimed": "450.00",
+      "observed": "450.00",
+      "page": 1,
+      "bbox": [
+        0.8251633986928104,
+        0.8028030303030304,
+        0.8751307189542484,
+        0.8144823232323233
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.801856,
+        0.875131,
+        0.814482
+      ],
+      "crop": "crop-86.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "subtotal",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "subtotal",
+      "table": null,
+      "row": null,
+      "claimed": "7525.00",
+      "observed": "7525.00",
+      "page": 2,
+      "bbox": [
+        0.3137254901960784,
+        0.5730050505050505,
+        0.37732026143790853,
+        0.5846843434343434
+      ],
+      "observed_bbox": [
+        0.313725,
+        0.572058,
+        0.37732,
+        0.584684
+      ],
+      "crop": "crop-8.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "discount",
+      "status": "fail",
+      "code": "value_mismatch",
+      "detail": "The printed number differs from the submitted value.",
+      "field": "discount",
+      "table": null,
+      "row": null,
+      "claimed": "21.00",
+      "observed": "20.00",
+      "page": 2,
+      "bbox": [
+        0.3137254901960784,
+        0.6020454545454546,
+        0.3546078431372549,
+        0.6137247474747475
+      ],
+      "observed_bbox": [
+        0.313725,
+        0.601098,
+        0.354608,
+        0.613725
+      ],
+      "crop": "crop-9.png",
+      "evidence_status": "fail",
+      "context_status": "pass"
+    },
+    {
+      "subject": "tax",
+      "status": "fail",
+      "code": "value_mismatch",
+      "detail": "The printed number differs from the submitted value.",
+      "field": "tax",
+      "table": null,
+      "row": null,
+      "claimed": "1.00",
+      "observed": "0.00",
+      "page": 2,
+      "bbox": [
+        0.3137254901960784,
+        0.6310858585858585,
+        0.3455228758169935,
+        0.6427651515151515
+      ],
+      "observed_bbox": [
+        0.313725,
+        0.630139,
+        0.345523,
+        0.642765
+      ],
+      "crop": "crop-10.png",
+      "evidence_status": "fail",
+      "context_status": "pass"
+    },
+    {
+      "subject": "invoice_total",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "invoice_total",
+      "table": null,
+      "row": null,
+      "claimed": "7505.00",
+      "observed": "7505.00",
+      "page": 2,
+      "bbox": [
+        0.3137254901960784,
+        0.6601262626262627,
+        0.37732026143790853,
+        0.6718055555555557
+      ],
+      "observed_bbox": [
+        0.313725,
+        0.659179,
+        0.37732,
+        0.671806
+      ],
+      "crop": "crop-11.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-016.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-016",
+      "claimed": "1",
+      "observed": "1",
+      "page": 2,
+      "bbox": [
+        0.45751633986928103,
+        0.18664141414141414,
+        0.4666013071895425,
+        0.19832070707070706
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.185694,
+        0.466601,
+        0.198321
+      ],
+      "crop": "crop-88.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-016.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-016",
+      "claimed": "175.00",
+      "observed": "175.00",
+      "page": 2,
+      "bbox": [
+        0.5310457516339869,
+        0.18664141414141414,
+        0.5810130718954248,
+        0.19832070707070706
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.185694,
+        0.581013,
+        0.198321
+      ],
+      "crop": "crop-89.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-016.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-016",
+      "claimed": "5.00",
+      "observed": "5.00",
+      "page": 2,
+      "bbox": [
+        0.6781045751633987,
+        0.18664141414141414,
+        0.7099019607843137,
+        0.19832070707070706
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.185694,
+        0.709902,
+        0.198321
+      ],
+      "crop": "crop-90.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-016.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-016",
+      "claimed": "170.00",
+      "observed": "170.00",
+      "page": 2,
+      "bbox": [
+        0.8251633986928104,
+        0.18664141414141414,
+        0.8751307189542484,
+        0.19832070707070706
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.185694,
+        0.875131,
+        0.198321
+      ],
+      "crop": "crop-91.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-017.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-017",
+      "claimed": "2",
+      "observed": "2",
+      "page": 2,
+      "bbox": [
+        0.45751633986928103,
+        0.2144191919191919,
+        0.4666013071895425,
+        0.22609848484848483
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.213472,
+        0.466601,
+        0.226098
+      ],
+      "crop": "crop-93.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-017.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-017",
+      "claimed": "100.00",
+      "observed": "100.00",
+      "page": 2,
+      "bbox": [
+        0.5310457516339869,
+        0.2144191919191919,
+        0.5810130718954248,
+        0.22609848484848483
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.213472,
+        0.581013,
+        0.226098
+      ],
+      "crop": "crop-94.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-017.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-017",
+      "claimed": "0.00",
+      "observed": "0.00",
+      "page": 2,
+      "bbox": [
+        0.6781045751633987,
+        0.2144191919191919,
+        0.7099019607843137,
+        0.22609848484848483
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.213472,
+        0.709902,
+        0.226098
+      ],
+      "crop": "crop-95.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-017.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-017",
+      "claimed": "200.00",
+      "observed": "200.00",
+      "page": 2,
+      "bbox": [
+        0.8251633986928104,
+        0.2144191919191919,
+        0.8751307189542484,
+        0.22609848484848483
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.213472,
+        0.875131,
+        0.226098
+      ],
+      "crop": "crop-96.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-018.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-018",
+      "claimed": "3",
+      "observed": "3",
+      "page": 2,
+      "bbox": [
+        0.45751633986928103,
+        0.2421969696969697,
+        0.4666013071895425,
+        0.2538762626262626
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.24125,
+        0.466601,
+        0.253876
+      ],
+      "crop": "crop-98.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-018.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-018",
+      "claimed": "125.00",
+      "observed": "125.00",
+      "page": 2,
+      "bbox": [
+        0.5310457516339869,
+        0.2421969696969697,
+        0.5810130718954248,
+        0.2538762626262626
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.24125,
+        0.581013,
+        0.253876
+      ],
+      "crop": "crop-99.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-018.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-018",
+      "claimed": "0.00",
+      "observed": "0.00",
+      "page": 2,
+      "bbox": [
+        0.6781045751633987,
+        0.2421969696969697,
+        0.7099019607843137,
+        0.2538762626262626
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.24125,
+        0.709902,
+        0.253876
+      ],
+      "crop": "crop-100.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-018.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-018",
+      "claimed": "375.00",
+      "observed": "375.00",
+      "page": 2,
+      "bbox": [
+        0.8251633986928104,
+        0.2421969696969697,
+        0.8751307189542484,
+        0.2538762626262626
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.24125,
+        0.875131,
+        0.253876
+      ],
+      "crop": "crop-101.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-019.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-019",
+      "claimed": "1",
+      "observed": "1",
+      "page": 2,
+      "bbox": [
+        0.45751633986928103,
+        0.2699747474747475,
+        0.4666013071895425,
+        0.2816540404040404
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.269028,
+        0.466601,
+        0.281654
+      ],
+      "crop": "crop-103.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-019.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-019",
+      "claimed": "150.00",
+      "observed": "150.00",
+      "page": 2,
+      "bbox": [
+        0.5310457516339869,
+        0.2699747474747475,
+        0.5810130718954248,
+        0.2816540404040404
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.269028,
+        0.581013,
+        0.281654
+      ],
+      "crop": "crop-104.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-019.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-019",
+      "claimed": "5.00",
+      "observed": "5.00",
+      "page": 2,
+      "bbox": [
+        0.6781045751633987,
+        0.2699747474747475,
+        0.7099019607843137,
+        0.2816540404040404
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.269028,
+        0.709902,
+        0.281654
+      ],
+      "crop": "crop-105.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-019.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-019",
+      "claimed": "145.00",
+      "observed": "145.00",
+      "page": 2,
+      "bbox": [
+        0.8251633986928104,
+        0.2699747474747475,
+        0.8751307189542484,
+        0.2816540404040404
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.269028,
+        0.875131,
+        0.281654
+      ],
+      "crop": "crop-106.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-020.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-020",
+      "claimed": "2",
+      "observed": "2",
+      "page": 2,
+      "bbox": [
+        0.45751633986928103,
+        0.29775252525252527,
+        0.4666013071895425,
+        0.3094318181818182
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.296806,
+        0.466601,
+        0.309432
+      ],
+      "crop": "crop-108.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-020.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-020",
+      "claimed": "175.00",
+      "observed": "175.00",
+      "page": 2,
+      "bbox": [
+        0.5310457516339869,
+        0.29775252525252527,
+        0.5810130718954248,
+        0.3094318181818182
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.296806,
+        0.581013,
+        0.309432
+      ],
+      "crop": "crop-109.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-020.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-020",
+      "claimed": "0.00",
+      "observed": "0.00",
+      "page": 2,
+      "bbox": [
+        0.6781045751633987,
+        0.29775252525252527,
+        0.7099019607843137,
+        0.3094318181818182
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.296806,
+        0.709902,
+        0.309432
+      ],
+      "crop": "crop-110.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-020.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-020",
+      "claimed": "350.00",
+      "observed": "350.00",
+      "page": 2,
+      "bbox": [
+        0.8251633986928104,
+        0.29775252525252527,
+        0.8751307189542484,
+        0.3094318181818182
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.296806,
+        0.875131,
+        0.309432
+      ],
+      "crop": "crop-111.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-021.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-021",
+      "claimed": "3",
+      "observed": "3",
+      "page": 2,
+      "bbox": [
+        0.45751633986928103,
+        0.325530303030303,
+        0.4666013071895425,
+        0.33720959595959593
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.324583,
+        0.466601,
+        0.33721
+      ],
+      "crop": "crop-113.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-021.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-021",
+      "claimed": "100.00",
+      "observed": "100.00",
+      "page": 2,
+      "bbox": [
+        0.5310457516339869,
+        0.325530303030303,
+        0.5810130718954248,
+        0.33720959595959593
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.324583,
+        0.581013,
+        0.33721
+      ],
+      "crop": "crop-114.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-021.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-021",
+      "claimed": "0.00",
+      "observed": "0.00",
+      "page": 2,
+      "bbox": [
+        0.6781045751633987,
+        0.325530303030303,
+        0.7099019607843137,
+        0.33720959595959593
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.324583,
+        0.709902,
+        0.33721
+      ],
+      "crop": "crop-115.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-021.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-021",
+      "claimed": "300.00",
+      "observed": "300.00",
+      "page": 2,
+      "bbox": [
+        0.8251633986928104,
+        0.325530303030303,
+        0.8751307189542484,
+        0.33720959595959593
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.324583,
+        0.875131,
+        0.33721
+      ],
+      "crop": "crop-116.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-022.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-022",
+      "claimed": "1",
+      "observed": "1",
+      "page": 2,
+      "bbox": [
+        0.45751633986928103,
+        0.3533080808080808,
+        0.4666013071895425,
+        0.3649873737373737
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.352361,
+        0.466601,
+        0.364987
+      ],
+      "crop": "crop-118.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-022.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-022",
+      "claimed": "125.00",
+      "observed": "125.00",
+      "page": 2,
+      "bbox": [
+        0.5310457516339869,
+        0.3533080808080808,
+        0.5810130718954248,
+        0.3649873737373737
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.352361,
+        0.581013,
+        0.364987
+      ],
+      "crop": "crop-119.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-022.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-022",
+      "claimed": "5.00",
+      "observed": "5.00",
+      "page": 2,
+      "bbox": [
+        0.6781045751633987,
+        0.3533080808080808,
+        0.7099019607843137,
+        0.3649873737373737
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.352361,
+        0.709902,
+        0.364987
+      ],
+      "crop": "crop-120.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-022.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-022",
+      "claimed": "120.00",
+      "observed": "120.00",
+      "page": 2,
+      "bbox": [
+        0.8251633986928104,
+        0.3533080808080808,
+        0.8751307189542484,
+        0.3649873737373737
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.352361,
+        0.875131,
+        0.364987
+      ],
+      "crop": "crop-121.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-023.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-023",
+      "claimed": "2",
+      "observed": "2",
+      "page": 2,
+      "bbox": [
+        0.45751633986928103,
+        0.3810858585858586,
+        0.4666013071895425,
+        0.3927651515151515
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.380139,
+        0.466601,
+        0.392765
+      ],
+      "crop": "crop-123.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-023.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-023",
+      "claimed": "150.00",
+      "observed": "150.00",
+      "page": 2,
+      "bbox": [
+        0.5310457516339869,
+        0.3810858585858586,
+        0.5810130718954248,
+        0.3927651515151515
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.380139,
+        0.581013,
+        0.392765
+      ],
+      "crop": "crop-124.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-023.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-023",
+      "claimed": "0.00",
+      "observed": "0.00",
+      "page": 2,
+      "bbox": [
+        0.6781045751633987,
+        0.3810858585858586,
+        0.7099019607843137,
+        0.3927651515151515
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.380139,
+        0.709902,
+        0.392765
+      ],
+      "crop": "crop-125.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-023.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-023",
+      "claimed": "300.00",
+      "observed": "300.00",
+      "page": 2,
+      "bbox": [
+        0.8251633986928104,
+        0.3810858585858586,
+        0.8751307189542484,
+        0.3927651515151515
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.380139,
+        0.875131,
+        0.392765
+      ],
+      "crop": "crop-126.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-024.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-024",
+      "claimed": "3",
+      "observed": "3",
+      "page": 2,
+      "bbox": [
+        0.45751633986928103,
+        0.4088636363636364,
+        0.4666013071895425,
+        0.4205429292929293
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.407917,
+        0.466601,
+        0.420543
+      ],
+      "crop": "crop-128.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-024.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-024",
+      "claimed": "175.00",
+      "observed": "175.00",
+      "page": 2,
+      "bbox": [
+        0.5310457516339869,
+        0.4088636363636364,
+        0.5810130718954248,
+        0.4205429292929293
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.407917,
+        0.581013,
+        0.420543
+      ],
+      "crop": "crop-129.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-024.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-024",
+      "claimed": "0.00",
+      "observed": "0.00",
+      "page": 2,
+      "bbox": [
+        0.6781045751633987,
+        0.4088636363636364,
+        0.7099019607843137,
+        0.4205429292929293
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.407917,
+        0.709902,
+        0.420543
+      ],
+      "crop": "crop-130.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-024.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-024",
+      "claimed": "525.00",
+      "observed": "525.00",
+      "page": 2,
+      "bbox": [
+        0.8251633986928104,
+        0.4088636363636364,
+        0.8751307189542484,
+        0.4205429292929293
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.407917,
+        0.875131,
+        0.420543
+      ],
+      "crop": "crop-131.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-025.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-025",
+      "claimed": "1",
+      "observed": "1",
+      "page": 2,
+      "bbox": [
+        0.45751633986928103,
+        0.4366414141414141,
+        0.4666013071895425,
+        0.44832070707070704
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.435694,
+        0.466601,
+        0.448321
+      ],
+      "crop": "crop-133.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-025.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-025",
+      "claimed": "100.00",
+      "observed": "100.00",
+      "page": 2,
+      "bbox": [
+        0.5310457516339869,
+        0.4366414141414141,
+        0.5810130718954248,
+        0.44832070707070704
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.435694,
+        0.581013,
+        0.448321
+      ],
+      "crop": "crop-134.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-025.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-025",
+      "claimed": "5.00",
+      "observed": "5.00",
+      "page": 2,
+      "bbox": [
+        0.6781045751633987,
+        0.4366414141414141,
+        0.7099019607843137,
+        0.44832070707070704
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.435694,
+        0.709902,
+        0.448321
+      ],
+      "crop": "crop-135.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-025.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-025",
+      "claimed": "95.00",
+      "observed": "95.00",
+      "page": 2,
+      "bbox": [
+        0.8251633986928104,
+        0.4366414141414141,
+        0.8660457516339869,
+        0.44832070707070704
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.435694,
+        0.866046,
+        0.448321
+      ],
+      "crop": "crop-136.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-026.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-026",
+      "claimed": "2",
+      "observed": "2",
+      "page": 2,
+      "bbox": [
+        0.45751633986928103,
+        0.4644191919191919,
+        0.4666013071895425,
+        0.4760984848484848
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.463472,
+        0.466601,
+        0.476098
+      ],
+      "crop": "crop-138.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-026.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-026",
+      "claimed": "125.00",
+      "observed": "125.00",
+      "page": 2,
+      "bbox": [
+        0.5310457516339869,
+        0.4644191919191919,
+        0.5810130718954248,
+        0.4760984848484848
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.463472,
+        0.581013,
+        0.476098
+      ],
+      "crop": "crop-139.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-026.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-026",
+      "claimed": "0.00",
+      "observed": "0.00",
+      "page": 2,
+      "bbox": [
+        0.6781045751633987,
+        0.4644191919191919,
+        0.7099019607843137,
+        0.4760984848484848
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.463472,
+        0.709902,
+        0.476098
+      ],
+      "crop": "crop-140.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-026.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-026",
+      "claimed": "250.00",
+      "observed": "250.00",
+      "page": 2,
+      "bbox": [
+        0.8251633986928104,
+        0.4644191919191919,
+        0.8751307189542484,
+        0.4760984848484848
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.463472,
+        0.875131,
+        0.476098
+      ],
+      "crop": "crop-141.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-027.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-027",
+      "claimed": "3",
+      "observed": "3",
+      "page": 2,
+      "bbox": [
+        0.45751633986928103,
+        0.4921969696969697,
+        0.4666013071895425,
+        0.5038762626262626
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.49125,
+        0.466601,
+        0.503876
+      ],
+      "crop": "crop-143.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-027.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-027",
+      "claimed": "150.00",
+      "observed": "150.00",
+      "page": 2,
+      "bbox": [
+        0.5310457516339869,
+        0.4921969696969697,
+        0.5810130718954248,
+        0.5038762626262626
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.49125,
+        0.581013,
+        0.503876
+      ],
+      "crop": "crop-144.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-027.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-027",
+      "claimed": "0.00",
+      "observed": "0.00",
+      "page": 2,
+      "bbox": [
+        0.6781045751633987,
+        0.4921969696969697,
+        0.7099019607843137,
+        0.5038762626262626
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.49125,
+        0.709902,
+        0.503876
+      ],
+      "crop": "crop-145.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-027.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-027",
+      "claimed": "450.00",
+      "observed": "450.00",
+      "page": 2,
+      "bbox": [
+        0.8251633986928104,
+        0.4921969696969697,
+        0.8751307189542484,
+        0.5038762626262626
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.49125,
+        0.875131,
+        0.503876
+      ],
+      "crop": "crop-146.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-028.quantity",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "quantity",
+      "table": "primary",
+      "row": "row-028",
+      "claimed": "1",
+      "observed": "1",
+      "page": 2,
+      "bbox": [
+        0.45751633986928103,
+        0.5199747474747475,
+        0.4666013071895425,
+        0.5316540404040404
+      ],
+      "observed_bbox": [
+        0.457516,
+        0.519028,
+        0.466601,
+        0.531654
+      ],
+      "crop": "crop-148.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-028.unit_price",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "unit_price",
+      "table": "primary",
+      "row": "row-028",
+      "claimed": "175.00",
+      "observed": "175.00",
+      "page": 2,
+      "bbox": [
+        0.5310457516339869,
+        0.5199747474747475,
+        0.5810130718954248,
+        0.5316540404040404
+      ],
+      "observed_bbox": [
+        0.531046,
+        0.519028,
+        0.581013,
+        0.531654
+      ],
+      "crop": "crop-149.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-028.line_discount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "line_discount",
+      "table": "primary",
+      "row": "row-028",
+      "claimed": "5.00",
+      "observed": "5.00",
+      "page": 2,
+      "bbox": [
+        0.6781045751633987,
+        0.5199747474747475,
+        0.7099019607843137,
+        0.5316540404040404
+      ],
+      "observed_bbox": [
+        0.678105,
+        0.519028,
+        0.709902,
+        0.531654
+      ],
+      "crop": "crop-150.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    },
+    {
+      "subject": "row-028.amount",
+      "status": "pass",
+      "code": "verified",
+      "detail": "Printed number and surrounding context support the citation.",
+      "field": "amount",
+      "table": "primary",
+      "row": "row-028",
+      "claimed": "170.00",
+      "observed": "170.00",
+      "page": 2,
+      "bbox": [
+        0.8251633986928104,
+        0.5199747474747475,
+        0.8751307189542484,
+        0.5316540404040404
+      ],
+      "observed_bbox": [
+        0.825163,
+        0.519028,
+        0.875131,
+        0.531654
+      ],
+      "crop": "crop-151.png",
+      "evidence_status": "pass",
+      "context_status": "pass"
+    }
+  ],
+  "completeness": [
+    {
+      "subject": "table",
+      "status": "pass",
+      "code": "row_count_match",
+      "detail": "Located 28 supported source rows and 28 submitted rows."
+    }
+  ],
+  "arithmetic": [
+    {
+      "subject": "line 1",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "1",
+        "unit_price": "100.00",
+        "line_discount": "5.00"
+      },
+      "expected": "95.00",
+      "reported": "95.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "line 2",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "2",
+        "unit_price": "125.00",
+        "line_discount": "0.00"
+      },
+      "expected": "250.00",
+      "reported": "250.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "line 3",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "3",
+        "unit_price": "150.00",
+        "line_discount": "0.00"
+      },
+      "expected": "450.00",
+      "reported": "450.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "line 4",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "1",
+        "unit_price": "175.00",
+        "line_discount": "5.00"
+      },
+      "expected": "170.00",
+      "reported": "170.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "line 5",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "2",
+        "unit_price": "100.00",
+        "line_discount": "0.00"
+      },
+      "expected": "200.00",
+      "reported": "200.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "line 6",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "3",
+        "unit_price": "125.00",
+        "line_discount": "0.00"
+      },
+      "expected": "375.00",
+      "reported": "375.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "line 7",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "1",
+        "unit_price": "150.00",
+        "line_discount": "5.00"
+      },
+      "expected": "145.00",
+      "reported": "145.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "line 8",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "2",
+        "unit_price": "175.00",
+        "line_discount": "0.00"
+      },
+      "expected": "350.00",
+      "reported": "350.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "line 9",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "3",
+        "unit_price": "100.00",
+        "line_discount": "0.00"
+      },
+      "expected": "300.00",
+      "reported": "300.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "line 10",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "1",
+        "unit_price": "125.00",
+        "line_discount": "5.00"
+      },
+      "expected": "120.00",
+      "reported": "120.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "line 11",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "2",
+        "unit_price": "150.00",
+        "line_discount": "0.00"
+      },
+      "expected": "300.00",
+      "reported": "300.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "line 12",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "3",
+        "unit_price": "175.00",
+        "line_discount": "0.00"
+      },
+      "expected": "525.00",
+      "reported": "525.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "line 13",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "1",
+        "unit_price": "100.00",
+        "line_discount": "5.00"
+      },
+      "expected": "95.00",
+      "reported": "95.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "line 14",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "2",
+        "unit_price": "125.00",
+        "line_discount": "0.00"
+      },
+      "expected": "250.00",
+      "reported": "250.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "line 15",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "3",
+        "unit_price": "150.00",
+        "line_discount": "0.00"
+      },
+      "expected": "450.00",
+      "reported": "450.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "line 16",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "1",
+        "unit_price": "175.00",
+        "line_discount": "5.00"
+      },
+      "expected": "170.00",
+      "reported": "170.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "line 17",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "2",
+        "unit_price": "100.00",
+        "line_discount": "0.00"
+      },
+      "expected": "200.00",
+      "reported": "200.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "line 18",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "3",
+        "unit_price": "125.00",
+        "line_discount": "0.00"
+      },
+      "expected": "375.00",
+      "reported": "375.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "line 19",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "1",
+        "unit_price": "150.00",
+        "line_discount": "5.00"
+      },
+      "expected": "145.00",
+      "reported": "145.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "line 20",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "2",
+        "unit_price": "175.00",
+        "line_discount": "0.00"
+      },
+      "expected": "350.00",
+      "reported": "350.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "line 21",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "3",
+        "unit_price": "100.00",
+        "line_discount": "0.00"
+      },
+      "expected": "300.00",
+      "reported": "300.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "line 22",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "1",
+        "unit_price": "125.00",
+        "line_discount": "5.00"
+      },
+      "expected": "120.00",
+      "reported": "120.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "line 23",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "2",
+        "unit_price": "150.00",
+        "line_discount": "0.00"
+      },
+      "expected": "300.00",
+      "reported": "300.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "line 24",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "3",
+        "unit_price": "175.00",
+        "line_discount": "0.00"
+      },
+      "expected": "525.00",
+      "reported": "525.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "line 25",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "1",
+        "unit_price": "100.00",
+        "line_discount": "5.00"
+      },
+      "expected": "95.00",
+      "reported": "95.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "line 26",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "2",
+        "unit_price": "125.00",
+        "line_discount": "0.00"
+      },
+      "expected": "250.00",
+      "reported": "250.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "line 27",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "3",
+        "unit_price": "150.00",
+        "line_discount": "0.00"
+      },
+      "expected": "450.00",
+      "reported": "450.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "line 28",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "quantity × unit price − line discount",
+      "operands": {
+        "quantity": "1",
+        "unit_price": "175.00",
+        "line_discount": "5.00"
+      },
+      "expected": "170.00",
+      "reported": "170.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "subtotal",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "sum of line amounts",
+      "operands": {
+        "row 1": "95.00",
+        "row 2": "250.00",
+        "row 3": "450.00",
+        "row 4": "170.00",
+        "row 5": "200.00",
+        "row 6": "375.00",
+        "row 7": "145.00",
+        "row 8": "350.00",
+        "row 9": "300.00",
+        "row 10": "120.00",
+        "row 11": "300.00",
+        "row 12": "525.00",
+        "row 13": "95.00",
+        "row 14": "250.00",
+        "row 15": "450.00",
+        "row 16": "170.00",
+        "row 17": "200.00",
+        "row 18": "375.00",
+        "row 19": "145.00",
+        "row 20": "350.00",
+        "row 21": "300.00",
+        "row 22": "120.00",
+        "row 23": "300.00",
+        "row 24": "525.00",
+        "row 25": "95.00",
+        "row 26": "250.00",
+        "row 27": "450.00",
+        "row 28": "170.00"
+      },
+      "expected": "7525.00",
+      "reported": "7525.00",
+      "difference": "0.00"
+    },
+    {
+      "subject": "invoice total",
+      "status": "pass",
+      "code": "arithmetic_match",
+      "detail": "Submitted operands reconcile.",
+      "expression": "subtotal − invoice discount + tax",
+      "operands": {
+        "subtotal": "7525.00",
+        "discount": "21.00",
+        "tax": "1.00"
+      },
+      "expected": "7505.00",
+      "reported": "7505.00",
+      "difference": "0.00"
+    }
+  ],
+  "pages": {
+    "1": "page-1.png",
+    "2": "page-2.png"
+  },
+  "elapsed_seconds": 4.653
+}

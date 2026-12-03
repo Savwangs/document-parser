@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Citation checker</title>
+<link rel="stylesheet" href="/static/style.css">
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<header><div class="brand">Citation checker</div><span>PDF verification</span></header>
+<main>
+<h1>Verify a document</h1>
+<form id="check-form">
+  <div class="controls">
+    <label>Sample document<select id="document" name="document_id"></select></label>
+    <label>Scenario<select id="scenario" name="scenario" disabled></select></label>
+    <button id="run" type="submit" disabled>Run check</button>
+  </div>
+</form>
+<details id="uploads">
+  <summary>Check your own PDF and JSON</summary>
+  <form id="upload-form" class="controls">
+    <label>PDF<input type="file" name="pdf" accept=".pdf,application/pdf" required></label>
+    <label>Parser JSON<input type="file" name="claims" accept=".json,application/json" required></label>
+    <button type="submit">Check upload</button>
+  </form>
+</details>
+<p id="progress" role="status" aria-live="polite"></p>
+<section id="results" hidden>
+  <div class="result-bar">
+    <div><h2 id="result-name"></h2><span id="verdict" class="badge"></span></div>
+    <div class="downloads"><a id="download-json" download="report.json">JSON report</a><a id="download-html" download="report.html">HTML report</a></div>
+  </div>
+  <div class="workspace">
+    <section class="panel viewer">
+      <div class="panel-top"><h3>Document</h3><label>Page <select id="page"></select></label></div>
+      <div class="sheet" id="sheet"><img id="document-image" alt="Rendered source page"><div id="highlights"></div></div>
+      <p id="no-page" hidden>No page is available for this result.</p>
+    </section>
+    <section class="panel evidence">
+      <div class="panel-top"><h3>Citations</h3><label>Show <select id="filter"><option value="all">All</option><option value="fail">Failures</option><option value="needs_review">Needs review</option><option value="pass">Verified</option></select></label></div>
+      <div id="evidence-detail" hidden></div>
+      <div id="findings"></div>
+    </section>
+  </div>
+  <div class="support">
+    <section class="panel"><h3>Arithmetic</h3><div id="equations"></div></section>
+    <section class="panel"><h3>Input and completeness</h3><div id="completeness"></div></section>
+  </div>
+</section>
+</main>
+</body>
+</html>
